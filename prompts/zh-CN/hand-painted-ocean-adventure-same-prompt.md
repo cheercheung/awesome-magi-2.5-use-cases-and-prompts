@@ -1,8 +1,8 @@
-<a id="case-93"></a>
+<a id="case-91"></a>
 
 # 同一提示词生成的手绘海上冒险
 
-[观看完整视频](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [查看原始来源](https://x.com/saniaspeaks_/status/2126543884130148365) · [返回案例库](../../README_zh-CN.md#case-93)
+[观看完整视频](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [查看原始来源](https://x.com/saniaspeaks_/status/2126543884130148365) · [返回案例库](../../README_zh-CN.md#case-91)
 
 - **分类:** 模型对比
 - **发布账号:** [@saniaspeaks_](https://x.com/saniaspeaks_)

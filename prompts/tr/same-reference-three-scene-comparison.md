@@ -1,8 +1,8 @@
-<a id="case-80"></a>
+<a id="case-78"></a>
 
 # Aynı istem ve referanslarla üç sahne karşılaştırması
 
-[Videonun tamamını izle](https://x.com/SOUTSULab/status/2126226524164575694/video/1) · [Özgün kaynak](https://x.com/SOUTSULab/status/2126226524164575694) · [Galeriye dön](../../README_tr.md#case-80)
+[Videonun tamamını izle](https://x.com/SOUTSULab/status/2126226524164575694/video/1) · [Özgün kaynak](https://x.com/SOUTSULab/status/2126226524164575694) · [Galeriye dön](../../README_tr.md#case-78)
 
 - **Kategori:** Model karşılaştırmaları
 - **Paylaşan hesap:** [@SOUTSULab](https://x.com/SOUTSULab)

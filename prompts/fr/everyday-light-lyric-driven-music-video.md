@@ -1,8 +1,8 @@
-<a id="case-76"></a>
+<a id="case-74"></a>
 
 # EVERYDAY LIGHT : un clip monté au fil des paroles
 
-[Voir la vidéo complète](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Source originale](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Revenir à la galerie](../../README_fr.md#case-76)
+[Voir la vidéo complète](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Source originale](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Revenir à la galerie](../../README_fr.md#case-74)
 
 - **Catégorie:** Style, physique et audio
 - **Compte de publication:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

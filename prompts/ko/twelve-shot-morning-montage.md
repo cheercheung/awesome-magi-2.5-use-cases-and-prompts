@@ -1,8 +1,8 @@
-<a id="case-67"></a>
+<a id="case-66"></a>
 
 # 핸드헬드 촬영풍 12컷으로 담은 아침 일상
 
-[전체 영상 보기](https://x.com/john_my07/status/2125869111775461507/video/1) · [원문 보기](https://x.com/john_my07/status/2125869111775461507) · [갤러리로 돌아가기](../../README_ko.md#case-67)
+[전체 영상 보기](https://x.com/john_my07/status/2125869111775461507/video/1) · [원문 보기](https://x.com/john_my07/status/2125869111775461507) · [갤러리로 돌아가기](../../README_ko.md#case-66)
 
 - **분류:** 카메라와 편집
 - **게시 계정:** [@john_my07](https://x.com/john_my07)

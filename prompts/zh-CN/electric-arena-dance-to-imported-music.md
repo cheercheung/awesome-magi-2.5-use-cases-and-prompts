@@ -1,8 +1,8 @@
-<a id="case-101"></a>
+<a id="case-98"></a>
 
 # The Electric Arena：导入音乐作为舞蹈参考
 
-[观看完整视频](https://x.com/Vanina____/status/2126983653582320111/video/1) · [查看原始来源](https://x.com/Vanina____/status/2126983653582320111) · [返回案例库](../../README_zh-CN.md#case-101)
+[观看完整视频](https://x.com/Vanina____/status/2126983653582320111/video/1) · [查看原始来源](https://x.com/Vanina____/status/2126983653582320111) · [返回案例库](../../README_zh-CN.md#case-98)
 
 - **分类:** 风格、物理与声音
 - **发布账号:** [@Vanina____](https://x.com/Vanina____)

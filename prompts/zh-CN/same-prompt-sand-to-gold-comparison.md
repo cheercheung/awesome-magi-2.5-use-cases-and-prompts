@@ -1,8 +1,8 @@
-<a id="case-102"></a>
+<a id="case-99"></a>
 
 # 用同一提示词对比沙粒变成液态金
 
-[观看完整视频](https://x.com/nicravesh/status/2127038018364018763/video/1) · [查看原始来源](https://x.com/nicravesh/status/2127038018364018763) · [返回案例库](../../README_zh-CN.md#case-102)
+[观看完整视频](https://x.com/nicravesh/status/2127038018364018763/video/1) · [查看原始来源](https://x.com/nicravesh/status/2127038018364018763) · [返回案例库](../../README_zh-CN.md#case-99)
 
 - **分类:** 模型对比
 - **发布账号:** [@nicravesh](https://x.com/nicravesh)

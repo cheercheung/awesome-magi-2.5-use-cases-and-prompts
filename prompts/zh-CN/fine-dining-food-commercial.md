@@ -1,8 +1,8 @@
-<a id="case-64"></a>
+<a id="case-63"></a>
 
 # 15 秒高级餐饮广告
 
-[观看完整视频](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [查看原始来源](https://x.com/ChillaiKalan__/status/2125853960187888050) · [返回案例库](../../README_zh-CN.md#case-64)
+[观看完整视频](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [查看原始来源](https://x.com/ChillaiKalan__/status/2125853960187888050) · [返回案例库](../../README_zh-CN.md#case-63)
 
 - **分类:** 广告与电商
 - **发布账号:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

@@ -1,8 +1,8 @@
-<a id="case-66"></a>
+<a id="case-65"></a>
 
 # 关于分享的温暖小故事
 
-[观看完整视频](https://x.com/Sheldon056/status/2125795794926317701/video/1) · [查看原始来源](https://x.com/Sheldon056/status/2125795794926317701) · [返回案例库](../../README_zh-CN.md#case-66)
+[观看完整视频](https://x.com/Sheldon056/status/2125795794926317701/video/1) · [查看原始来源](https://x.com/Sheldon056/status/2125795794926317701) · [返回案例库](../../README_zh-CN.md#case-65)
 
 - **分类:** 叙事与人物
 - **发布账号:** [@Sheldon056](https://x.com/Sheldon056)

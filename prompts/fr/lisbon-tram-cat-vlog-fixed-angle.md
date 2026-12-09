@@ -1,8 +1,8 @@
-<a id="case-75"></a>
+<a id="case-73"></a>
 
 # Vlog avec un chat dans un tramway de Lisbonne, caméra fixe
 
-[Voir la vidéo complète](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Source originale](https://x.com/doctorwasif/status/2126304231179309362) · [Revenir à la galerie](../../README_fr.md#case-75)
+[Voir la vidéo complète](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Source originale](https://x.com/doctorwasif/status/2126304231179309362) · [Revenir à la galerie](../../README_fr.md#case-73)
 
 - **Catégorie:** Caméra et montage
 - **Compte de publication:** [@doctorwasif](https://x.com/doctorwasif)

@@ -1,8 +1,8 @@
-<a id="case-67"></a>
+<a id="case-66"></a>
 
 # Eine Morgenroutine in 12 Einstellungen mit Handkamera
 
-[Vollständiges Video ansehen](https://x.com/john_my07/status/2125869111775461507/video/1) · [Originalquelle](https://x.com/john_my07/status/2125869111775461507) · [Zurück zur Galerie](../../README_de.md#case-67)
+[Vollständiges Video ansehen](https://x.com/john_my07/status/2125869111775461507/video/1) · [Originalquelle](https://x.com/john_my07/status/2125869111775461507) · [Zurück zur Galerie](../../README_de.md#case-66)
 
 - **Kategorie:** Kamera und Schnitt
 - **Veröffentlichendes Konto:** [@john_my07](https://x.com/john_my07)

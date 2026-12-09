@@ -1,8 +1,8 @@
-<a id="case-85"></a>
+<a id="case-83"></a>
 
 # Teste de marcações de tempo em décimos de segundo no prompt
 
-[Assistir ao vídeo completo](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Fonte original](https://x.com/AwajiAqua/status/2126626289339773333) · [Voltar à galeria](../../README_pt.md#case-85)
+[Assistir ao vídeo completo](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Fonte original](https://x.com/AwajiAqua/status/2126626289339773333) · [Voltar à galeria](../../README_pt.md#case-83)
 
 - **Categoria:** Câmera e edição
 - **Conta que publicou:** [@AwajiAqua](https://x.com/AwajiAqua)

@@ -1,8 +1,8 @@
-<a id="case-73"></a>
+<a id="case-72"></a>
 
 # Coherencia del personaje en dos tomas de 10 segundos
 
-[Ver el vídeo completo](https://x.com/mirali6is/status/2125866071609795068/video/1) · [Fuente original](https://x.com/mirali6is/status/2125866071609795068) · [Volver a la galería](../../README_es.md#case-73)
+[Ver el vídeo completo](https://x.com/mirali6is/status/2125866071609795068/video/1) · [Fuente original](https://x.com/mirali6is/status/2125866071609795068) · [Volver a la galería](../../README_es.md#case-72)
 
 - **Categoría:** Comparaciones de modelos
 - **Cuenta que publicó:** [@mirali6is](https://x.com/mirali6is)

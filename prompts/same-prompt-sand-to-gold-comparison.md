@@ -1,8 +1,8 @@
-<a id="case-102"></a>
+<a id="case-99"></a>
 
 # Sand to liquid gold under the same prompt
 
-[Watch full video](https://x.com/nicravesh/status/2127038018364018763/video/1) · [Original source](https://x.com/nicravesh/status/2127038018364018763) · [Back to gallery](../README.md#case-102)
+[Watch full video](https://x.com/nicravesh/status/2127038018364018763/video/1) · [Original source](https://x.com/nicravesh/status/2127038018364018763) · [Back to gallery](../README.md#case-99)
 
 - **Category:** Model Comparisons
 - **Posting account:** [@nicravesh](https://x.com/nicravesh)

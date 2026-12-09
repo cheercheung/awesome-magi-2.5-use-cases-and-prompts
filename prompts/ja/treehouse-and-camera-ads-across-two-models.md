@@ -1,8 +1,8 @@
-<a id="case-61"></a>
+<a id="case-60"></a>
 
 # ツリーハウスとカメラの広告を2モデルで比較
 
-[動画をすべて見る](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [元の出典](https://x.com/maxxmalist/status/2125342186514301268) · [ギャラリーに戻る](../../README_ja.md#case-61)
+[動画をすべて見る](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [元の出典](https://x.com/maxxmalist/status/2125342186514301268) · [ギャラリーに戻る](../../README_ja.md#case-60)
 
 - **カテゴリ:** モデル比較
 - **投稿者:** [@maxxmalist](https://x.com/maxxmalist)

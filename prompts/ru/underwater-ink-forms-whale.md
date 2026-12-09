@@ -1,8 +1,8 @@
-<a id="case-72"></a>
+<a id="case-71"></a>
 
 # Чернила под водой принимают форму кита
 
-[Смотреть полное видео](https://x.com/PUNPUNinuhime/status/2125911190325064002/video/1) · [Оригинальный источник](https://x.com/PUNPUNinuhime/status/2125911190325064002) · [Вернуться в галерею](../../README_ru.md#case-72)
+[Смотреть полное видео](https://x.com/PUNPUNinuhime/status/2125911190325064002/video/1) · [Оригинальный источник](https://x.com/PUNPUNinuhime/status/2125911190325064002) · [Вернуться в галерею](../../README_ru.md#case-71)
 
 - **Категория:** Стиль, физика и звук
 - **Аккаунт публикации:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

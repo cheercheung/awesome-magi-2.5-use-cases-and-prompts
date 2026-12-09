@@ -1,8 +1,8 @@
-<a id="case-60"></a>
+<a id="case-59"></a>
 
 # Cam şişeyle ses eşzamanlama testi
 
-[Videonun tamamını izle](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E6%9C%80%E5%90%8E%E8%B7%91%E5%87%BA%E6%9D%A5%E6%98%AF%E8%BF%99%E6%A0%B7%E7%9A%84) · [Özgün kaynak](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E7%A7%91%E5%AD%A6%E8%80%81%E5%B8%88%E7%9A%84%E6%A1%8C%E8%BE%B9%E5%B0%8F%E5%AE%9E%E9%AA%8C) · [Galeriye dön](../../README_tr.md#case-60)
+[Videonun tamamını izle](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E6%9C%80%E5%90%8E%E8%B7%91%E5%87%BA%E6%9D%A5%E6%98%AF%E8%BF%99%E6%A0%B7%E7%9A%84) · [Özgün kaynak](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E7%A7%91%E5%AD%A6%E8%80%81%E5%B8%88%E7%9A%84%E6%A1%8C%E8%BE%B9%E5%B0%8F%E5%AE%9E%E9%AA%8C) · [Galeriye dön](../../README_tr.md#case-59)
 
 - **Kategori:** Stil, fizik ve ses
 - **Paylaşan hesap:** [@Khazix0918](https://x.com/Khazix0918)

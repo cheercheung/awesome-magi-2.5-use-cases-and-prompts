@@ -1,8 +1,8 @@
-<a id="case-86"></a>
+<a id="case-84"></a>
 
 # Pré-visualização em cinza do Blender acima do resultado final
 
-[Assistir ao vídeo completo](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [Fonte original](https://x.com/TopviewAIhq/status/2126506725595582677) · [Voltar à galeria](../../README_pt.md#case-86)
+[Assistir ao vídeo completo](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [Fonte original](https://x.com/TopviewAIhq/status/2126506725595582677) · [Voltar à galeria](../../README_pt.md#case-84)
 
 - **Categoria:** Pré-visualização no Blender
 - **Conta que publicou:** [@TopviewAIhq](https://x.com/TopviewAIhq)

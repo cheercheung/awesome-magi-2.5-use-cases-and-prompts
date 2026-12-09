@@ -1,8 +1,8 @@
-<a id="case-64"></a>
+<a id="case-63"></a>
 
 # Anuncio de alta cocina en 15 segundos
 
-[Ver el vídeo completo](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Fuente original](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Volver a la galería](../../README_es.md#case-64)
+[Ver el vídeo completo](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Fuente original](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Volver a la galería](../../README_es.md#case-63)
 
 - **Categoría:** Publicidad y comercio
 - **Cuenta que publicó:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

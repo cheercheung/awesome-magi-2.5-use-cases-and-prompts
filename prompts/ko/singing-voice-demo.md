@@ -1,8 +1,8 @@
-<a id="case-79"></a>
+<a id="case-77"></a>
 
 # 짧은 가창 데모
 
-[전체 영상 보기](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [원문 보기](https://x.com/k_kaori_dododo/status/2126237887540982018) · [갤러리로 돌아가기](../../README_ko.md#case-79)
+[전체 영상 보기](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [원문 보기](https://x.com/k_kaori_dododo/status/2126237887540982018) · [갤러리로 돌아가기](../../README_ko.md#case-77)
 
 - **분류:** 스타일·물리·오디오
 - **게시 계정:** [@k_kaori_dododo](https://x.com/k_kaori_dododo)

@@ -1,8 +1,8 @@
-<a id="case-93"></a>
+<a id="case-91"></a>
 
 # Рисованное морское приключение по одному промпту
 
-[Смотреть полное видео](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [Оригинальный источник](https://x.com/saniaspeaks_/status/2126543884130148365) · [Вернуться в галерею](../../README_ru.md#case-93)
+[Смотреть полное видео](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [Оригинальный источник](https://x.com/saniaspeaks_/status/2126543884130148365) · [Вернуться в галерею](../../README_ru.md#case-91)
 
 - **Категория:** Сравнения моделей
 - **Аккаунт публикации:** [@saniaspeaks_](https://x.com/saniaspeaks_)

@@ -1,8 +1,8 @@
-<a id="case-101"></a>
+<a id="case-98"></a>
 
 # The Electric Arena dances to an imported track
 
-[Watch full video](https://x.com/Vanina____/status/2126983653582320111/video/1) · [Original source](https://x.com/Vanina____/status/2126983653582320111) · [Back to gallery](../README.md#case-101)
+[Watch full video](https://x.com/Vanina____/status/2126983653582320111/video/1) · [Original source](https://x.com/Vanina____/status/2126983653582320111) · [Back to gallery](../README.md#case-98)
 
 - **Category:** Style, Physics and Audio
 - **Posting account:** [@Vanina____](https://x.com/Vanina____)

@@ -1,8 +1,8 @@
-<a id="case-88"></a>
+<a id="case-86"></a>
 
 # A creator’s video-reference test
 
-[Watch full video](https://x.com/ozansihay/status/2126622704081977836/video/1) · [Original source](https://x.com/ozansihay/status/2126622704081977836) · [Back to gallery](../README.md#case-88)
+[Watch full video](https://x.com/ozansihay/status/2126622704081977836/video/1) · [Original source](https://x.com/ozansihay/status/2126622704081977836) · [Back to gallery](../README.md#case-86)
 
 - **Category:** Reference Control
 - **Posting account:** [@ozansihay](https://x.com/ozansihay)

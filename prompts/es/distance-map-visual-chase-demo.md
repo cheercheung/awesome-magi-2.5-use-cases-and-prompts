@@ -1,8 +1,8 @@
-<a id="case-92"></a>
+<a id="case-90"></a>
 
 # Una persecución con etiquetas de distancia
 
-[Ver el vídeo completo](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [Fuente original](https://x.com/TopviewAIhq/status/2126525740816765041) · [Volver a la galería](../../README_es.md#case-92)
+[Ver el vídeo completo](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [Fuente original](https://x.com/TopviewAIhq/status/2126525740816765041) · [Volver a la galería](../../README_es.md#case-90)
 
 - **Categoría:** Estilo, física y audio
 - **Cuenta que publicó:** [@TopviewAIhq](https://x.com/TopviewAIhq)

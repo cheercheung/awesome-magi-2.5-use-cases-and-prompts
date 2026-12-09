@@ -1,8 +1,8 @@
-<a id="case-62"></a>
+<a id="case-61"></a>
 
 # Свет через витраж в MAGI-2 и Wan 3.0
 
-[Смотреть полное видео](https://x.com/nicravesh/status/2125299456316715315/video/1) · [Оригинальный источник](https://x.com/nicravesh/status/2125299456316715315) · [Вернуться в галерею](../../README_ru.md#case-62)
+[Смотреть полное видео](https://x.com/nicravesh/status/2125299456316715315/video/1) · [Оригинальный источник](https://x.com/nicravesh/status/2125299456316715315) · [Вернуться в галерею](../../README_ru.md#case-61)
 
 - **Категория:** Сравнения моделей
 - **Аккаунт публикации:** [@nicravesh](https://x.com/nicravesh)

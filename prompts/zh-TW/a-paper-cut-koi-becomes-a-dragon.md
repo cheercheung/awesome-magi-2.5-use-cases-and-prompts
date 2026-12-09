@@ -1,8 +1,8 @@
-<a id="case-58"></a>
+<a id="case-57"></a>
 
 # 多層剪紙錦鯉越龍門
 
-[觀看完整影片](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E7%94%9F%E6%88%90%E5%87%BA%E6%9D%A5%E8%A7%86%E9%A2%91%E6%95%88%E6%9E%9C%E6%98%AF%E8%BF%99%E6%A0%B7%E7%9A%84) · [查看原始來源](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E4%B8%AD%E5%9B%BD%E4%BC%A0%E7%BB%9F%E9%9D%9E%E9%81%97%E5%A4%9A%E5%B1%82%E9%95%82%E7%A9%BA%E5%89%AA%E7%BA%B8%E5%8A%A8%E7%94%BB%E9%A3%8E%E6%A0%BC) · [返回案例庫](../../README_zh-TW.md#case-58)
+[觀看完整影片](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E7%94%9F%E6%88%90%E5%87%BA%E6%9D%A5%E8%A7%86%E9%A2%91%E6%95%88%E6%9E%9C%E6%98%AF%E8%BF%99%E6%A0%B7%E7%9A%84) · [查看原始來源](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E4%B8%AD%E5%9B%BD%E4%BC%A0%E7%BB%9F%E9%9D%9E%E9%81%97%E5%A4%9A%E5%B1%82%E9%95%82%E7%A9%BA%E5%89%AA%E7%BA%B8%E5%8A%A8%E7%94%BB%E9%A3%8E%E6%A0%BC) · [返回案例庫](../../README_zh-TW.md#case-57)
 
 - **分類:** 風格、物理與聲音
 - **發布帳號:** [@Khazix0918](https://x.com/Khazix0918)

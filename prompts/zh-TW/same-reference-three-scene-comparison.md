@@ -1,8 +1,8 @@
-<a id="case-80"></a>
+<a id="case-78"></a>
 
 # 用相同提示詞與參考圖比較三個場景
 
-[觀看完整影片](https://x.com/SOUTSULab/status/2126226524164575694/video/1) · [查看原始來源](https://x.com/SOUTSULab/status/2126226524164575694) · [返回案例庫](../../README_zh-TW.md#case-80)
+[觀看完整影片](https://x.com/SOUTSULab/status/2126226524164575694/video/1) · [查看原始來源](https://x.com/SOUTSULab/status/2126226524164575694) · [返回案例庫](../../README_zh-TW.md#case-78)
 
 - **分類:** 模型比較
 - **發布帳號:** [@SOUTSULab](https://x.com/SOUTSULab)

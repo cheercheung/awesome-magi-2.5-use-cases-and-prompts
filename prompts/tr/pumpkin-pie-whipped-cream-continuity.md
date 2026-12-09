@@ -1,8 +1,8 @@
-<a id="case-82"></a>
+<a id="case-80"></a>
 
 # Balkabağı turtası: planlar arasında krem şanti tutarlılığı
 
-[Videonun tamamını izle](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Özgün kaynak](https://x.com/omidaziz/status/2126360402309328977) · [Galeriye dön](../../README_tr.md#case-82)
+[Videonun tamamını izle](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Özgün kaynak](https://x.com/omidaziz/status/2126360402309328977) · [Galeriye dön](../../README_tr.md#case-80)
 
 - **Kategori:** Model karşılaştırmaları
 - **Paylaşan hesap:** [@omidaziz](https://x.com/omidaziz)

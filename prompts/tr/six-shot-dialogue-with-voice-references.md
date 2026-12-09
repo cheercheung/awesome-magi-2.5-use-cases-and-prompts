@@ -1,8 +1,8 @@
-<a id="case-90"></a>
+<a id="case-88"></a>
 
 # İki ses referansıyla altı planlık diyalog
 
-[Videonun tamamını izle](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [Özgün kaynak](https://x.com/HBCoop_/status/2126722578249347073) · [Galeriye dön](../../README_tr.md#case-90)
+[Videonun tamamını izle](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [Özgün kaynak](https://x.com/HBCoop_/status/2126722578249347073) · [Galeriye dön](../../README_tr.md#case-88)
 
 - **Kategori:** Stil, fizik ve ses
 - **Paylaşan hesap:** [@HBCoop_](https://x.com/HBCoop_)

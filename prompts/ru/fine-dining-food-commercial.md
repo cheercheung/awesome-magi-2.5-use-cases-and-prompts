@@ -1,8 +1,8 @@
-<a id="case-64"></a>
+<a id="case-63"></a>
 
 # 15-секундный ролик о высокой кухне
 
-[Смотреть полное видео](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Оригинальный источник](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Вернуться в галерею](../../README_ru.md#case-64)
+[Смотреть полное видео](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Оригинальный источник](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Вернуться в галерею](../../README_ru.md#case-63)
 
 - **Категория:** Реклама и коммерция
 - **Аккаунт публикации:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

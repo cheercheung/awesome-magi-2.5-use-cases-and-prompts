@@ -1,8 +1,8 @@
-<a id="case-64"></a>
+<a id="case-63"></a>
 
 # Publicité gastronomique de 15 secondes
 
-[Voir la vidéo complète](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Source originale](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Revenir à la galerie](../../README_fr.md#case-64)
+[Voir la vidéo complète](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Source originale](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Revenir à la galerie](../../README_fr.md#case-63)
 
 - **Catégorie:** Publicité et commerce
 - **Compte de publication:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

@@ -1,8 +1,8 @@
-<a id="case-82"></a>
+<a id="case-80"></a>
 
 # 호박 파이의 휘핑크림으로 확인하는 컷 간 연속성
 
-[전체 영상 보기](https://x.com/omidaziz/status/2126360402309328977/video/1) · [원문 보기](https://x.com/omidaziz/status/2126360402309328977) · [갤러리로 돌아가기](../../README_ko.md#case-82)
+[전체 영상 보기](https://x.com/omidaziz/status/2126360402309328977/video/1) · [원문 보기](https://x.com/omidaziz/status/2126360402309328977) · [갤러리로 돌아가기](../../README_ko.md#case-80)
 
 - **분류:** 모델 비교
 - **게시 계정:** [@omidaziz](https://x.com/omidaziz)

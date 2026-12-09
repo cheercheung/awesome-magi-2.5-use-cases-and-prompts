@@ -1,8 +1,8 @@
-<a id="case-76"></a>
+<a id="case-74"></a>
 
 # EVERYDAY LIGHT：按歌词设计镜头的音乐短片
 
-[观看完整视频](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [查看原始来源](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [返回案例库](../../README_zh-CN.md#case-76)
+[观看完整视频](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [查看原始来源](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [返回案例库](../../README_zh-CN.md#case-74)
 
 - **分类:** 风格、物理与声音
 - **发布账号:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

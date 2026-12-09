@@ -1,8 +1,8 @@
-<a id="case-89"></a>
+<a id="case-87"></a>
 
 # 5秒のキャラクター参照例と音声テスト
 
-[動画をすべて見る](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [元の出典](https://x.com/poruru_ai/status/2126705422396768331) · [ギャラリーに戻る](../../README_ja.md#case-89)
+[動画をすべて見る](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [元の出典](https://x.com/poruru_ai/status/2126705422396768331) · [ギャラリーに戻る](../../README_ja.md#case-87)
 
 - **カテゴリ:** 参照素材による制御
 - **投稿者:** [@poruru_ai](https://x.com/poruru_ai)

@@ -1,8 +1,8 @@
-<a id="case-84"></a>
+<a id="case-82"></a>
 
 # 用一张产品照片制作视频
 
-[观看完整视频](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [查看原始来源](https://x.com/anjmaxx/status/2126586143588466746) · [返回案例库](../../README_zh-CN.md#case-84)
+[观看完整视频](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [查看原始来源](https://x.com/anjmaxx/status/2126586143588466746) · [返回案例库](../../README_zh-CN.md#case-82)
 
 - **分类:** 广告与电商
 - **发布账号:** [@anjmaxx](https://x.com/anjmaxx)

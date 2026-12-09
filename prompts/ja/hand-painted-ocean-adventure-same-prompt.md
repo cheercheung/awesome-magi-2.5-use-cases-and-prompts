@@ -1,8 +1,8 @@
-<a id="case-93"></a>
+<a id="case-91"></a>
 
 # 同じプロンプトで描く手描き風の海の冒険
 
-[動画をすべて見る](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [元の出典](https://x.com/saniaspeaks_/status/2126543884130148365) · [ギャラリーに戻る](../../README_ja.md#case-93)
+[動画をすべて見る](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [元の出典](https://x.com/saniaspeaks_/status/2126543884130148365) · [ギャラリーに戻る](../../README_ja.md#case-91)
 
 - **カテゴリ:** モデル比較
 - **投稿者:** [@saniaspeaks_](https://x.com/saniaspeaks_)

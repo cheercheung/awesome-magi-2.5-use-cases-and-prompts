@@ -1,8 +1,8 @@
-<a id="case-75"></a>
+<a id="case-73"></a>
 
 # Кот в лиссабонском трамвае: влог со статичной камерой
 
-[Смотреть полное видео](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Оригинальный источник](https://x.com/doctorwasif/status/2126304231179309362) · [Вернуться в галерею](../../README_ru.md#case-75)
+[Смотреть полное видео](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Оригинальный источник](https://x.com/doctorwasif/status/2126304231179309362) · [Вернуться в галерею](../../README_ru.md#case-73)
 
 - **Категория:** Камера и монтаж
 - **Аккаунт публикации:** [@doctorwasif](https://x.com/doctorwasif)

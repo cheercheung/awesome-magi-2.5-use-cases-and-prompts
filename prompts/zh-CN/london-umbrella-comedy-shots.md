@@ -1,8 +1,8 @@
-<a id="case-96"></a>
+<a id="case-94"></a>
 
 # 伦敦雨伞喜剧：面不改色的三个场景
 
-[观看完整视频](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [查看原始来源](https://x.com/meng_dagg695/status/2126931669081112858) · [返回案例库](../../README_zh-CN.md#case-96)
+[观看完整视频](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [查看原始来源](https://x.com/meng_dagg695/status/2126931669081112858) · [返回案例库](../../README_zh-CN.md#case-94)
 
 - **分类:** 运镜与编辑
 - **发布账号:** [@meng_dagg695](https://x.com/meng_dagg695)

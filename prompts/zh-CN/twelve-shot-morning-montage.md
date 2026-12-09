@@ -1,8 +1,8 @@
-<a id="case-67"></a>
+<a id="case-66"></a>
 
 # 12 个手持镜头记录忙碌早晨
 
-[观看完整视频](https://x.com/john_my07/status/2125869111775461507/video/1) · [查看原始来源](https://x.com/john_my07/status/2125869111775461507) · [返回案例库](../../README_zh-CN.md#case-67)
+[观看完整视频](https://x.com/john_my07/status/2125869111775461507/video/1) · [查看原始来源](https://x.com/john_my07/status/2125869111775461507) · [返回案例库](../../README_zh-CN.md#case-66)
 
 - **分类:** 运镜与编辑
 - **发布账号:** [@john_my07](https://x.com/john_my07)

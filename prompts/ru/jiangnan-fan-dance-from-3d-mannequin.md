@@ -1,8 +1,8 @@
-<a id="case-87"></a>
+<a id="case-85"></a>
 
 # От 3D-манекена к танцу с веером в Цзяннани
 
-[Смотреть полное видео](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [Оригинальный источник](https://x.com/sexinfochina/status/2126530927916720365) · [Вернуться в галерею](../../README_ru.md#case-87)
+[Смотреть полное видео](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [Оригинальный источник](https://x.com/sexinfochina/status/2126530927916720365) · [Вернуться в галерею](../../README_ru.md#case-85)
 
 - **Категория:** Управление с референсами
 - **Аккаунт публикации:** [@sexinfochina](https://x.com/sexinfochina)

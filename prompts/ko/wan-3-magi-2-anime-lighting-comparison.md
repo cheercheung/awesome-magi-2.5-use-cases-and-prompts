@@ -1,8 +1,8 @@
-<a id="case-81"></a>
+<a id="case-79"></a>
 
 # 애니메이션 조명 비교: Wan 3와 MAGI-2
 
-[전체 영상 보기](https://x.com/Project_RionaAI/status/2126275182235169259/video/1) · [원문 보기](https://x.com/Project_RionaAI/status/2126275182235169259) · [갤러리로 돌아가기](../../README_ko.md#case-81)
+[전체 영상 보기](https://x.com/Project_RionaAI/status/2126275182235169259/video/1) · [원문 보기](https://x.com/Project_RionaAI/status/2126275182235169259) · [갤러리로 돌아가기](../../README_ko.md#case-79)
 
 - **분류:** 모델 비교
 - **게시 계정:** [@Project_RionaAI](https://x.com/Project_RionaAI)

@@ -1,8 +1,8 @@
-<a id="case-84"></a>
+<a id="case-82"></a>
 
 # Tek fotoğraftan ürün videosu
 
-[Videonun tamamını izle](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [Özgün kaynak](https://x.com/anjmaxx/status/2126586143588466746) · [Galeriye dön](../../README_tr.md#case-84)
+[Videonun tamamını izle](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [Özgün kaynak](https://x.com/anjmaxx/status/2126586143588466746) · [Galeriye dön](../../README_tr.md#case-82)
 
 - **Kategori:** Reklam ve ticaret
 - **Paylaşan hesap:** [@anjmaxx](https://x.com/anjmaxx)

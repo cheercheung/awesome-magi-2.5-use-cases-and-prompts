@@ -1,8 +1,8 @@
-<a id="case-75"></a>
+<a id="case-73"></a>
 
 # Katzen-Vlog in Lissabons Straßenbahn mit feststehender Kamera
 
-[Vollständiges Video ansehen](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Originalquelle](https://x.com/doctorwasif/status/2126304231179309362) · [Zurück zur Galerie](../../README_de.md#case-75)
+[Vollständiges Video ansehen](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Originalquelle](https://x.com/doctorwasif/status/2126304231179309362) · [Zurück zur Galerie](../../README_de.md#case-73)
 
 - **Kategorie:** Kamera und Schnitt
 - **Veröffentlichendes Konto:** [@doctorwasif](https://x.com/doctorwasif)

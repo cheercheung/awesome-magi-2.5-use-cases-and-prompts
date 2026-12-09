@@ -1,8 +1,8 @@
-<a id="case-88"></a>
+<a id="case-86"></a>
 
 # Bir içerik üreticisinin video referansı testi
 
-[Videonun tamamını izle](https://x.com/ozansihay/status/2126622704081977836/video/1) · [Özgün kaynak](https://x.com/ozansihay/status/2126622704081977836) · [Galeriye dön](../../README_tr.md#case-88)
+[Videonun tamamını izle](https://x.com/ozansihay/status/2126622704081977836/video/1) · [Özgün kaynak](https://x.com/ozansihay/status/2126622704081977836) · [Galeriye dön](../../README_tr.md#case-86)
 
 - **Kategori:** Referansla kontrol
 - **Paylaşan hesap:** [@ozansihay](https://x.com/ozansihay)

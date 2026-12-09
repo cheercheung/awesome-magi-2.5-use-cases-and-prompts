@@ -1,8 +1,8 @@
-<a id="case-88"></a>
+<a id="case-86"></a>
 
 # 創作者的影片參考測試
 
-[觀看完整影片](https://x.com/ozansihay/status/2126622704081977836/video/1) · [查看原始來源](https://x.com/ozansihay/status/2126622704081977836) · [返回案例庫](../../README_zh-TW.md#case-88)
+[觀看完整影片](https://x.com/ozansihay/status/2126622704081977836/video/1) · [查看原始來源](https://x.com/ozansihay/status/2126622704081977836) · [返回案例庫](../../README_zh-TW.md#case-86)
 
 - **分類:** 參考素材控制
 - **發布帳號:** [@ozansihay](https://x.com/ozansihay)

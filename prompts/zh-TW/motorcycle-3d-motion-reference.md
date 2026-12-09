@@ -1,8 +1,8 @@
-<a id="case-70"></a>
+<a id="case-69"></a>
 
 # 以 3D 動畫為參考生成機車行駛鏡頭
 
-[觀看完整影片](https://x.com/ZaraIrahh/status/2125831199247741365/video/1) · [查看原始來源](https://x.com/ZaraIrahh/status/2125831199247741365) · [返回案例庫](../../README_zh-TW.md#case-70)
+[觀看完整影片](https://x.com/ZaraIrahh/status/2125831199247741365/video/1) · [查看原始來源](https://x.com/ZaraIrahh/status/2125831199247741365) · [返回案例庫](../../README_zh-TW.md#case-69)
 
 - **分類:** 參考素材控制
 - **發布帳號:** [@ZaraIrahh](https://x.com/ZaraIrahh)

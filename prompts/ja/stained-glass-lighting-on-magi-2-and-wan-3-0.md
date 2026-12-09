@@ -1,8 +1,8 @@
-<a id="case-62"></a>
+<a id="case-61"></a>
 
 # ステンドグラスの光をMAGI-2とWan 3.0で比較
 
-[動画をすべて見る](https://x.com/nicravesh/status/2125299456316715315/video/1) · [元の出典](https://x.com/nicravesh/status/2125299456316715315) · [ギャラリーに戻る](../../README_ja.md#case-62)
+[動画をすべて見る](https://x.com/nicravesh/status/2125299456316715315/video/1) · [元の出典](https://x.com/nicravesh/status/2125299456316715315) · [ギャラリーに戻る](../../README_ja.md#case-61)
 
 - **カテゴリ:** モデル比較
 - **投稿者:** [@nicravesh](https://x.com/nicravesh)

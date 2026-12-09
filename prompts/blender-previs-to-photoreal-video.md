@@ -1,8 +1,8 @@
-<a id="case-68"></a>
+<a id="case-67"></a>
 
 # Blender previs to photoreal video
 
-[Watch full video](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [Original source](https://x.com/ChillaiKalan__/status/2125966161892479140) · [Back to gallery](../README.md#case-68)
+[Watch full video](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [Original source](https://x.com/ChillaiKalan__/status/2125966161892479140) · [Back to gallery](../README.md#case-67)
 
 - **Category:** Blender Previs
 - **Posting account:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

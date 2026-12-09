@@ -1,8 +1,8 @@
-<a id="case-75"></a>
+<a id="case-73"></a>
 
 # Vlog com câmera fixa: um gato no bonde de Lisboa
 
-[Assistir ao vídeo completo](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Fonte original](https://x.com/doctorwasif/status/2126304231179309362) · [Voltar à galeria](../../README_pt.md#case-75)
+[Assistir ao vídeo completo](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Fonte original](https://x.com/doctorwasif/status/2126304231179309362) · [Voltar à galeria](../../README_pt.md#case-73)
 
 - **Categoria:** Câmera e edição
 - **Conta que publicou:** [@doctorwasif](https://x.com/doctorwasif)

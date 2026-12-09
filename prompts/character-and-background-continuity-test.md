@@ -1,8 +1,8 @@
-<a id="case-78"></a>
+<a id="case-76"></a>
 
 # A test of character and background continuity
 
-[Watch full video](https://x.com/CuiMao/status/2126240580846109138/video/1) · [Original source](https://x.com/CuiMao/status/2126240580846109138) · [Back to gallery](../README.md#case-78)
+[Watch full video](https://x.com/CuiMao/status/2126240580846109138/video/1) · [Original source](https://x.com/CuiMao/status/2126240580846109138) · [Back to gallery](../README.md#case-76)
 
 - **Category:** Reference Control
 - **Posting account:** [@CuiMao](https://x.com/CuiMao)

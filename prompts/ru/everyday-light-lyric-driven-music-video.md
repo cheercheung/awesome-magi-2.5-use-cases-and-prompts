@@ -1,8 +1,8 @@
-<a id="case-76"></a>
+<a id="case-74"></a>
 
 # EVERYDAY LIGHT: клип, в котором сцены следуют за текстом песни
 
-[Смотреть полное видео](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Оригинальный источник](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Вернуться в галерею](../../README_ru.md#case-76)
+[Смотреть полное видео](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Оригинальный источник](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Вернуться в галерею](../../README_ru.md#case-74)
 
 - **Категория:** Стиль, физика и звук
 - **Аккаунт публикации:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

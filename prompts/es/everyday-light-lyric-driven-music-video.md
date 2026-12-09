@@ -1,8 +1,8 @@
-<a id="case-76"></a>
+<a id="case-74"></a>
 
 # EVERYDAY LIGHT: un videoclip montado siguiendo la letra
 
-[Ver el vídeo completo](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Fuente original](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Volver a la galería](../../README_es.md#case-76)
+[Ver el vídeo completo](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Fuente original](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Volver a la galería](../../README_es.md#case-74)
 
 - **Categoría:** Estilo, física y audio
 - **Cuenta que publicó:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

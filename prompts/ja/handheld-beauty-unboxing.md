@@ -1,8 +1,8 @@
-<a id="case-65"></a>
+<a id="case-64"></a>
 
 # 手持ち撮影風のコスメ開封動画
 
-[動画をすべて見る](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [元の出典](https://x.com/doctorwasif/status/2125939559322247263) · [ギャラリーに戻る](../../README_ja.md#case-65)
+[動画をすべて見る](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [元の出典](https://x.com/doctorwasif/status/2125939559322247263) · [ギャラリーに戻る](../../README_ja.md#case-64)
 
 - **カテゴリ:** 広告・コマース
 - **投稿者:** [@doctorwasif](https://x.com/doctorwasif)

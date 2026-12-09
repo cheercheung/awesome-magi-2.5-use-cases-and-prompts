@@ -1,8 +1,8 @@
-<a id="case-73"></a>
+<a id="case-72"></a>
 
 # 兩段 10 秒影片對比角色一致性
 
-[觀看完整影片](https://x.com/mirali6is/status/2125866071609795068/video/1) · [查看原始來源](https://x.com/mirali6is/status/2125866071609795068) · [返回案例庫](../../README_zh-TW.md#case-73)
+[觀看完整影片](https://x.com/mirali6is/status/2125866071609795068/video/1) · [查看原始來源](https://x.com/mirali6is/status/2125866071609795068) · [返回案例庫](../../README_zh-TW.md#case-72)
 
 - **分類:** 模型比較
 - **發布帳號:** [@mirali6is](https://x.com/mirali6is)

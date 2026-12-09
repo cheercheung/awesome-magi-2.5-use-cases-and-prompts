@@ -1,8 +1,8 @@
-<a id="case-101"></a>
+<a id="case-98"></a>
 
 # The Electric Arena: dança com uma faixa importada
 
-[Assistir ao vídeo completo](https://x.com/Vanina____/status/2126983653582320111/video/1) · [Fonte original](https://x.com/Vanina____/status/2126983653582320111) · [Voltar à galeria](../../README_pt.md#case-101)
+[Assistir ao vídeo completo](https://x.com/Vanina____/status/2126983653582320111/video/1) · [Fonte original](https://x.com/Vanina____/status/2126983653582320111) · [Voltar à galeria](../../README_pt.md#case-98)
 
 - **Categoria:** Estilo, física e áudio
 - **Conta que publicou:** [@Vanina____](https://x.com/Vanina____)

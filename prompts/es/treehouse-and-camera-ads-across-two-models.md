@@ -1,8 +1,8 @@
-<a id="case-61"></a>
+<a id="case-60"></a>
 
 # Anuncios de casas en árboles y cámaras con dos modelos
 
-[Ver el vídeo completo](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [Fuente original](https://x.com/maxxmalist/status/2125342186514301268) · [Volver a la galería](../../README_es.md#case-61)
+[Ver el vídeo completo](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [Fuente original](https://x.com/maxxmalist/status/2125342186514301268) · [Volver a la galería](../../README_es.md#case-60)
 
 - **Categoría:** Comparaciones de modelos
 - **Cuenta que publicó:** [@maxxmalist](https://x.com/maxxmalist)

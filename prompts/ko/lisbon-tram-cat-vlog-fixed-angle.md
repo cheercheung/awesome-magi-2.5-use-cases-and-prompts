@@ -1,8 +1,8 @@
-<a id="case-75"></a>
+<a id="case-73"></a>
 
 # 고정 카메라로 담은 고양이의 리스본 트램 브이로그
 
-[전체 영상 보기](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [원문 보기](https://x.com/doctorwasif/status/2126304231179309362) · [갤러리로 돌아가기](../../README_ko.md#case-75)
+[전체 영상 보기](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [원문 보기](https://x.com/doctorwasif/status/2126304231179309362) · [갤러리로 돌아가기](../../README_ko.md#case-73)
 
 - **분류:** 카메라와 편집
 - **게시 계정:** [@doctorwasif](https://x.com/doctorwasif)

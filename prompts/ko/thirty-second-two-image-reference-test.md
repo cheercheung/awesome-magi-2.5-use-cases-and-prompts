@@ -1,8 +1,8 @@
-<a id="case-99"></a>
+<a id="case-96"></a>
 
 # 캐릭터와 배경 레퍼런스를 사용한 30초 테스트
 
-[전체 영상 보기](https://x.com/8co28/status/2126996337157919064/video/2) · [원문 보기](https://x.com/8co28/status/2126996337157919064) · [갤러리로 돌아가기](../../README_ko.md#case-99)
+[전체 영상 보기](https://x.com/8co28/status/2126996337157919064/video/2) · [원문 보기](https://x.com/8co28/status/2126996337157919064) · [갤러리로 돌아가기](../../README_ko.md#case-96)
 
 - **분류:** 참조 제어
 - **게시 계정:** [@8co28](https://x.com/8co28)

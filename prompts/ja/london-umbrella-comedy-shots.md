@@ -1,8 +1,8 @@
-<a id="case-96"></a>
+<a id="case-94"></a>
 
 # ロンドンの無表情コメディ、傘を使った3シーン
 
-[動画をすべて見る](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [元の出典](https://x.com/meng_dagg695/status/2126931669081112858) · [ギャラリーに戻る](../../README_ja.md#case-96)
+[動画をすべて見る](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [元の出典](https://x.com/meng_dagg695/status/2126931669081112858) · [ギャラリーに戻る](../../README_ja.md#case-94)
 
 - **カテゴリ:** カメラと編集
 - **投稿者:** [@meng_dagg695](https://x.com/meng_dagg695)

@@ -1,8 +1,8 @@
-<a id="case-76"></a>
+<a id="case-74"></a>
 
 # EVERYDAY LIGHT: şarkı sözlerine göre kurgulanan klip
 
-[Videonun tamamını izle](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Özgün kaynak](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Galeriye dön](../../README_tr.md#case-76)
+[Videonun tamamını izle](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Özgün kaynak](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Galeriye dön](../../README_tr.md#case-74)
 
 - **Kategori:** Stil, fizik ve ses
 - **Paylaşan hesap:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

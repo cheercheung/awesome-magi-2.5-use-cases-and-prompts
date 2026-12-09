@@ -1,8 +1,8 @@
-<a id="case-62"></a>
+<a id="case-61"></a>
 
 # Luz de vitrais no MAGI-2 e no Wan 3.0
 
-[Assistir ao vídeo completo](https://x.com/nicravesh/status/2125299456316715315/video/1) · [Fonte original](https://x.com/nicravesh/status/2125299456316715315) · [Voltar à galeria](../../README_pt.md#case-62)
+[Assistir ao vídeo completo](https://x.com/nicravesh/status/2125299456316715315/video/1) · [Fonte original](https://x.com/nicravesh/status/2125299456316715315) · [Voltar à galeria](../../README_pt.md#case-61)
 
 - **Categoria:** Comparações de modelos
 - **Conta que publicou:** [@nicravesh](https://x.com/nicravesh)

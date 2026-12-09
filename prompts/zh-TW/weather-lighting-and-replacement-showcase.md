@@ -1,8 +1,8 @@
-<a id="case-77"></a>
+<a id="case-75"></a>
 
 # 天氣、光線與主體替換示範
 
-[觀看完整影片](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [查看原始來源](https://x.com/YouArtStudio/status/2126333267938799904) · [返回案例庫](../../README_zh-TW.md#case-77)
+[觀看完整影片](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [查看原始來源](https://x.com/YouArtStudio/status/2126333267938799904) · [返回案例庫](../../README_zh-TW.md#case-75)
 
 - **分類:** 風格、物理與聲音
 - **發布帳號:** [@YouArtStudio](https://x.com/YouArtStudio)

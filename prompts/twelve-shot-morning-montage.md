@@ -1,8 +1,8 @@
-<a id="case-67"></a>
+<a id="case-66"></a>
 
 # A morning routine in 12 handheld shots
 
-[Watch full video](https://x.com/john_my07/status/2125869111775461507/video/1) · [Original source](https://x.com/john_my07/status/2125869111775461507) · [Back to gallery](../README.md#case-67)
+[Watch full video](https://x.com/john_my07/status/2125869111775461507/video/1) · [Original source](https://x.com/john_my07/status/2125869111775461507) · [Back to gallery](../README.md#case-66)
 
 - **Category:** Camera and Editing
 - **Posting account:** [@john_my07](https://x.com/john_my07)

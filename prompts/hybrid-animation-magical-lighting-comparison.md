@@ -1,8 +1,8 @@
-<a id="case-103"></a>
+<a id="case-100"></a>
 
 # Comparing magical lighting in mixed 2D and 3D animation
 
-[Watch full video](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [Original source](https://x.com/AIllusionC/status/2127156479337869616) · [Back to gallery](../README.md#case-103)
+[Watch full video](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [Original source](https://x.com/AIllusionC/status/2127156479337869616) · [Back to gallery](../README.md#case-100)
 
 - **Category:** Model Comparisons
 - **Posting account:** [@AIllusionC](https://x.com/AIllusionC)

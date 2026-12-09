@@ -1,8 +1,8 @@
-<a id="case-81"></a>
+<a id="case-79"></a>
 
 # アニメのライティングを比較：Wan 3とMAGI-2
 
-[動画をすべて見る](https://x.com/Project_RionaAI/status/2126275182235169259/video/1) · [元の出典](https://x.com/Project_RionaAI/status/2126275182235169259) · [ギャラリーに戻る](../../README_ja.md#case-81)
+[動画をすべて見る](https://x.com/Project_RionaAI/status/2126275182235169259/video/1) · [元の出典](https://x.com/Project_RionaAI/status/2126275182235169259) · [ギャラリーに戻る](../../README_ja.md#case-79)
 
 - **カテゴリ:** モデル比較
 - **投稿者:** [@Project_RionaAI](https://x.com/Project_RionaAI)

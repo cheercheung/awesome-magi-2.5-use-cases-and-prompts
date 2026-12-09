@@ -1,8 +1,8 @@
-<a id="case-82"></a>
+<a id="case-80"></a>
 
 # Tarta de calabaza: continuidad de la nata entre planos
 
-[Ver el vídeo completo](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Fuente original](https://x.com/omidaziz/status/2126360402309328977) · [Volver a la galería](../../README_es.md#case-82)
+[Ver el vídeo completo](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Fuente original](https://x.com/omidaziz/status/2126360402309328977) · [Volver a la galería](../../README_es.md#case-80)
 
 - **Categoría:** Comparaciones de modelos
 - **Cuenta que publicó:** [@omidaziz](https://x.com/omidaziz)

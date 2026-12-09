@@ -1,8 +1,8 @@
-<a id="case-99"></a>
+<a id="case-96"></a>
 
 # Prueba de 30 segundos con referencias de personaje y fondo
 
-[Ver el vídeo completo](https://x.com/8co28/status/2126996337157919064/video/2) · [Fuente original](https://x.com/8co28/status/2126996337157919064) · [Volver a la galería](../../README_es.md#case-99)
+[Ver el vídeo completo](https://x.com/8co28/status/2126996337157919064/video/2) · [Fuente original](https://x.com/8co28/status/2126996337157919064) · [Volver a la galería](../../README_es.md#case-96)
 
 - **Categoría:** Control con referencias
 - **Cuenta que publicó:** [@8co28](https://x.com/8co28)

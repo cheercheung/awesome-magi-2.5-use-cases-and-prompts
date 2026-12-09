@@ -1,8 +1,8 @@
-<a id="case-79"></a>
+<a id="case-77"></a>
 
 # 简短歌声演示
 
-[观看完整视频](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [查看原始来源](https://x.com/k_kaori_dododo/status/2126237887540982018) · [返回案例库](../../README_zh-CN.md#case-79)
+[观看完整视频](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [查看原始来源](https://x.com/k_kaori_dododo/status/2126237887540982018) · [返回案例库](../../README_zh-CN.md#case-77)
 
 - **分类:** 风格、物理与声音
 - **发布账号:** [@k_kaori_dododo](https://x.com/k_kaori_dododo)

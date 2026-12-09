@@ -1,8 +1,8 @@
-<a id="case-83"></a>
+<a id="case-81"></a>
 
 # Une boule de bowling dans l’espace lointain, avec le même prompt pour les deux modèles
 
-[Voir la vidéo complète](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Source originale](https://x.com/YouArtStudio/status/2126362797646757983) · [Revenir à la galerie](../../README_fr.md#case-83)
+[Voir la vidéo complète](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Source originale](https://x.com/YouArtStudio/status/2126362797646757983) · [Revenir à la galerie](../../README_fr.md#case-81)
 
 - **Catégorie:** Comparaisons de modèles
 - **Compte de publication:** [@YouArtStudio](https://x.com/YouArtStudio)

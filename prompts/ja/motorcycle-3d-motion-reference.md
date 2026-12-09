@@ -1,8 +1,8 @@
-<a id="case-70"></a>
+<a id="case-69"></a>
 
 # 3Dリファレンスを使ったバイクの動き
 
-[動画をすべて見る](https://x.com/ZaraIrahh/status/2125831199247741365/video/1) · [元の出典](https://x.com/ZaraIrahh/status/2125831199247741365) · [ギャラリーに戻る](../../README_ja.md#case-70)
+[動画をすべて見る](https://x.com/ZaraIrahh/status/2125831199247741365/video/1) · [元の出典](https://x.com/ZaraIrahh/status/2125831199247741365) · [ギャラリーに戻る](../../README_ja.md#case-69)
 
 - **カテゴリ:** 参照素材による制御
 - **投稿者:** [@ZaraIrahh](https://x.com/ZaraIrahh)

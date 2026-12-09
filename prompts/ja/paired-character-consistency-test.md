@@ -1,8 +1,8 @@
-<a id="case-73"></a>
+<a id="case-72"></a>
 
 # 10秒の映像2本で比べるキャラクターの一貫性
 
-[動画をすべて見る](https://x.com/mirali6is/status/2125866071609795068/video/1) · [元の出典](https://x.com/mirali6is/status/2125866071609795068) · [ギャラリーに戻る](../../README_ja.md#case-73)
+[動画をすべて見る](https://x.com/mirali6is/status/2125866071609795068/video/1) · [元の出典](https://x.com/mirali6is/status/2125866071609795068) · [ギャラリーに戻る](../../README_ja.md#case-72)
 
 - **カテゴリ:** モデル比較
 - **投稿者:** [@mirali6is](https://x.com/mirali6is)

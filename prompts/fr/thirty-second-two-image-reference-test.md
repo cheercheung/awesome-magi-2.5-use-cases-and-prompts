@@ -1,8 +1,8 @@
-<a id="case-99"></a>
+<a id="case-96"></a>
 
 # Essai de 30 secondes avec des références de personnage et de décor
 
-[Voir la vidéo complète](https://x.com/8co28/status/2126996337157919064/video/2) · [Source originale](https://x.com/8co28/status/2126996337157919064) · [Revenir à la galerie](../../README_fr.md#case-99)
+[Voir la vidéo complète](https://x.com/8co28/status/2126996337157919064/video/2) · [Source originale](https://x.com/8co28/status/2126996337157919064) · [Revenir à la galerie](../../README_fr.md#case-96)
 
 - **Catégorie:** Contrôle par références
 - **Compte de publication:** [@8co28](https://x.com/8co28)

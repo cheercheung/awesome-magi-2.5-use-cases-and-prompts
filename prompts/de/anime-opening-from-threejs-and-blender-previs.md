@@ -1,8 +1,8 @@
-<a id="case-97"></a>
+<a id="case-95"></a>
 
 # Anime-Intro mit Vorvisualisierung in Three.js und Blender
 
-[Vollständiges Video ansehen](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [Originalquelle](https://x.com/MiraMusic_AI/status/2126907369246642185) · [Zurück zur Galerie](../../README_de.md#case-97)
+[Vollständiges Video ansehen](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [Originalquelle](https://x.com/MiraMusic_AI/status/2126907369246642185) · [Zurück zur Galerie](../../README_de.md#case-95)
 
 - **Kategorie:** Blender-Previs
 - **Veröffentlichendes Konto:** [@MiraMusic_AI](https://x.com/MiraMusic_AI)

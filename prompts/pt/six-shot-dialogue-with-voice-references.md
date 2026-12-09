@@ -1,8 +1,8 @@
-<a id="case-90"></a>
+<a id="case-88"></a>
 
 # Diálogo em seis planos com duas referências de voz
 
-[Assistir ao vídeo completo](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [Fonte original](https://x.com/HBCoop_/status/2126722578249347073) · [Voltar à galeria](../../README_pt.md#case-90)
+[Assistir ao vídeo completo](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [Fonte original](https://x.com/HBCoop_/status/2126722578249347073) · [Voltar à galeria](../../README_pt.md#case-88)
 
 - **Categoria:** Estilo, física e áudio
 - **Conta que publicou:** [@HBCoop_](https://x.com/HBCoop_)

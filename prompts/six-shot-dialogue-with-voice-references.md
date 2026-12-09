@@ -1,8 +1,8 @@
-<a id="case-90"></a>
+<a id="case-88"></a>
 
 # Six-shot dialogue with two voice references
 
-[Watch full video](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [Original source](https://x.com/HBCoop_/status/2126722578249347073) · [Back to gallery](../README.md#case-90)
+[Watch full video](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [Original source](https://x.com/HBCoop_/status/2126722578249347073) · [Back to gallery](../README.md#case-88)
 
 - **Category:** Style, Physics and Audio
 - **Posting account:** [@HBCoop_](https://x.com/HBCoop_)

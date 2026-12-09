@@ -1,8 +1,8 @@
-<a id="case-70"></a>
+<a id="case-69"></a>
 
 # 3D 레퍼런스로 구현한 오토바이 움직임
 
-[전체 영상 보기](https://x.com/ZaraIrahh/status/2125831199247741365/video/1) · [원문 보기](https://x.com/ZaraIrahh/status/2125831199247741365) · [갤러리로 돌아가기](../../README_ko.md#case-70)
+[전체 영상 보기](https://x.com/ZaraIrahh/status/2125831199247741365/video/1) · [원문 보기](https://x.com/ZaraIrahh/status/2125831199247741365) · [갤러리로 돌아가기](../../README_ko.md#case-69)
 
 - **분류:** 참조 제어
 - **게시 계정:** [@ZaraIrahh](https://x.com/ZaraIrahh)

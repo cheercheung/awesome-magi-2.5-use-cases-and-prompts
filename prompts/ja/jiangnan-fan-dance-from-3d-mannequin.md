@@ -1,8 +1,8 @@
-<a id="case-87"></a>
+<a id="case-85"></a>
 
 # 3Dマネキンから江南の扇の舞へ
 
-[動画をすべて見る](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [元の出典](https://x.com/sexinfochina/status/2126530927916720365) · [ギャラリーに戻る](../../README_ja.md#case-87)
+[動画をすべて見る](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [元の出典](https://x.com/sexinfochina/status/2126530927916720365) · [ギャラリーに戻る](../../README_ja.md#case-85)
 
 - **カテゴリ:** 参照素材による制御
 - **投稿者:** [@sexinfochina](https://x.com/sexinfochina)

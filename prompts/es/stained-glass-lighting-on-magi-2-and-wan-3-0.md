@@ -1,8 +1,8 @@
-<a id="case-62"></a>
+<a id="case-61"></a>
 
 # Luz de vitrales con MAGI-2 y Wan 3.0
 
-[Ver el vídeo completo](https://x.com/nicravesh/status/2125299456316715315/video/1) · [Fuente original](https://x.com/nicravesh/status/2125299456316715315) · [Volver a la galería](../../README_es.md#case-62)
+[Ver el vídeo completo](https://x.com/nicravesh/status/2125299456316715315/video/1) · [Fuente original](https://x.com/nicravesh/status/2125299456316715315) · [Volver a la galería](../../README_es.md#case-61)
 
 - **Categoría:** Comparaciones de modelos
 - **Cuenta que publicó:** [@nicravesh](https://x.com/nicravesh)

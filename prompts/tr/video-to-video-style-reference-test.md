@@ -1,8 +1,8 @@
-<a id="case-71"></a>
+<a id="case-70"></a>
 
 # Videodan videoya üretimde stil referansı denemeleri
 
-[Videonun tamamını izle](https://x.com/craftcapitallab/status/2125960322506973414/video/1) · [Özgün kaynak](https://x.com/craftcapitallab/status/2125960322506973414) · [Galeriye dön](../../README_tr.md#case-71)
+[Videonun tamamını izle](https://x.com/craftcapitallab/status/2125960322506973414/video/1) · [Özgün kaynak](https://x.com/craftcapitallab/status/2125960322506973414) · [Galeriye dön](../../README_tr.md#case-70)
 
 - **Kategori:** Referansla kontrol
 - **Paylaşan hesap:** [@craftcapitallab](https://x.com/craftcapitallab)

@@ -1,8 +1,8 @@
-<a id="case-79"></a>
+<a id="case-77"></a>
 
 # Una breve demostración de canto
 
-[Ver el vídeo completo](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [Fuente original](https://x.com/k_kaori_dododo/status/2126237887540982018) · [Volver a la galería](../../README_es.md#case-79)
+[Ver el vídeo completo](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [Fuente original](https://x.com/k_kaori_dododo/status/2126237887540982018) · [Volver a la galería](../../README_es.md#case-77)
 
 - **Categoría:** Estilo, física y audio
 - **Cuenta que publicó:** [@k_kaori_dododo](https://x.com/k_kaori_dododo)

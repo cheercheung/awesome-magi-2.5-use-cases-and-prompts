@@ -1,0 +1,31 @@
+<a id="case-447"></a>
+
+# A Bus on a Collapsing Bridge
+
+[Watch full video](https://x.com/Hope_Ai01/status/2127865733858394435/video/1) · [Original source](https://x.com/Hope_Ai01/status/2127865733858394435) · [Back to gallery](../README.md#case-447)
+
+- **Category:** Stories and Characters
+- **Posting account:** [@Hope_Ai01](https://x.com/Hope_Ai01)
+
+<a href="https://x.com/Hope_Ai01/status/2127865733858394435/video/1"><img src="https://pbs.twimg.com/amplify_video_thumb/2127865265321021440/img/akHEUXD1z_z5IqWM.jpg" alt="A Bus on a Collapsing Bridge"></a>
+
+
+
+## Prompt
+
+```
+Cinematic thriller sequence set on a massive rusty steel arch bridge over dark, churning river water at night during heavy rain. Warm amber streetlights glow through mist and rain. A yellow bus labeled "14" drives across the wet asphalt road while deep cracks spread across the pavement. A male construction worker in a white hard hat and high-visibility orange safety vest runs toward the bus and urgently helps passengers exit one by one while a female officer in a dark blue uniform sits in the driver's seat. As the road fractures violently and snaps cables, a huge slab of the bridge deck collapses into the dark river with a massive splash while the bus stops right at the edge. The officer steps out into the rain toward the worker. Moody color grading with deep teal shadows and warm amber highlights, realistic water spray, dramatic camera movements, high-tension live-action film look.
+2. Scene-by-Scene Prompts
+Opening & Structural Tension (00:00 – 00:03):
+High-angle wide shot of a dark rusty steel arch bridge over turbulent river water at night in pouring rain, a yellow bus with bright headlights crossing the wet deck, cutting to a tight close-up of rain-soaked heavy steel bolts and rivets on the bridge structure with warm bokeh lights in the background, cinematic thriller lighting.
+Evacuation & Cracks (00:04 – 00:12):
+Low-angle tracking shot on a cracked wet bridge road at night in heavy rain as a male worker in a white hard hat and orange reflective vest runs up to a yellow bus, helping passengers climb out onto the asphalt while a female officer in a dark uniform watches from the driver's seat, urgent dialogue, dramatic rain and mist.
+The Collapse & Near Miss (00:13 – 00:25):
+Intense dramatic action sequence on a crumbling steel bridge at night in heavy rain: deep fissures open in the road, a snapped cable whips across, the yellow bus numbered "14" halts near the edge as the officer grips the steering wheel, and a massive section of fractured roadway plunges into the dark river below with a huge splash of water and debris.
+Aftermath & Relief (00:26 – 00:29):
+Medium shot in pouring rain at night as the female uniform officer steps out of the yellow bus and walks forward past the worker near the front of the bus, soaking wet, moody teal and amber cinematic lighting, followed by a clean black title card reading "IRON BRIDGE" in bold white sans-serif letters.
+```
+
+## Notes
+
+The creator generated a rainy bridge-collapse sequence with a numbered bus and a worker in a high-visibility vest, and shared the source prompt.

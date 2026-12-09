@@ -1,8 +1,8 @@
-<a id="case-96"></a>
+<a id="case-94"></a>
 
 # Humor seco com um guarda-chuva em Londres
 
-[Assistir ao vídeo completo](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [Fonte original](https://x.com/meng_dagg695/status/2126931669081112858) · [Voltar à galeria](../../README_pt.md#case-96)
+[Assistir ao vídeo completo](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [Fonte original](https://x.com/meng_dagg695/status/2126931669081112858) · [Voltar à galeria](../../README_pt.md#case-94)
 
 - **Categoria:** Câmera e edição
 - **Conta que publicou:** [@meng_dagg695](https://x.com/meng_dagg695)

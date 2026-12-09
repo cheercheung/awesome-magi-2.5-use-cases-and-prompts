@@ -1,8 +1,8 @@
-<a id="case-62"></a>
+<a id="case-61"></a>
 
 # Licht durch Buntglas mit MAGI-2 und Wan 3.0
 
-[Vollständiges Video ansehen](https://x.com/nicravesh/status/2125299456316715315/video/1) · [Originalquelle](https://x.com/nicravesh/status/2125299456316715315) · [Zurück zur Galerie](../../README_de.md#case-62)
+[Vollständiges Video ansehen](https://x.com/nicravesh/status/2125299456316715315/video/1) · [Originalquelle](https://x.com/nicravesh/status/2125299456316715315) · [Zurück zur Galerie](../../README_de.md#case-61)
 
 - **Kategorie:** Modellvergleiche
 - **Veröffentlichendes Konto:** [@nicravesh](https://x.com/nicravesh)

@@ -1,8 +1,8 @@
-<a id="case-103"></a>
+<a id="case-100"></a>
 
 # Magische Beleuchtung im Vergleich bei einer Mischung aus 2D- und 3D-Animation
 
-[Vollständiges Video ansehen](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [Originalquelle](https://x.com/AIllusionC/status/2127156479337869616) · [Zurück zur Galerie](../../README_de.md#case-103)
+[Vollständiges Video ansehen](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [Originalquelle](https://x.com/AIllusionC/status/2127156479337869616) · [Zurück zur Galerie](../../README_de.md#case-100)
 
 - **Kategorie:** Modellvergleiche
 - **Veröffentlichendes Konto:** [@AIllusionC](https://x.com/AIllusionC)

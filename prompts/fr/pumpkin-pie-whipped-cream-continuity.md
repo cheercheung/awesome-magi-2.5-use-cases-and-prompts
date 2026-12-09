@@ -1,8 +1,8 @@
-<a id="case-82"></a>
+<a id="case-80"></a>
 
 # Tarte à la citrouille : continuité de la crème fouettée entre les plans
 
-[Voir la vidéo complète](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Source originale](https://x.com/omidaziz/status/2126360402309328977) · [Revenir à la galerie](../../README_fr.md#case-82)
+[Voir la vidéo complète](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Source originale](https://x.com/omidaziz/status/2126360402309328977) · [Revenir à la galerie](../../README_fr.md#case-80)
 
 - **Catégorie:** Comparaisons de modèles
 - **Compte de publication:** [@omidaziz](https://x.com/omidaziz)

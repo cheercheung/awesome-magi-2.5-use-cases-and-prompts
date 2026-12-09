@@ -1,8 +1,8 @@
-<a id="case-96"></a>
+<a id="case-94"></a>
 
 # 倫敦雨傘喜劇：面不改色的三個場景
 
-[觀看完整影片](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [查看原始來源](https://x.com/meng_dagg695/status/2126931669081112858) · [返回案例庫](../../README_zh-TW.md#case-96)
+[觀看完整影片](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [查看原始來源](https://x.com/meng_dagg695/status/2126931669081112858) · [返回案例庫](../../README_zh-TW.md#case-94)
 
 - **分類:** 運鏡與剪輯
 - **發布帳號:** [@meng_dagg695](https://x.com/meng_dagg695)

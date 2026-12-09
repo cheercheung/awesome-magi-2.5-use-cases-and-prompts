@@ -1,8 +1,8 @@
-<a id="case-72"></a>
+<a id="case-71"></a>
 
 # 물속에서 잉크가 고래 형태로 변하는 장면
 
-[전체 영상 보기](https://x.com/PUNPUNinuhime/status/2125911190325064002/video/1) · [원문 보기](https://x.com/PUNPUNinuhime/status/2125911190325064002) · [갤러리로 돌아가기](../../README_ko.md#case-72)
+[전체 영상 보기](https://x.com/PUNPUNinuhime/status/2125911190325064002/video/1) · [원문 보기](https://x.com/PUNPUNinuhime/status/2125911190325064002) · [갤러리로 돌아가기](../../README_ko.md#case-71)
 
 - **분류:** 스타일·물리·오디오
 - **게시 계정:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

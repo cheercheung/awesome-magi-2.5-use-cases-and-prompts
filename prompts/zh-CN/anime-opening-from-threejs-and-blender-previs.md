@@ -1,8 +1,8 @@
-<a id="case-97"></a>
+<a id="case-95"></a>
 
 # 用 Three.js 和 Blender 预演制作动画片头
 
-[观看完整视频](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [查看原始来源](https://x.com/MiraMusic_AI/status/2126907369246642185) · [返回案例库](../../README_zh-CN.md#case-97)
+[观看完整视频](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [查看原始来源](https://x.com/MiraMusic_AI/status/2126907369246642185) · [返回案例库](../../README_zh-CN.md#case-95)
 
 - **分类:** Blender 预演
 - **发布账号:** [@MiraMusic_AI](https://x.com/MiraMusic_AI)

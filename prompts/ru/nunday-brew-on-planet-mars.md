@@ -1,8 +1,8 @@
-<a id="case-94"></a>
+<a id="case-92"></a>
 
 # Марсианская кофейня Nunday Brew
 
-[Смотреть полное видео](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [Оригинальный источник](https://x.com/AstroAatif/status/2127037132233441345) · [Вернуться в галерею](../../README_ru.md#case-94)
+[Смотреть полное видео](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [Оригинальный источник](https://x.com/AstroAatif/status/2127037132233441345) · [Вернуться в галерею](../../README_ru.md#case-92)
 
 - **Категория:** Сюжеты и персонажи
 - **Аккаунт публикации:** [@AstroAatif](https://x.com/AstroAatif)

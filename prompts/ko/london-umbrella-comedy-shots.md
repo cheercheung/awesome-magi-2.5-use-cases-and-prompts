@@ -1,8 +1,8 @@
-<a id="case-96"></a>
+<a id="case-94"></a>
 
 # 무표정한 연기가 돋보이는 런던 우산 코미디
 
-[전체 영상 보기](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [원문 보기](https://x.com/meng_dagg695/status/2126931669081112858) · [갤러리로 돌아가기](../../README_ko.md#case-96)
+[전체 영상 보기](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [원문 보기](https://x.com/meng_dagg695/status/2126931669081112858) · [갤러리로 돌아가기](../../README_ko.md#case-94)
 
 - **분류:** 카메라와 편집
 - **게시 계정:** [@meng_dagg695](https://x.com/meng_dagg695)

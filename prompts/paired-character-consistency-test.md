@@ -1,8 +1,8 @@
-<a id="case-73"></a>
+<a id="case-72"></a>
 
 # Character consistency in two 10-second takes
 
-[Watch full video](https://x.com/mirali6is/status/2125866071609795068/video/1) · [Original source](https://x.com/mirali6is/status/2125866071609795068) · [Back to gallery](../README.md#case-73)
+[Watch full video](https://x.com/mirali6is/status/2125866071609795068/video/1) · [Original source](https://x.com/mirali6is/status/2125866071609795068) · [Back to gallery](../README.md#case-72)
 
 - **Category:** Model Comparisons
 - **Posting account:** [@mirali6is](https://x.com/mirali6is)

@@ -1,8 +1,8 @@
-<a id="case-91"></a>
+<a id="case-89"></a>
 
 # 피겨스케이팅 클립의 표정과 움직임 테스트
 
-[전체 영상 보기](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [원문 보기](https://x.com/02Mituki12/status/2126512152412668197) · [갤러리로 돌아가기](../../README_ko.md#case-91)
+[전체 영상 보기](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [원문 보기](https://x.com/02Mituki12/status/2126512152412668197) · [갤러리로 돌아가기](../../README_ko.md#case-89)
 
 - **분류:** 스타일·물리·오디오
 - **게시 계정:** [@02Mituki12](https://x.com/02Mituki12)

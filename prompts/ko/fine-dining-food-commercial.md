@@ -1,8 +1,8 @@
-<a id="case-64"></a>
+<a id="case-63"></a>
 
 # 15초 파인 다이닝 광고
 
-[전체 영상 보기](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [원문 보기](https://x.com/ChillaiKalan__/status/2125853960187888050) · [갤러리로 돌아가기](../../README_ko.md#case-64)
+[전체 영상 보기](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [원문 보기](https://x.com/ChillaiKalan__/status/2125853960187888050) · [갤러리로 돌아가기](../../README_ko.md#case-63)
 
 - **분류:** 광고와 커머스
 - **게시 계정:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

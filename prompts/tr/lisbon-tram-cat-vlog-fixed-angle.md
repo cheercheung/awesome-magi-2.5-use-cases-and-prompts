@@ -1,8 +1,8 @@
-<a id="case-75"></a>
+<a id="case-73"></a>
 
 # Lizbon tramvayında sabit kamerayla çekilen kedi vlogu
 
-[Videonun tamamını izle](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Özgün kaynak](https://x.com/doctorwasif/status/2126304231179309362) · [Galeriye dön](../../README_tr.md#case-75)
+[Videonun tamamını izle](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Özgün kaynak](https://x.com/doctorwasif/status/2126304231179309362) · [Galeriye dön](../../README_tr.md#case-73)
 
 - **Kategori:** Kamera ve kurgu
 - **Paylaşan hesap:** [@doctorwasif](https://x.com/doctorwasif)

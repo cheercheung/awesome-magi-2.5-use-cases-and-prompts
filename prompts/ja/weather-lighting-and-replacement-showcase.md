@@ -1,8 +1,8 @@
-<a id="case-77"></a>
+<a id="case-75"></a>
 
 # 天候や照明の変更と被写体の差し替えデモ
 
-[動画をすべて見る](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [元の出典](https://x.com/YouArtStudio/status/2126333267938799904) · [ギャラリーに戻る](../../README_ja.md#case-77)
+[動画をすべて見る](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [元の出典](https://x.com/YouArtStudio/status/2126333267938799904) · [ギャラリーに戻る](../../README_ja.md#case-75)
 
 - **カテゴリ:** スタイル・物理・音声
 - **投稿者:** [@YouArtStudio](https://x.com/YouArtStudio)

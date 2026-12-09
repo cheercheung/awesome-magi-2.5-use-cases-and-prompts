@@ -1,8 +1,8 @@
-<a id="case-75"></a>
+<a id="case-73"></a>
 
 # Lisbon tram vlog with a cat and a fixed camera
 
-[Watch full video](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Original source](https://x.com/doctorwasif/status/2126304231179309362) · [Back to gallery](../README.md#case-75)
+[Watch full video](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Original source](https://x.com/doctorwasif/status/2126304231179309362) · [Back to gallery](../README.md#case-73)
 
 - **Category:** Camera and Editing
 - **Posting account:** [@doctorwasif](https://x.com/doctorwasif)

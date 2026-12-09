@@ -1,8 +1,8 @@
-<a id="case-61"></a>
+<a id="case-60"></a>
 
 # Реклама домика на дереве и камеры в двух моделях
 
-[Смотреть полное видео](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [Оригинальный источник](https://x.com/maxxmalist/status/2125342186514301268) · [Вернуться в галерею](../../README_ru.md#case-61)
+[Смотреть полное видео](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [Оригинальный источник](https://x.com/maxxmalist/status/2125342186514301268) · [Вернуться в галерею](../../README_ru.md#case-60)
 
 - **Категория:** Сравнения моделей
 - **Аккаунт публикации:** [@maxxmalist](https://x.com/maxxmalist)

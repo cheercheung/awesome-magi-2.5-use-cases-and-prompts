@@ -1,8 +1,8 @@
-<a id="case-80"></a>
+<a id="case-78"></a>
 
 # Três cenas comparadas com os mesmos prompts e referências
 
-[Assistir ao vídeo completo](https://x.com/SOUTSULab/status/2126226524164575694/video/1) · [Fonte original](https://x.com/SOUTSULab/status/2126226524164575694) · [Voltar à galeria](../../README_pt.md#case-80)
+[Assistir ao vídeo completo](https://x.com/SOUTSULab/status/2126226524164575694/video/1) · [Fonte original](https://x.com/SOUTSULab/status/2126226524164575694) · [Voltar à galeria](../../README_pt.md#case-78)
 
 - **Categoria:** Comparações de modelos
 - **Conta que publicou:** [@SOUTSULab](https://x.com/SOUTSULab)

@@ -1,8 +1,8 @@
-<a id="case-103"></a>
+<a id="case-100"></a>
 
 # Магическое освещение в анимации с элементами 2D и 3D
 
-[Смотреть полное видео](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [Оригинальный источник](https://x.com/AIllusionC/status/2127156479337869616) · [Вернуться в галерею](../../README_ru.md#case-103)
+[Смотреть полное видео](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [Оригинальный источник](https://x.com/AIllusionC/status/2127156479337869616) · [Вернуться в галерею](../../README_ru.md#case-100)
 
 - **Категория:** Сравнения моделей
 - **Аккаунт публикации:** [@AIllusionC](https://x.com/AIllusionC)

@@ -1,8 +1,8 @@
-<a id="case-64"></a>
+<a id="case-63"></a>
 
 # 15-Sekunden-Werbespot für gehobene Küche
 
-[Vollständiges Video ansehen](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Originalquelle](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Zurück zur Galerie](../../README_de.md#case-64)
+[Vollständiges Video ansehen](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Originalquelle](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Zurück zur Galerie](../../README_de.md#case-63)
 
 - **Kategorie:** Werbung und Handel
 - **Veröffentlichendes Konto:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

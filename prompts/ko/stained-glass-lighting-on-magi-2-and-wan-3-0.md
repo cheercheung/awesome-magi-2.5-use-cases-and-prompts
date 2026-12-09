@@ -1,8 +1,8 @@
-<a id="case-62"></a>
+<a id="case-61"></a>
 
 # 스테인드글라스 조명을 MAGI-2와 Wan 3.0으로 비교
 
-[전체 영상 보기](https://x.com/nicravesh/status/2125299456316715315/video/1) · [원문 보기](https://x.com/nicravesh/status/2125299456316715315) · [갤러리로 돌아가기](../../README_ko.md#case-62)
+[전체 영상 보기](https://x.com/nicravesh/status/2125299456316715315/video/1) · [원문 보기](https://x.com/nicravesh/status/2125299456316715315) · [갤러리로 돌아가기](../../README_ko.md#case-61)
 
 - **분류:** 모델 비교
 - **게시 계정:** [@nicravesh](https://x.com/nicravesh)

@@ -1,8 +1,8 @@
-<a id="case-83"></a>
+<a id="case-81"></a>
 
 # Bola de boliche no espaço profundo: comparação com o mesmo prompt
 
-[Assistir ao vídeo completo](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Fonte original](https://x.com/YouArtStudio/status/2126362797646757983) · [Voltar à galeria](../../README_pt.md#case-83)
+[Assistir ao vídeo completo](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Fonte original](https://x.com/YouArtStudio/status/2126362797646757983) · [Voltar à galeria](../../README_pt.md#case-81)
 
 - **Categoria:** Comparações de modelos
 - **Conta que publicou:** [@YouArtStudio](https://x.com/YouArtStudio)

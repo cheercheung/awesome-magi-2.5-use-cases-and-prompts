@@ -1,8 +1,8 @@
-<a id="case-97"></a>
+<a id="case-95"></a>
 
 # Заставка аниме с превизом в Three.js и Blender
 
-[Смотреть полное видео](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [Оригинальный источник](https://x.com/MiraMusic_AI/status/2126907369246642185) · [Вернуться в галерею](../../README_ru.md#case-97)
+[Смотреть полное видео](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [Оригинальный источник](https://x.com/MiraMusic_AI/status/2126907369246642185) · [Вернуться в галерею](../../README_ru.md#case-95)
 
 - **Категория:** Превиз в Blender
 - **Аккаунт публикации:** [@MiraMusic_AI](https://x.com/MiraMusic_AI)

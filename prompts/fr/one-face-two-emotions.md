@@ -1,8 +1,8 @@
-<a id="case-100"></a>
+<a id="case-97"></a>
 
 # Un visage qui exprime deux émotions
 
-[Voir la vidéo complète](https://x.com/Miatech0/status/2126993752158081154/video/1) · [Source originale](https://x.com/Miatech0/status/2126993752158081154) · [Revenir à la galerie](../../README_fr.md#case-100)
+[Voir la vidéo complète](https://x.com/Miatech0/status/2126993752158081154/video/1) · [Source originale](https://x.com/Miatech0/status/2126993752158081154) · [Revenir à la galerie](../../README_fr.md#case-97)
 
 - **Catégorie:** Style, physique et audio
 - **Compte de publication:** [@Miatech0](https://x.com/Miatech0)

@@ -1,8 +1,8 @@
-<a id="case-85"></a>
+<a id="case-83"></a>
 
 # プロンプトの時間指定を0.1秒刻みでテスト
 
-[動画をすべて見る](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [元の出典](https://x.com/AwajiAqua/status/2126626289339773333) · [ギャラリーに戻る](../../README_ja.md#case-85)
+[動画をすべて見る](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [元の出典](https://x.com/AwajiAqua/status/2126626289339773333) · [ギャラリーに戻る](../../README_ja.md#case-83)
 
 - **カテゴリ:** カメラと編集
 - **投稿者:** [@AwajiAqua](https://x.com/AwajiAqua)

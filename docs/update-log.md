@@ -1,5 +1,11 @@
 # Update log
 
+## 2026-12-09
+
+- Added 578 video cases, including 18 with original prompts and 157 model comparisons.
+- Updated all 11 gallery editions and added 6358 localized case pages.
+- Removed three cases after their original X posts and playback pages became unavailable: Skateboarding through backlit rain, A dog stands up to the Grim Reaper, and FOLDED KINGDOM with first and last frames.
+
 ## 2026-11-30
 
 - Added 10 video cases, including two model comparisons and one case with the author’s three original prompts.

@@ -1,8 +1,8 @@
-<a id="case-90"></a>
+<a id="case-88"></a>
 
 # 用兩段聲音參考生成六鏡頭對話
 
-[觀看完整影片](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [查看原始來源](https://x.com/HBCoop_/status/2126722578249347073) · [返回案例庫](../../README_zh-TW.md#case-90)
+[觀看完整影片](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [查看原始來源](https://x.com/HBCoop_/status/2126722578249347073) · [返回案例庫](../../README_zh-TW.md#case-88)
 
 - **分類:** 風格、物理與聲音
 - **發布帳號:** [@HBCoop_](https://x.com/HBCoop_)

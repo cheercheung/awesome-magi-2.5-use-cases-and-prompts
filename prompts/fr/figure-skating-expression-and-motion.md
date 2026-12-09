@@ -1,8 +1,8 @@
-<a id="case-91"></a>
+<a id="case-89"></a>
 
 # Un essai d’expression et de mouvement en patinage artistique
 
-[Voir la vidéo complète](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [Source originale](https://x.com/02Mituki12/status/2126512152412668197) · [Revenir à la galerie](../../README_fr.md#case-91)
+[Voir la vidéo complète](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [Source originale](https://x.com/02Mituki12/status/2126512152412668197) · [Revenir à la galerie](../../README_fr.md#case-89)
 
 - **Catégorie:** Style, physique et audio
 - **Compte de publication:** [@02Mituki12](https://x.com/02Mituki12)

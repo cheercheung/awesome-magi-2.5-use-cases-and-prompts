@@ -1,8 +1,8 @@
-<a id="case-80"></a>
+<a id="case-78"></a>
 
 # 同じプロンプトと参照画像で3つのシーンを比較
 
-[動画をすべて見る](https://x.com/SOUTSULab/status/2126226524164575694/video/1) · [元の出典](https://x.com/SOUTSULab/status/2126226524164575694) · [ギャラリーに戻る](../../README_ja.md#case-80)
+[動画をすべて見る](https://x.com/SOUTSULab/status/2126226524164575694/video/1) · [元の出典](https://x.com/SOUTSULab/status/2126226524164575694) · [ギャラリーに戻る](../../README_ja.md#case-78)
 
 - **カテゴリ:** モデル比較
 - **投稿者:** [@SOUTSULab](https://x.com/SOUTSULab)

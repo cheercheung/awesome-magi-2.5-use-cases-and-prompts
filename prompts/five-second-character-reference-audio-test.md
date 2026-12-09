@@ -1,8 +1,8 @@
-<a id="case-89"></a>
+<a id="case-87"></a>
 
 # Five-second character references and an audio test
 
-[Watch full video](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [Original source](https://x.com/poruru_ai/status/2126705422396768331) · [Back to gallery](../README.md#case-89)
+[Watch full video](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [Original source](https://x.com/poruru_ai/status/2126705422396768331) · [Back to gallery](../README.md#case-87)
 
 - **Category:** Reference Control
 - **Posting account:** [@poruru_ai](https://x.com/poruru_ai)

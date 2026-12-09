@@ -1,8 +1,8 @@
-<a id="case-97"></a>
+<a id="case-95"></a>
 
 # Three.js ve Blender ön görselleştirmeli anime açılışı
 
-[Videonun tamamını izle](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [Özgün kaynak](https://x.com/MiraMusic_AI/status/2126907369246642185) · [Galeriye dön](../../README_tr.md#case-97)
+[Videonun tamamını izle](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [Özgün kaynak](https://x.com/MiraMusic_AI/status/2126907369246642185) · [Galeriye dön](../../README_tr.md#case-95)
 
 - **Kategori:** Blender ön görselleştirmesi
 - **Paylaşan hesap:** [@MiraMusic_AI](https://x.com/MiraMusic_AI)

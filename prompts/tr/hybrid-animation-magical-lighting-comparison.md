@@ -1,8 +1,8 @@
-<a id="case-103"></a>
+<a id="case-100"></a>
 
 # 2B ve 3B’yi birleştiren animasyonda büyülü ışık karşılaştırması
 
-[Videonun tamamını izle](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [Özgün kaynak](https://x.com/AIllusionC/status/2127156479337869616) · [Galeriye dön](../../README_tr.md#case-103)
+[Videonun tamamını izle](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [Özgün kaynak](https://x.com/AIllusionC/status/2127156479337869616) · [Galeriye dön](../../README_tr.md#case-100)
 
 - **Kategori:** Model karşılaştırmaları
 - **Paylaşan hesap:** [@AIllusionC](https://x.com/AIllusionC)

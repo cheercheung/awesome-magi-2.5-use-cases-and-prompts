@@ -1,8 +1,8 @@
-<a id="case-94"></a>
+<a id="case-92"></a>
 
 # Nunday Brew auf dem Mars
 
-[Vollständiges Video ansehen](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [Originalquelle](https://x.com/AstroAatif/status/2127037132233441345) · [Zurück zur Galerie](../../README_de.md#case-94)
+[Vollständiges Video ansehen](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [Originalquelle](https://x.com/AstroAatif/status/2127037132233441345) · [Zurück zur Galerie](../../README_de.md#case-92)
 
 - **Kategorie:** Geschichten und Figuren
 - **Veröffentlichendes Konto:** [@AstroAatif](https://x.com/AstroAatif)

@@ -1,8 +1,8 @@
-<a id="case-101"></a>
+<a id="case-98"></a>
 
 # The Electric Arena : danse sur une piste importée
 
-[Voir la vidéo complète](https://x.com/Vanina____/status/2126983653582320111/video/1) · [Source originale](https://x.com/Vanina____/status/2126983653582320111) · [Revenir à la galerie](../../README_fr.md#case-101)
+[Voir la vidéo complète](https://x.com/Vanina____/status/2126983653582320111/video/1) · [Source originale](https://x.com/Vanina____/status/2126983653582320111) · [Revenir à la galerie](../../README_fr.md#case-98)
 
 - **Catégorie:** Style, physique et audio
 - **Compte de publication:** [@Vanina____](https://x.com/Vanina____)

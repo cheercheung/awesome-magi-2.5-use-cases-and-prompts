@@ -1,8 +1,8 @@
-<a id="case-78"></a>
+<a id="case-76"></a>
 
 # 人物與背景一致性測試
 
-[觀看完整影片](https://x.com/CuiMao/status/2126240580846109138/video/1) · [查看原始來源](https://x.com/CuiMao/status/2126240580846109138) · [返回案例庫](../../README_zh-TW.md#case-78)
+[觀看完整影片](https://x.com/CuiMao/status/2126240580846109138/video/1) · [查看原始來源](https://x.com/CuiMao/status/2126240580846109138) · [返回案例庫](../../README_zh-TW.md#case-76)
 
 - **分類:** 參考素材控制
 - **發布帳號:** [@CuiMao](https://x.com/CuiMao)

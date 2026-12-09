@@ -1,8 +1,8 @@
-<a id="case-61"></a>
+<a id="case-60"></a>
 
 # Publicités de cabane et d’appareil photo avec deux modèles
 
-[Voir la vidéo complète](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [Source originale](https://x.com/maxxmalist/status/2125342186514301268) · [Revenir à la galerie](../../README_fr.md#case-61)
+[Voir la vidéo complète](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [Source originale](https://x.com/maxxmalist/status/2125342186514301268) · [Revenir à la galerie](../../README_fr.md#case-60)
 
 - **Catégorie:** Comparaisons de modèles
 - **Compte de publication:** [@maxxmalist](https://x.com/maxxmalist)

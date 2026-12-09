@@ -1,8 +1,8 @@
-<a id="case-68"></a>
+<a id="case-67"></a>
 
 # De la previsualización en Blender al vídeo fotorrealista
 
-[Ver el vídeo completo](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [Fuente original](https://x.com/ChillaiKalan__/status/2125966161892479140) · [Volver a la galería](../../README_es.md#case-68)
+[Ver el vídeo completo](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [Fuente original](https://x.com/ChillaiKalan__/status/2125966161892479140) · [Volver a la galería](../../README_es.md#case-67)
 
 - **Categoría:** Previsualización en Blender
 - **Cuenta que publicó:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

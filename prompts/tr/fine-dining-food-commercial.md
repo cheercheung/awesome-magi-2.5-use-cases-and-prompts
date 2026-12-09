@@ -1,8 +1,8 @@
-<a id="case-64"></a>
+<a id="case-63"></a>
 
 # 15 saniyelik gurme restoran reklamı
 
-[Videonun tamamını izle](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Özgün kaynak](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Galeriye dön](../../README_tr.md#case-64)
+[Videonun tamamını izle](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Özgün kaynak](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Galeriye dön](../../README_tr.md#case-63)
 
 - **Kategori:** Reklam ve ticaret
 - **Paylaşan hesap:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

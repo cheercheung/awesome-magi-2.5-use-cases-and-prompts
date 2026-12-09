@@ -1,8 +1,8 @@
-<a id="case-83"></a>
+<a id="case-81"></a>
 
 # Una bola de bolos en el espacio profundo: comparación con el mismo prompt
 
-[Ver el vídeo completo](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Fuente original](https://x.com/YouArtStudio/status/2126362797646757983) · [Volver a la galería](../../README_es.md#case-83)
+[Ver el vídeo completo](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Fuente original](https://x.com/YouArtStudio/status/2126362797646757983) · [Volver a la galería](../../README_es.md#case-81)
 
 - **Categoría:** Comparaciones de modelos
 - **Cuenta que publicó:** [@YouArtStudio](https://x.com/YouArtStudio)

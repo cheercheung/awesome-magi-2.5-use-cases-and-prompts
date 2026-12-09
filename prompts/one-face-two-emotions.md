@@ -1,8 +1,8 @@
-<a id="case-100"></a>
+<a id="case-97"></a>
 
 # One face showing two emotions
 
-[Watch full video](https://x.com/Miatech0/status/2126993752158081154/video/1) · [Original source](https://x.com/Miatech0/status/2126993752158081154) · [Back to gallery](../README.md#case-100)
+[Watch full video](https://x.com/Miatech0/status/2126993752158081154/video/1) · [Original source](https://x.com/Miatech0/status/2126993752158081154) · [Back to gallery](../README.md#case-97)
 
 - **Category:** Style, Physics and Audio
 - **Posting account:** [@Miatech0](https://x.com/Miatech0)

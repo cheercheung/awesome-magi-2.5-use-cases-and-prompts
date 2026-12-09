@@ -1,8 +1,8 @@
-<a id="case-83"></a>
+<a id="case-81"></a>
 
 # Derin uzayda bowling topu: aynı istemle karşılaştırma
 
-[Videonun tamamını izle](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Özgün kaynak](https://x.com/YouArtStudio/status/2126362797646757983) · [Galeriye dön](../../README_tr.md#case-83)
+[Videonun tamamını izle](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Özgün kaynak](https://x.com/YouArtStudio/status/2126362797646757983) · [Galeriye dön](../../README_tr.md#case-81)
 
 - **Kategori:** Model karşılaştırmaları
 - **Paylaşan hesap:** [@YouArtStudio](https://x.com/YouArtStudio)

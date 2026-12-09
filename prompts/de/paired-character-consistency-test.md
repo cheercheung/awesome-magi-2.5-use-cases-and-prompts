@@ -1,8 +1,8 @@
-<a id="case-73"></a>
+<a id="case-72"></a>
 
 # Figurenkonsistenz in zwei 10-Sekunden-Aufnahmen
 
-[Vollständiges Video ansehen](https://x.com/mirali6is/status/2125866071609795068/video/1) · [Originalquelle](https://x.com/mirali6is/status/2125866071609795068) · [Zurück zur Galerie](../../README_de.md#case-73)
+[Vollständiges Video ansehen](https://x.com/mirali6is/status/2125866071609795068/video/1) · [Originalquelle](https://x.com/mirali6is/status/2125866071609795068) · [Zurück zur Galerie](../../README_de.md#case-72)
 
 - **Kategorie:** Modellvergleiche
 - **Veröffentlichendes Konto:** [@mirali6is](https://x.com/mirali6is)

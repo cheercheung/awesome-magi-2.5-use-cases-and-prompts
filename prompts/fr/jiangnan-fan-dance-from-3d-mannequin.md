@@ -1,8 +1,8 @@
-<a id="case-87"></a>
+<a id="case-85"></a>
 
 # D’un mannequin 3D à une danse à l’éventail dans le Jiangnan
 
-[Voir la vidéo complète](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [Source originale](https://x.com/sexinfochina/status/2126530927916720365) · [Revenir à la galerie](../../README_fr.md#case-87)
+[Voir la vidéo complète](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [Source originale](https://x.com/sexinfochina/status/2126530927916720365) · [Revenir à la galerie](../../README_fr.md#case-85)
 
 - **Catégorie:** Contrôle par références
 - **Compte de publication:** [@sexinfochina](https://x.com/sexinfochina)

@@ -1,8 +1,8 @@
-<a id="case-101"></a>
+<a id="case-98"></a>
 
 # 取り込んだ楽曲に合わせて踊る「The Electric Arena」
 
-[動画をすべて見る](https://x.com/Vanina____/status/2126983653582320111/video/1) · [元の出典](https://x.com/Vanina____/status/2126983653582320111) · [ギャラリーに戻る](../../README_ja.md#case-101)
+[動画をすべて見る](https://x.com/Vanina____/status/2126983653582320111/video/1) · [元の出典](https://x.com/Vanina____/status/2126983653582320111) · [ギャラリーに戻る](../../README_ja.md#case-98)
 
 - **カテゴリ:** スタイル・物理・音声
 - **投稿者:** [@Vanina____](https://x.com/Vanina____)

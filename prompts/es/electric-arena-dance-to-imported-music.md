@@ -1,8 +1,8 @@
-<a id="case-101"></a>
+<a id="case-98"></a>
 
 # The Electric Arena: baile con una pista importada
 
-[Ver el vídeo completo](https://x.com/Vanina____/status/2126983653582320111/video/1) · [Fuente original](https://x.com/Vanina____/status/2126983653582320111) · [Volver a la galería](../../README_es.md#case-101)
+[Ver el vídeo completo](https://x.com/Vanina____/status/2126983653582320111/video/1) · [Fuente original](https://x.com/Vanina____/status/2126983653582320111) · [Volver a la galería](../../README_es.md#case-98)
 
 - **Categoría:** Estilo, física y audio
 - **Cuenta que publicó:** [@Vanina____](https://x.com/Vanina____)

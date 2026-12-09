@@ -1,8 +1,8 @@
-<a id="case-82"></a>
+<a id="case-80"></a>
 
 # Pumpkin pie: checking whipped cream continuity across cuts
 
-[Watch full video](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Original source](https://x.com/omidaziz/status/2126360402309328977) · [Back to gallery](../README.md#case-82)
+[Watch full video](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Original source](https://x.com/omidaziz/status/2126360402309328977) · [Back to gallery](../README.md#case-80)
 
 - **Category:** Model Comparisons
 - **Posting account:** [@omidaziz](https://x.com/omidaziz)

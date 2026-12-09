@@ -1,8 +1,8 @@
-<a id="case-77"></a>
+<a id="case-75"></a>
 
 # Démonstration de changements de météo et d’éclairage et de remplacement de sujets
 
-[Voir la vidéo complète](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [Source originale](https://x.com/YouArtStudio/status/2126333267938799904) · [Revenir à la galerie](../../README_fr.md#case-77)
+[Voir la vidéo complète](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [Source originale](https://x.com/YouArtStudio/status/2126333267938799904) · [Revenir à la galerie](../../README_fr.md#case-75)
 
 - **Catégorie:** Style, physique et audio
 - **Compte de publication:** [@YouArtStudio](https://x.com/YouArtStudio)

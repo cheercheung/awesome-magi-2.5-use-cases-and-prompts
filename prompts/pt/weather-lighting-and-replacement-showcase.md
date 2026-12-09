@@ -1,8 +1,8 @@
-<a id="case-77"></a>
+<a id="case-75"></a>
 
 # Demonstração de mudanças no clima, na iluminação e de substituição de elementos
 
-[Assistir ao vídeo completo](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [Fonte original](https://x.com/YouArtStudio/status/2126333267938799904) · [Voltar à galeria](../../README_pt.md#case-77)
+[Assistir ao vídeo completo](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [Fonte original](https://x.com/YouArtStudio/status/2126333267938799904) · [Voltar à galeria](../../README_pt.md#case-75)
 
 - **Categoria:** Estilo, física e áudio
 - **Conta que publicou:** [@YouArtStudio](https://x.com/YouArtStudio)

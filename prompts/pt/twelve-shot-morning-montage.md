@@ -1,8 +1,8 @@
-<a id="case-67"></a>
+<a id="case-66"></a>
 
 # Uma rotina matinal em 12 planos com câmera na mão
 
-[Assistir ao vídeo completo](https://x.com/john_my07/status/2125869111775461507/video/1) · [Fonte original](https://x.com/john_my07/status/2125869111775461507) · [Voltar à galeria](../../README_pt.md#case-67)
+[Assistir ao vídeo completo](https://x.com/john_my07/status/2125869111775461507/video/1) · [Fonte original](https://x.com/john_my07/status/2125869111775461507) · [Voltar à galeria](../../README_pt.md#case-66)
 
 - **Categoria:** Câmera e edição
 - **Conta que publicou:** [@john_my07](https://x.com/john_my07)

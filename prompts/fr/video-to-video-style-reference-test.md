@@ -1,8 +1,8 @@
-<a id="case-71"></a>
+<a id="case-70"></a>
 
 # Essais de génération vidéo à vidéo avec des références de style
 
-[Voir la vidéo complète](https://x.com/craftcapitallab/status/2125960322506973414/video/1) · [Source originale](https://x.com/craftcapitallab/status/2125960322506973414) · [Revenir à la galerie](../../README_fr.md#case-71)
+[Voir la vidéo complète](https://x.com/craftcapitallab/status/2125960322506973414/video/1) · [Source originale](https://x.com/craftcapitallab/status/2125960322506973414) · [Revenir à la galerie](../../README_fr.md#case-70)
 
 - **Catégorie:** Contrôle par références
 - **Compte de publication:** [@craftcapitallab](https://x.com/craftcapitallab)

@@ -1,8 +1,8 @@
-<a id="case-85"></a>
+<a id="case-83"></a>
 
 # Testing prompt timing in tenths of a second
 
-[Watch full video](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Original source](https://x.com/AwajiAqua/status/2126626289339773333) · [Back to gallery](../README.md#case-85)
+[Watch full video](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Original source](https://x.com/AwajiAqua/status/2126626289339773333) · [Back to gallery](../README.md#case-83)
 
 - **Category:** Camera and Editing
 - **Posting account:** [@AwajiAqua](https://x.com/AwajiAqua)

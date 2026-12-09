@@ -1,8 +1,8 @@
-<a id="case-89"></a>
+<a id="case-87"></a>
 
 # Beş saniyelik karakter referansları ve bir ses denemesi
 
-[Videonun tamamını izle](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [Özgün kaynak](https://x.com/poruru_ai/status/2126705422396768331) · [Galeriye dön](../../README_tr.md#case-89)
+[Videonun tamamını izle](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [Özgün kaynak](https://x.com/poruru_ai/status/2126705422396768331) · [Galeriye dön](../../README_tr.md#case-87)
 
 - **Kategori:** Referansla kontrol
 - **Paylaşan hesap:** [@poruru_ai](https://x.com/poruru_ai)

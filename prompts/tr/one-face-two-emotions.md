@@ -1,8 +1,8 @@
-<a id="case-100"></a>
+<a id="case-97"></a>
 
 # Tek yüzde iki duygu
 
-[Videonun tamamını izle](https://x.com/Miatech0/status/2126993752158081154/video/1) · [Özgün kaynak](https://x.com/Miatech0/status/2126993752158081154) · [Galeriye dön](../../README_tr.md#case-100)
+[Videonun tamamını izle](https://x.com/Miatech0/status/2126993752158081154/video/1) · [Özgün kaynak](https://x.com/Miatech0/status/2126993752158081154) · [Galeriye dön](../../README_tr.md#case-97)
 
 - **Kategori:** Stil, fizik ve ses
 - **Paylaşan hesap:** [@Miatech0](https://x.com/Miatech0)

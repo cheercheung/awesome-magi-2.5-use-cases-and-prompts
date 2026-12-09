@@ -1,8 +1,8 @@
-<a id="case-75"></a>
+<a id="case-73"></a>
 
 # 固定鏡位下的里斯本電車 Vlog：貓咪出遊
 
-[觀看完整影片](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [查看原始來源](https://x.com/doctorwasif/status/2126304231179309362) · [返回案例庫](../../README_zh-TW.md#case-75)
+[觀看完整影片](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [查看原始來源](https://x.com/doctorwasif/status/2126304231179309362) · [返回案例庫](../../README_zh-TW.md#case-73)
 
 - **分類:** 運鏡與剪輯
 - **發布帳號:** [@doctorwasif](https://x.com/doctorwasif)

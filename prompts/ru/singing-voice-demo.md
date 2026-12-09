@@ -1,8 +1,8 @@
-<a id="case-79"></a>
+<a id="case-77"></a>
 
 # Короткая демонстрация певческого голоса
 
-[Смотреть полное видео](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [Оригинальный источник](https://x.com/k_kaori_dododo/status/2126237887540982018) · [Вернуться в галерею](../../README_ru.md#case-79)
+[Смотреть полное видео](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [Оригинальный источник](https://x.com/k_kaori_dododo/status/2126237887540982018) · [Вернуться в галерею](../../README_ru.md#case-77)
 
 - **Категория:** Стиль, физика и звук
 - **Аккаунт публикации:** [@k_kaori_dododo](https://x.com/k_kaori_dododo)

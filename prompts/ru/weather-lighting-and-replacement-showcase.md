@@ -1,8 +1,8 @@
-<a id="case-77"></a>
+<a id="case-75"></a>
 
 # Демонстрация смены погоды, освещения и объектов
 
-[Смотреть полное видео](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [Оригинальный источник](https://x.com/YouArtStudio/status/2126333267938799904) · [Вернуться в галерею](../../README_ru.md#case-77)
+[Смотреть полное видео](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [Оригинальный источник](https://x.com/YouArtStudio/status/2126333267938799904) · [Вернуться в галерею](../../README_ru.md#case-75)
 
 - **Категория:** Стиль, физика и звук
 - **Аккаунт публикации:** [@YouArtStudio](https://x.com/YouArtStudio)

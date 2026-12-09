@@ -1,8 +1,8 @@
-<a id="case-78"></a>
+<a id="case-76"></a>
 
 # Karakter ve arka plan devamlılığı testi
 
-[Videonun tamamını izle](https://x.com/CuiMao/status/2126240580846109138/video/1) · [Özgün kaynak](https://x.com/CuiMao/status/2126240580846109138) · [Galeriye dön](../../README_tr.md#case-78)
+[Videonun tamamını izle](https://x.com/CuiMao/status/2126240580846109138/video/1) · [Özgün kaynak](https://x.com/CuiMao/status/2126240580846109138) · [Galeriye dön](../../README_tr.md#case-76)
 
 - **Kategori:** Referansla kontrol
 - **Paylaşan hesap:** [@CuiMao](https://x.com/CuiMao)

@@ -1,8 +1,8 @@
-<a id="case-65"></a>
+<a id="case-64"></a>
 
 # Распаковка косметики в стиле съёмки с рук
 
-[Смотреть полное видео](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [Оригинальный источник](https://x.com/doctorwasif/status/2125939559322247263) · [Вернуться в галерею](../../README_ru.md#case-65)
+[Смотреть полное видео](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [Оригинальный источник](https://x.com/doctorwasif/status/2125939559322247263) · [Вернуться в галерею](../../README_ru.md#case-64)
 
 - **Категория:** Реклама и коммерция
 - **Аккаунт публикации:** [@doctorwasif](https://x.com/doctorwasif)

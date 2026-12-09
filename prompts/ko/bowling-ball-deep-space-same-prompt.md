@@ -1,8 +1,8 @@
-<a id="case-83"></a>
+<a id="case-81"></a>
 
 # 깊은 우주로 굴러가는 볼링공: 같은 프롬프트로 비교
 
-[전체 영상 보기](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [원문 보기](https://x.com/YouArtStudio/status/2126362797646757983) · [갤러리로 돌아가기](../../README_ko.md#case-83)
+[전체 영상 보기](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [원문 보기](https://x.com/YouArtStudio/status/2126362797646757983) · [갤러리로 돌아가기](../../README_ko.md#case-81)
 
 - **분류:** 모델 비교
 - **게시 계정:** [@YouArtStudio](https://x.com/YouArtStudio)

@@ -1,8 +1,8 @@
-<a id="case-87"></a>
+<a id="case-85"></a>
 
 # De un maniquí 3D a una danza con abanico en Jiangnan
 
-[Ver el vídeo completo](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [Fuente original](https://x.com/sexinfochina/status/2126530927916720365) · [Volver a la galería](../../README_es.md#case-87)
+[Ver el vídeo completo](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [Fuente original](https://x.com/sexinfochina/status/2126530927916720365) · [Volver a la galería](../../README_es.md#case-85)
 
 - **Categoría:** Control con referencias
 - **Cuenta que publicó:** [@sexinfochina](https://x.com/sexinfochina)

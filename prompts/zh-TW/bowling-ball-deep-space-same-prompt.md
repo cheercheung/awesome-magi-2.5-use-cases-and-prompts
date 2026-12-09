@@ -1,8 +1,8 @@
-<a id="case-83"></a>
+<a id="case-81"></a>
 
 # 保齡球滾入深空：用相同提示詞比較
 
-[觀看完整影片](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [查看原始來源](https://x.com/YouArtStudio/status/2126362797646757983) · [返回案例庫](../../README_zh-TW.md#case-83)
+[觀看完整影片](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [查看原始來源](https://x.com/YouArtStudio/status/2126362797646757983) · [返回案例庫](../../README_zh-TW.md#case-81)
 
 - **分類:** 模型比較
 - **發布帳號:** [@YouArtStudio](https://x.com/YouArtStudio)

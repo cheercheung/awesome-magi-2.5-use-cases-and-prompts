@@ -1,8 +1,8 @@
-<a id="case-96"></a>
+<a id="case-94"></a>
 
 # Trockener Humor mit einem Regenschirm in London
 
-[Vollständiges Video ansehen](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [Originalquelle](https://x.com/meng_dagg695/status/2126931669081112858) · [Zurück zur Galerie](../../README_de.md#case-96)
+[Vollständiges Video ansehen](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [Originalquelle](https://x.com/meng_dagg695/status/2126931669081112858) · [Zurück zur Galerie](../../README_de.md#case-94)
 
 - **Kategorie:** Kamera und Schnitt
 - **Veröffentlichendes Konto:** [@meng_dagg695](https://x.com/meng_dagg695)

@@ -1,8 +1,8 @@
-<a id="case-83"></a>
+<a id="case-81"></a>
 
 # Шар для боулинга в далёком космосе: сравнение по одному промпту
 
-[Смотреть полное видео](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Оригинальный источник](https://x.com/YouArtStudio/status/2126362797646757983) · [Вернуться в галерею](../../README_ru.md#case-83)
+[Смотреть полное видео](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Оригинальный источник](https://x.com/YouArtStudio/status/2126362797646757983) · [Вернуться в галерею](../../README_ru.md#case-81)
 
 - **Категория:** Сравнения моделей
 - **Аккаунт публикации:** [@YouArtStudio](https://x.com/YouArtStudio)

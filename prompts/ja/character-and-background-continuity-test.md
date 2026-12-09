@@ -1,8 +1,8 @@
-<a id="case-78"></a>
+<a id="case-76"></a>
 
 # キャラクターと背景の一貫性テスト
 
-[動画をすべて見る](https://x.com/CuiMao/status/2126240580846109138/video/1) · [元の出典](https://x.com/CuiMao/status/2126240580846109138) · [ギャラリーに戻る](../../README_ja.md#case-78)
+[動画をすべて見る](https://x.com/CuiMao/status/2126240580846109138/video/1) · [元の出典](https://x.com/CuiMao/status/2126240580846109138) · [ギャラリーに戻る](../../README_ja.md#case-76)
 
 - **カテゴリ:** 参照素材による制御
 - **投稿者:** [@CuiMao](https://x.com/CuiMao)

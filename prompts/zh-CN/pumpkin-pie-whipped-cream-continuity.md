@@ -1,8 +1,8 @@
-<a id="case-82"></a>
+<a id="case-80"></a>
 
 # 南瓜派测试：切换镜头后打发奶油是否一致
 
-[观看完整视频](https://x.com/omidaziz/status/2126360402309328977/video/1) · [查看原始来源](https://x.com/omidaziz/status/2126360402309328977) · [返回案例库](../../README_zh-CN.md#case-82)
+[观看完整视频](https://x.com/omidaziz/status/2126360402309328977/video/1) · [查看原始来源](https://x.com/omidaziz/status/2126360402309328977) · [返回案例库](../../README_zh-CN.md#case-80)
 
 - **分类:** 模型对比
 - **发布账号:** [@omidaziz](https://x.com/omidaziz)

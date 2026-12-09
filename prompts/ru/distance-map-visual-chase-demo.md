@@ -1,8 +1,8 @@
-<a id="case-92"></a>
+<a id="case-90"></a>
 
 # Сцена погони с указанием расстояний
 
-[Смотреть полное видео](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [Оригинальный источник](https://x.com/TopviewAIhq/status/2126525740816765041) · [Вернуться в галерею](../../README_ru.md#case-92)
+[Смотреть полное видео](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [Оригинальный источник](https://x.com/TopviewAIhq/status/2126525740816765041) · [Вернуться в галерею](../../README_ru.md#case-90)
 
 - **Категория:** Стиль, физика и звук
 - **Аккаунт публикации:** [@TopviewAIhq](https://x.com/TopviewAIhq)

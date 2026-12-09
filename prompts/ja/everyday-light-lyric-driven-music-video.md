@@ -1,8 +1,8 @@
-<a id="case-76"></a>
+<a id="case-74"></a>
 
 # EVERYDAY LIGHT：歌詞に合わせて構成したMV
 
-[動画をすべて見る](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [元の出典](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [ギャラリーに戻る](../../README_ja.md#case-76)
+[動画をすべて見る](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [元の出典](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [ギャラリーに戻る](../../README_ja.md#case-74)
 
 - **カテゴリ:** スタイル・物理・音声
 - **投稿者:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

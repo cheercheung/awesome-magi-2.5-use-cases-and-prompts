@@ -1,8 +1,8 @@
-<a id="case-65"></a>
+<a id="case-64"></a>
 
 # Desempaquetado de cosméticos con cámara en mano
 
-[Ver el vídeo completo](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [Fuente original](https://x.com/doctorwasif/status/2125939559322247263) · [Volver a la galería](../../README_es.md#case-65)
+[Ver el vídeo completo](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [Fuente original](https://x.com/doctorwasif/status/2125939559322247263) · [Volver a la galería](../../README_es.md#case-64)
 
 - **Categoría:** Publicidad y comercio
 - **Cuenta que publicó:** [@doctorwasif](https://x.com/doctorwasif)

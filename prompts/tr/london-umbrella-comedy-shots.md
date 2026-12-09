@@ -1,8 +1,8 @@
-<a id="case-96"></a>
+<a id="case-94"></a>
 
 # Londra’da şemsiyeli, ciddi ifadeli komedi
 
-[Videonun tamamını izle](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [Özgün kaynak](https://x.com/meng_dagg695/status/2126931669081112858) · [Galeriye dön](../../README_tr.md#case-96)
+[Videonun tamamını izle](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [Özgün kaynak](https://x.com/meng_dagg695/status/2126931669081112858) · [Galeriye dön](../../README_tr.md#case-94)
 
 - **Kategori:** Kamera ve kurgu
 - **Paylaşan hesap:** [@meng_dagg695](https://x.com/meng_dagg695)

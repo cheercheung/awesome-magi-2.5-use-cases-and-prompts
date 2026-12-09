@@ -1,8 +1,8 @@
-<a id="case-90"></a>
+<a id="case-88"></a>
 
 # Dialog in sechs Einstellungen mit zwei Stimmreferenzen
 
-[Vollständiges Video ansehen](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [Originalquelle](https://x.com/HBCoop_/status/2126722578249347073) · [Zurück zur Galerie](../../README_de.md#case-90)
+[Vollständiges Video ansehen](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [Originalquelle](https://x.com/HBCoop_/status/2126722578249347073) · [Zurück zur Galerie](../../README_de.md#case-88)
 
 - **Kategorie:** Stil, Physik und Ton
 - **Veröffentlichendes Konto:** [@HBCoop_](https://x.com/HBCoop_)

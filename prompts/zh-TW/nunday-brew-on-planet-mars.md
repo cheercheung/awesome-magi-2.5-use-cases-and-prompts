@@ -1,8 +1,8 @@
-<a id="case-94"></a>
+<a id="case-92"></a>
 
 # 火星咖啡館短片 Nunday Brew
 
-[觀看完整影片](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [查看原始來源](https://x.com/AstroAatif/status/2127037132233441345) · [返回案例庫](../../README_zh-TW.md#case-94)
+[觀看完整影片](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [查看原始來源](https://x.com/AstroAatif/status/2127037132233441345) · [返回案例庫](../../README_zh-TW.md#case-92)
 
 - **分類:** 敘事與人物
 - **發布帳號:** [@AstroAatif](https://x.com/AstroAatif)

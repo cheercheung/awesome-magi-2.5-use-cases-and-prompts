@@ -1,8 +1,8 @@
-<a id="case-66"></a>
+<a id="case-65"></a>
 
 # 分け合うことを描いた小さな物語
 
-[動画をすべて見る](https://x.com/Sheldon056/status/2125795794926317701/video/1) · [元の出典](https://x.com/Sheldon056/status/2125795794926317701) · [ギャラリーに戻る](../../README_ja.md#case-66)
+[動画をすべて見る](https://x.com/Sheldon056/status/2125795794926317701/video/1) · [元の出典](https://x.com/Sheldon056/status/2125795794926317701) · [ギャラリーに戻る](../../README_ja.md#case-65)
 
 - **カテゴリ:** 物語とキャラクター
 - **投稿者:** [@Sheldon056](https://x.com/Sheldon056)

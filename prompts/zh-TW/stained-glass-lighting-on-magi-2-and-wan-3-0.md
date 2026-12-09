@@ -1,8 +1,8 @@
-<a id="case-62"></a>
+<a id="case-61"></a>
 
 # 彩繪玻璃窗與光束的 MAGI-2 / Wan 3.0 對照
 
-[觀看完整影片](https://x.com/nicravesh/status/2125299456316715315/video/1) · [查看原始來源](https://x.com/nicravesh/status/2125299456316715315) · [返回案例庫](../../README_zh-TW.md#case-62)
+[觀看完整影片](https://x.com/nicravesh/status/2125299456316715315/video/1) · [查看原始來源](https://x.com/nicravesh/status/2125299456316715315) · [返回案例庫](../../README_zh-TW.md#case-61)
 
 - **分類:** 模型比較
 - **發布帳號:** [@nicravesh](https://x.com/nicravesh)

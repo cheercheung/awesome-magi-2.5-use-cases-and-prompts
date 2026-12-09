@@ -1,8 +1,8 @@
-<a id="case-102"></a>
+<a id="case-99"></a>
 
 # Vom Sand zu flüssigem Gold mit demselben Prompt
 
-[Vollständiges Video ansehen](https://x.com/nicravesh/status/2127038018364018763/video/1) · [Originalquelle](https://x.com/nicravesh/status/2127038018364018763) · [Zurück zur Galerie](../../README_de.md#case-102)
+[Vollständiges Video ansehen](https://x.com/nicravesh/status/2127038018364018763/video/1) · [Originalquelle](https://x.com/nicravesh/status/2127038018364018763) · [Zurück zur Galerie](../../README_de.md#case-99)
 
 - **Kategorie:** Modellvergleiche
 - **Veröffentlichendes Konto:** [@nicravesh](https://x.com/nicravesh)

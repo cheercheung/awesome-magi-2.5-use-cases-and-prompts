@@ -1,8 +1,8 @@
-<a id="case-94"></a>
+<a id="case-92"></a>
 
 # 火星を舞台にした短編「Nunday Brew」
 
-[動画をすべて見る](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [元の出典](https://x.com/AstroAatif/status/2127037132233441345) · [ギャラリーに戻る](../../README_ja.md#case-94)
+[動画をすべて見る](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [元の出典](https://x.com/AstroAatif/status/2127037132233441345) · [ギャラリーに戻る](../../README_ja.md#case-92)
 
 - **カテゴリ:** 物語とキャラクター
 - **投稿者:** [@AstroAatif](https://x.com/AstroAatif)

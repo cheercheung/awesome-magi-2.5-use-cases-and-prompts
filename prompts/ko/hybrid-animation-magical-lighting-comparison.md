@@ -1,8 +1,8 @@
-<a id="case-103"></a>
+<a id="case-100"></a>
 
 # 2D와 3D를 결합한 애니메이션의 마법 광원 비교
 
-[전체 영상 보기](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [원문 보기](https://x.com/AIllusionC/status/2127156479337869616) · [갤러리로 돌아가기](../../README_ko.md#case-103)
+[전체 영상 보기](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [원문 보기](https://x.com/AIllusionC/status/2127156479337869616) · [갤러리로 돌아가기](../../README_ko.md#case-100)
 
 - **분류:** 모델 비교
 - **게시 계정:** [@AIllusionC](https://x.com/AIllusionC)

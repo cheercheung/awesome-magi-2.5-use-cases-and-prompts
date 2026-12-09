@@ -1,8 +1,8 @@
-<a id="case-76"></a>
+<a id="case-74"></a>
 
 # EVERYDAY LIGHT: ein Musikvideo entlang der Liedzeilen
 
-[Vollständiges Video ansehen](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Originalquelle](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Zurück zur Galerie](../../README_de.md#case-76)
+[Vollständiges Video ansehen](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Originalquelle](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Zurück zur Galerie](../../README_de.md#case-74)
 
 - **Kategorie:** Stil, Physik und Ton
 - **Veröffentlichendes Konto:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

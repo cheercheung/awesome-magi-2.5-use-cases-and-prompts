@@ -1,8 +1,8 @@
-<a id="case-86"></a>
+<a id="case-84"></a>
 
 # Gray Blender previs above the finished scene
 
-[Watch full video](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [Original source](https://x.com/TopviewAIhq/status/2126506725595582677) · [Back to gallery](../README.md#case-86)
+[Watch full video](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [Original source](https://x.com/TopviewAIhq/status/2126506725595582677) · [Back to gallery](../README.md#case-84)
 
 - **Category:** Blender Previs
 - **Posting account:** [@TopviewAIhq](https://x.com/TopviewAIhq)

@@ -1,8 +1,8 @@
-<a id="case-85"></a>
+<a id="case-83"></a>
 
 # 测试以 0.1 秒为单位的提示词时间标注
 
-[观看完整视频](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [查看原始来源](https://x.com/AwajiAqua/status/2126626289339773333) · [返回案例库](../../README_zh-CN.md#case-85)
+[观看完整视频](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [查看原始来源](https://x.com/AwajiAqua/status/2126626289339773333) · [返回案例库](../../README_zh-CN.md#case-83)
 
 - **分类:** 运镜与编辑
 - **发布账号:** [@AwajiAqua](https://x.com/AwajiAqua)

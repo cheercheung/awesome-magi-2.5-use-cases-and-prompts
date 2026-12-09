@@ -1,8 +1,8 @@
-<a id="case-69"></a>
+<a id="case-68"></a>
 
 # Fermeture éclair animée entre deux images
 
-[Voir la vidéo complète](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Source originale](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Revenir à la galerie](../../README_fr.md#case-69)
+[Voir la vidéo complète](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Source originale](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Revenir à la galerie](../../README_fr.md#case-68)
 
 - **Catégorie:** Contrôle par références
 - **Compte de publication:** [@CHAO2U_AI](https://x.com/CHAO2U_AI)

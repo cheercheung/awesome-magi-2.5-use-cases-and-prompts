@@ -1,8 +1,8 @@
-<a id="case-69"></a>
+<a id="case-68"></a>
 
 # 用首尾影格生成拉上拉鍊的動作
 
-[觀看完整影片](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [查看原始來源](https://x.com/CHAO2U_AI/status/2125807969493479562) · [返回案例庫](../../README_zh-TW.md#case-69)
+[觀看完整影片](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [查看原始來源](https://x.com/CHAO2U_AI/status/2125807969493479562) · [返回案例庫](../../README_zh-TW.md#case-68)
 
 - **分類:** 參考素材控制
 - **發布帳號:** [@CHAO2U_AI](https://x.com/CHAO2U_AI)

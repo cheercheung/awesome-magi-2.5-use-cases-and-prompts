@@ -1,8 +1,8 @@
-<a id="case-100"></a>
+<a id="case-97"></a>
 
 # 同一张脸呈现两种情绪
 
-[观看完整视频](https://x.com/Miatech0/status/2126993752158081154/video/1) · [查看原始来源](https://x.com/Miatech0/status/2126993752158081154) · [返回案例库](../../README_zh-CN.md#case-100)
+[观看完整视频](https://x.com/Miatech0/status/2126993752158081154/video/1) · [查看原始来源](https://x.com/Miatech0/status/2126993752158081154) · [返回案例库](../../README_zh-CN.md#case-97)
 
 - **分类:** 风格、物理与声音
 - **发布账号:** [@Miatech0](https://x.com/Miatech0)

@@ -1,8 +1,8 @@
-<a id="case-91"></a>
+<a id="case-89"></a>
 
 # Artistik buz pateninde ifade ve hareket denemesi
 
-[Videonun tamamını izle](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [Özgün kaynak](https://x.com/02Mituki12/status/2126512152412668197) · [Galeriye dön](../../README_tr.md#case-91)
+[Videonun tamamını izle](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [Özgün kaynak](https://x.com/02Mituki12/status/2126512152412668197) · [Galeriye dön](../../README_tr.md#case-89)
 
 - **Kategori:** Stil, fizik ve ses
 - **Paylaşan hesap:** [@02Mituki12](https://x.com/02Mituki12)

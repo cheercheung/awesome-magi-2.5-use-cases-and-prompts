@@ -1,8 +1,8 @@
-<a id="case-78"></a>
+<a id="case-76"></a>
 
 # 캐릭터와 배경의 연속성 테스트
 
-[전체 영상 보기](https://x.com/CuiMao/status/2126240580846109138/video/1) · [원문 보기](https://x.com/CuiMao/status/2126240580846109138) · [갤러리로 돌아가기](../../README_ko.md#case-78)
+[전체 영상 보기](https://x.com/CuiMao/status/2126240580846109138/video/1) · [원문 보기](https://x.com/CuiMao/status/2126240580846109138) · [갤러리로 돌아가기](../../README_ko.md#case-76)
 
 - **분류:** 참조 제어
 - **게시 계정:** [@CuiMao](https://x.com/CuiMao)

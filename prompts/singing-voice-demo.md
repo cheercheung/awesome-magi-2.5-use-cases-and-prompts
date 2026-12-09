@@ -1,8 +1,8 @@
-<a id="case-79"></a>
+<a id="case-77"></a>
 
 # A short singing voice demo
 
-[Watch full video](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [Original source](https://x.com/k_kaori_dododo/status/2126237887540982018) · [Back to gallery](../README.md#case-79)
+[Watch full video](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [Original source](https://x.com/k_kaori_dododo/status/2126237887540982018) · [Back to gallery](../README.md#case-77)
 
 - **Category:** Style, Physics and Audio
 - **Posting account:** [@k_kaori_dododo](https://x.com/k_kaori_dododo)

@@ -1,8 +1,8 @@
-<a id="case-84"></a>
+<a id="case-82"></a>
 
 # A product video from a single photo
 
-[Watch full video](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [Original source](https://x.com/anjmaxx/status/2126586143588466746) · [Back to gallery](../README.md#case-84)
+[Watch full video](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [Original source](https://x.com/anjmaxx/status/2126586143588466746) · [Back to gallery](../README.md#case-82)
 
 - **Category:** Ads and Commerce
 - **Posting account:** [@anjmaxx](https://x.com/anjmaxx)

@@ -1,8 +1,8 @@
-<a id="case-83"></a>
+<a id="case-81"></a>
 
 # 宇宙を転がるボウリング球：同じプロンプトで比較
 
-[動画をすべて見る](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [元の出典](https://x.com/YouArtStudio/status/2126362797646757983) · [ギャラリーに戻る](../../README_ja.md#case-83)
+[動画をすべて見る](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [元の出典](https://x.com/YouArtStudio/status/2126362797646757983) · [ギャラリーに戻る](../../README_ja.md#case-81)
 
 - **カテゴリ:** モデル比較
 - **投稿者:** [@YouArtStudio](https://x.com/YouArtStudio)

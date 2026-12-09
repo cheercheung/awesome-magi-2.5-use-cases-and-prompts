@@ -446,10 +446,10 @@
       "#case-45",
       "#case-46",
       "#case-56",
+      "#case-57",
       "#case-58",
       "#case-59",
-      "#case-60",
-      "#case-63"
+      "#case-62"
     ],
     "details": [
       "prompts/an-orbiting-camera-follows-a-coat-model.md",
@@ -552,20 +552,10 @@
     ]
   },
   {
-    "tweet_id": "2125374626150617476",
-    "url": "https://x.com/hedo_ist/status/2125374626150617476",
-    "case_anchors": [
-      "#case-57"
-    ],
-    "details": [
-      "prompts/skateboarding-through-backlit-rain.md"
-    ]
-  },
-  {
     "tweet_id": "2125342186514301268",
     "url": "https://x.com/maxxmalist/status/2125342186514301268",
     "case_anchors": [
-      "#case-61"
+      "#case-60"
     ],
     "details": [
       "prompts/treehouse-and-camera-ads-across-two-models.md"
@@ -575,7 +565,7 @@
     "tweet_id": "2125299456316715315",
     "url": "https://x.com/nicravesh/status/2125299456316715315",
     "case_anchors": [
-      "#case-62"
+      "#case-61"
     ],
     "details": [
       "prompts/stained-glass-lighting-on-magi-2-and-wan-3-0.md"
@@ -585,7 +575,7 @@
     "tweet_id": "2125853960187888050",
     "url": "https://x.com/ChillaiKalan__/status/2125853960187888050",
     "case_anchors": [
-      "#case-64"
+      "#case-63"
     ],
     "details": [
       "prompts/fine-dining-food-commercial.md"
@@ -595,7 +585,7 @@
     "tweet_id": "2125939559322247263",
     "url": "https://x.com/doctorwasif/status/2125939559322247263",
     "case_anchors": [
-      "#case-65"
+      "#case-64"
     ],
     "details": [
       "prompts/handheld-beauty-unboxing.md"
@@ -605,7 +595,7 @@
     "tweet_id": "2125795794926317701",
     "url": "https://x.com/Sheldon056/status/2125795794926317701",
     "case_anchors": [
-      "#case-66"
+      "#case-65"
     ],
     "details": [
       "prompts/small-story-about-sharing.md"
@@ -615,7 +605,7 @@
     "tweet_id": "2125869111775461507",
     "url": "https://x.com/john_my07/status/2125869111775461507",
     "case_anchors": [
-      "#case-67"
+      "#case-66"
     ],
     "details": [
       "prompts/twelve-shot-morning-montage.md"
@@ -625,7 +615,7 @@
     "tweet_id": "2125966161892479140",
     "url": "https://x.com/ChillaiKalan__/status/2125966161892479140",
     "case_anchors": [
-      "#case-68"
+      "#case-67"
     ],
     "details": [
       "prompts/blender-previs-to-photoreal-video.md"
@@ -635,7 +625,7 @@
     "tweet_id": "2125807969493479562",
     "url": "https://x.com/CHAO2U_AI/status/2125807969493479562",
     "case_anchors": [
-      "#case-69"
+      "#case-68"
     ],
     "details": [
       "prompts/two-frames-zip-up-motion.md"
@@ -645,7 +635,7 @@
     "tweet_id": "2125831199247741365",
     "url": "https://x.com/ZaraIrahh/status/2125831199247741365",
     "case_anchors": [
-      "#case-70"
+      "#case-69"
     ],
     "details": [
       "prompts/motorcycle-3d-motion-reference.md"
@@ -655,7 +645,7 @@
     "tweet_id": "2125960322506973414",
     "url": "https://x.com/craftcapitallab/status/2125960322506973414",
     "case_anchors": [
-      "#case-71"
+      "#case-70"
     ],
     "details": [
       "prompts/video-to-video-style-reference-test.md"
@@ -665,7 +655,7 @@
     "tweet_id": "2125911190325064002",
     "url": "https://x.com/PUNPUNinuhime/status/2125911190325064002",
     "case_anchors": [
-      "#case-72"
+      "#case-71"
     ],
     "details": [
       "prompts/underwater-ink-forms-whale.md"
@@ -675,27 +665,17 @@
     "tweet_id": "2125866071609795068",
     "url": "https://x.com/mirali6is/status/2125866071609795068",
     "case_anchors": [
-      "#case-73"
+      "#case-72"
     ],
     "details": [
       "prompts/paired-character-consistency-test.md"
     ]
   },
   {
-    "tweet_id": "2126165467450753241",
-    "url": "https://x.com/checheluna3/status/2126165467450753241",
-    "case_anchors": [
-      "#case-74"
-    ],
-    "details": [
-      "prompts/dog-grandmother-grim-reaper.md"
-    ]
-  },
-  {
     "tweet_id": "2126304231179309362",
     "url": "https://x.com/doctorwasif/status/2126304231179309362",
     "case_anchors": [
-      "#case-75"
+      "#case-73"
     ],
     "details": [
       "prompts/lisbon-tram-cat-vlog-fixed-angle.md"
@@ -705,7 +685,7 @@
     "tweet_id": "2126282406110056837",
     "url": "https://x.com/PUNPUNinuhime/status/2126282406110056837",
     "case_anchors": [
-      "#case-76"
+      "#case-74"
     ],
     "details": [
       "prompts/everyday-light-lyric-driven-music-video.md"
@@ -715,7 +695,7 @@
     "tweet_id": "2126333267938799904",
     "url": "https://x.com/YouArtStudio/status/2126333267938799904",
     "case_anchors": [
-      "#case-77"
+      "#case-75"
     ],
     "details": [
       "prompts/weather-lighting-and-replacement-showcase.md"
@@ -725,7 +705,7 @@
     "tweet_id": "2126240580846109138",
     "url": "https://x.com/CuiMao/status/2126240580846109138",
     "case_anchors": [
-      "#case-78"
+      "#case-76"
     ],
     "details": [
       "prompts/character-and-background-continuity-test.md"
@@ -735,7 +715,7 @@
     "tweet_id": "2126237887540982018",
     "url": "https://x.com/k_kaori_dododo/status/2126237887540982018",
     "case_anchors": [
-      "#case-79"
+      "#case-77"
     ],
     "details": [
       "prompts/singing-voice-demo.md"
@@ -745,7 +725,7 @@
     "tweet_id": "2126226524164575694",
     "url": "https://x.com/SOUTSULab/status/2126226524164575694",
     "case_anchors": [
-      "#case-80"
+      "#case-78"
     ],
     "details": [
       "prompts/same-reference-three-scene-comparison.md"
@@ -755,7 +735,7 @@
     "tweet_id": "2126275182235169259",
     "url": "https://x.com/Project_RionaAI/status/2126275182235169259",
     "case_anchors": [
-      "#case-81"
+      "#case-79"
     ],
     "details": [
       "prompts/wan-3-magi-2-anime-lighting-comparison.md"
@@ -765,7 +745,7 @@
     "tweet_id": "2126360402309328977",
     "url": "https://x.com/omidaziz/status/2126360402309328977",
     "case_anchors": [
-      "#case-82"
+      "#case-80"
     ],
     "details": [
       "prompts/pumpkin-pie-whipped-cream-continuity.md"
@@ -775,7 +755,7 @@
     "tweet_id": "2126362797646757983",
     "url": "https://x.com/YouArtStudio/status/2126362797646757983",
     "case_anchors": [
-      "#case-83"
+      "#case-81"
     ],
     "details": [
       "prompts/bowling-ball-deep-space-same-prompt.md"
@@ -785,7 +765,7 @@
     "tweet_id": "2126586143588466746",
     "url": "https://x.com/anjmaxx/status/2126586143588466746",
     "case_anchors": [
-      "#case-84"
+      "#case-82"
     ],
     "details": [
       "prompts/product-video-from-one-photo.md"
@@ -795,7 +775,7 @@
     "tweet_id": "2126626289339773333",
     "url": "https://x.com/AwajiAqua/status/2126626289339773333",
     "case_anchors": [
-      "#case-85"
+      "#case-83"
     ],
     "details": [
       "prompts/testing-tenth-second-prompt-timing.md"
@@ -805,7 +785,7 @@
     "tweet_id": "2126506725595582677",
     "url": "https://x.com/TopviewAIhq/status/2126506725595582677",
     "case_anchors": [
-      "#case-86"
+      "#case-84"
     ],
     "details": [
       "prompts/gray-blender-previs-stacked-finish.md"
@@ -815,7 +795,7 @@
     "tweet_id": "2126530927916720365",
     "url": "https://x.com/sexinfochina/status/2126530927916720365",
     "case_anchors": [
-      "#case-87"
+      "#case-85"
     ],
     "details": [
       "prompts/jiangnan-fan-dance-from-3d-mannequin.md"
@@ -825,7 +805,7 @@
     "tweet_id": "2126622704081977836",
     "url": "https://x.com/ozansihay/status/2126622704081977836",
     "case_anchors": [
-      "#case-88"
+      "#case-86"
     ],
     "details": [
       "prompts/creator-video-reference-test.md"
@@ -835,7 +815,7 @@
     "tweet_id": "2126705422396768331",
     "url": "https://x.com/poruru_ai/status/2126705422396768331",
     "case_anchors": [
-      "#case-89"
+      "#case-87"
     ],
     "details": [
       "prompts/five-second-character-reference-audio-test.md"
@@ -845,7 +825,7 @@
     "tweet_id": "2126722578249347073",
     "url": "https://x.com/HBCoop_/status/2126722578249347073",
     "case_anchors": [
-      "#case-90"
+      "#case-88"
     ],
     "details": [
       "prompts/six-shot-dialogue-with-voice-references.md"
@@ -855,7 +835,7 @@
     "tweet_id": "2126512152412668197",
     "url": "https://x.com/02Mituki12/status/2126512152412668197",
     "case_anchors": [
-      "#case-91"
+      "#case-89"
     ],
     "details": [
       "prompts/figure-skating-expression-and-motion.md"
@@ -865,7 +845,7 @@
     "tweet_id": "2126525740816765041",
     "url": "https://x.com/TopviewAIhq/status/2126525740816765041",
     "case_anchors": [
-      "#case-92"
+      "#case-90"
     ],
     "details": [
       "prompts/distance-map-visual-chase-demo.md"
@@ -875,7 +855,7 @@
     "tweet_id": "2126543884130148365",
     "url": "https://x.com/saniaspeaks_/status/2126543884130148365",
     "case_anchors": [
-      "#case-93"
+      "#case-91"
     ],
     "details": [
       "prompts/hand-painted-ocean-adventure-same-prompt.md"
@@ -885,7 +865,7 @@
     "tweet_id": "2127037132233441345",
     "url": "https://x.com/AstroAatif/status/2127037132233441345",
     "case_anchors": [
-      "#case-94"
+      "#case-92"
     ],
     "details": [
       "prompts/nunday-brew-on-planet-mars.md"
@@ -895,7 +875,7 @@
     "tweet_id": "2127157222350479774",
     "url": "https://x.com/xIrissy/status/2127157222350479774",
     "case_anchors": [
-      "#case-95"
+      "#case-93"
     ],
     "details": [
       "prompts/five-world-fantasy-montage.md"
@@ -905,7 +885,7 @@
     "tweet_id": "2126931669081112858",
     "url": "https://x.com/meng_dagg695/status/2126931669081112858",
     "case_anchors": [
-      "#case-96"
+      "#case-94"
     ],
     "details": [
       "prompts/london-umbrella-comedy-shots.md"
@@ -915,27 +895,17 @@
     "tweet_id": "2126907369246642185",
     "url": "https://x.com/MiraMusic_AI/status/2126907369246642185",
     "case_anchors": [
-      "#case-97"
+      "#case-95"
     ],
     "details": [
       "prompts/anime-opening-from-threejs-and-blender-previs.md"
     ]
   },
   {
-    "tweet_id": "2126860673561018614",
-    "url": "https://x.com/PUNPUNinuhime/status/2126860673561018614",
-    "case_anchors": [
-      "#case-98"
-    ],
-    "details": [
-      "prompts/folded-kingdom-first-last-frame-workflow.md"
-    ]
-  },
-  {
     "tweet_id": "2126996337157919064",
     "url": "https://x.com/8co28/status/2126996337157919064",
     "case_anchors": [
-      "#case-99"
+      "#case-96"
     ],
     "details": [
       "prompts/thirty-second-two-image-reference-test.md"
@@ -945,7 +915,7 @@
     "tweet_id": "2126993752158081154",
     "url": "https://x.com/Miatech0/status/2126993752158081154",
     "case_anchors": [
-      "#case-100"
+      "#case-97"
     ],
     "details": [
       "prompts/one-face-two-emotions.md"
@@ -955,7 +925,7 @@
     "tweet_id": "2126983653582320111",
     "url": "https://x.com/Vanina____/status/2126983653582320111",
     "case_anchors": [
-      "#case-101"
+      "#case-98"
     ],
     "details": [
       "prompts/electric-arena-dance-to-imported-music.md"
@@ -965,7 +935,7 @@
     "tweet_id": "2127038018364018763",
     "url": "https://x.com/nicravesh/status/2127038018364018763",
     "case_anchors": [
-      "#case-102"
+      "#case-99"
     ],
     "details": [
       "prompts/same-prompt-sand-to-gold-comparison.md"
@@ -975,10 +945,5790 @@
     "tweet_id": "2127156479337869616",
     "url": "https://x.com/AIllusionC/status/2127156479337869616",
     "case_anchors": [
-      "#case-103"
+      "#case-100"
     ],
     "details": [
       "prompts/hybrid-animation-magical-lighting-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2130467524642996257",
+    "url": "https://x.com/momoka_AIIllust/status/2130467524642996257",
+    "case_anchors": [
+      "#case-101"
+    ],
+    "details": [
+      "prompts/bullet-time-with-a-turnaround-sheet.md"
+    ]
+  },
+  {
+    "tweet_id": "2130438574130823236",
+    "url": "https://x.com/yaya90n5/status/2130438574130823236",
+    "case_anchors": [
+      "#case-102"
+    ],
+    "details": [
+      "prompts/library-committee-films-the-courtyard.md"
+    ]
+  },
+  {
+    "tweet_id": "2130431329435263142",
+    "url": "https://x.com/iX00AI/status/2130431329435263142",
+    "case_anchors": [
+      "#case-103"
+    ],
+    "details": [
+      "prompts/station-monster-across-three-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2130422532973179370",
+    "url": "https://x.com/boom_tentpeg/status/2130422532973179370",
+    "case_anchors": [
+      "#case-104"
+    ],
+    "details": [
+      "prompts/cel-animation-from-text.md"
+    ]
+  },
+  {
+    "tweet_id": "2130365466107600922",
+    "url": "https://x.com/minuitIA/status/2130365466107600922",
+    "case_anchors": [
+      "#case-105"
+    ],
+    "details": [
+      "prompts/the-green-snowman-fairy-tale.md"
+    ]
+  },
+  {
+    "tweet_id": "2130362833846046831",
+    "url": "https://x.com/HexxRL/status/2130362833846046831",
+    "case_anchors": [
+      "#case-106"
+    ],
+    "details": [
+      "prompts/golden-age-cinema-style-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2130345669630320696",
+    "url": "https://x.com/Stefan_3D_AI/status/2130345669630320696",
+    "case_anchors": [
+      "#case-107"
+    ],
+    "details": [
+      "prompts/cinematic-shots-for-overlord.md"
+    ]
+  },
+  {
+    "tweet_id": "2130325840152182906",
+    "url": "https://x.com/ou_zhen599/status/2130325840152182906",
+    "case_anchors": [
+      "#case-108"
+    ],
+    "details": [
+      "prompts/magi-2-versus-minimax-h3.md"
+    ]
+  },
+  {
+    "tweet_id": "2130301299665313835",
+    "url": "https://x.com/poruru_ai/status/2130301299665313835",
+    "case_anchors": [
+      "#case-109"
+    ],
+    "details": [
+      "prompts/the-phone-call-about-childhood-dreams.md"
+    ]
+  },
+  {
+    "tweet_id": "2130293609287291343",
+    "url": "https://x.com/olaph_lol/status/2130293609287291343",
+    "case_anchors": [
+      "#case-110"
+    ],
+    "details": [
+      "prompts/active-now-a-short-film.md"
+    ]
+  },
+  {
+    "tweet_id": "2130287922800652565",
+    "url": "https://x.com/StephanieInii/status/2130287922800652565",
+    "case_anchors": [
+      "#case-111"
+    ],
+    "details": [
+      "prompts/an-animated-relationship-comedy.md"
+    ]
+  },
+  {
+    "tweet_id": "2130283000298697092",
+    "url": "https://x.com/liyue_ai/status/2130283000298697092",
+    "case_anchors": [
+      "#case-112"
+    ],
+    "details": [
+      "prompts/three-models-follow-one-prompt.md"
+    ]
+  },
+  {
+    "tweet_id": "2130271552646308071",
+    "url": "https://x.com/aerialaliastgst/status/2130271552646308071",
+    "case_anchors": [
+      "#case-113"
+    ],
+    "details": [
+      "prompts/may-you-be-with-the-onigiri.md"
+    ]
+  },
+  {
+    "tweet_id": "2130265332749349325",
+    "url": "https://x.com/TopviewAIhq/status/2130265332749349325",
+    "case_anchors": [
+      "#case-114"
+    ],
+    "details": [
+      "prompts/purple-mech-versus-lava-kaiju.md"
+    ]
+  },
+  {
+    "tweet_id": "2130263886851154359",
+    "url": "https://x.com/Pastel_Illust_/status/2130263886851154359",
+    "case_anchors": [
+      "#case-115"
+    ],
+    "details": [
+      "prompts/colorful-steps-and-shadow-dance.md"
+    ]
+  },
+  {
+    "tweet_id": "2130246232694018200",
+    "url": "https://x.com/catfusolana/status/2130246232694018200",
+    "case_anchors": [
+      "#case-116"
+    ],
+    "details": [
+      "prompts/a-catfu-mini-movie-in-chatgpt.md"
+    ]
+  },
+  {
+    "tweet_id": "2130242307811361211",
+    "url": "https://x.com/msjiaozhu/status/2130242307811361211",
+    "case_anchors": [
+      "#case-117"
+    ],
+    "details": [
+      "prompts/a-realistic-character-reference-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2130222344706601046",
+    "url": "https://x.com/Rei_Aogaki_VG/status/2130222344706601046",
+    "case_anchors": [
+      "#case-118"
+    ],
+    "details": [
+      "prompts/my-favorite-place-in-the-city.md"
+    ]
+  },
+  {
+    "tweet_id": "2130218269919584763",
+    "url": "https://x.com/misakin883/status/2130218269919584763",
+    "case_anchors": [
+      "#case-119"
+    ],
+    "details": [
+      "prompts/fictional-product-spot-across-three-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2130216151921910131",
+    "url": "https://x.com/yaya90n5/status/2130216151921910131",
+    "case_anchors": [
+      "#case-120"
+    ],
+    "details": [
+      "prompts/a-librarian-recommends-a-book.md"
+    ]
+  },
+  {
+    "tweet_id": "2130215285621719140",
+    "url": "https://x.com/TrixiHQ/status/2130215285621719140",
+    "case_anchors": [
+      "#case-121"
+    ],
+    "details": [
+      "prompts/a-wordless-comedy-in-fifteen-seconds.md"
+    ]
+  },
+  {
+    "tweet_id": "2130210757673664674",
+    "url": "https://x.com/moltikuji/status/2130210757673664674",
+    "case_anchors": [
+      "#case-122"
+    ],
+    "details": [
+      "prompts/unplanned-music-in-a-character-dance.md"
+    ]
+  },
+  {
+    "tweet_id": "2130209288941707589",
+    "url": "https://x.com/anjmaxx/status/2130209288941707589",
+    "case_anchors": [
+      "#case-123"
+    ],
+    "details": [
+      "prompts/life-brings-an-unexpected-friend.md"
+    ]
+  },
+  {
+    "tweet_id": "2130193183040819234",
+    "url": "https://x.com/mythstudio_/status/2130193183040819234",
+    "case_anchors": [
+      "#case-124"
+    ],
+    "details": [
+      "prompts/the-baker-and-the-beast.md"
+    ]
+  },
+  {
+    "tweet_id": "2130181972593160677",
+    "url": "https://x.com/alin_zone/status/2130181972593160677",
+    "case_anchors": [
+      "#case-125"
+    ],
+    "details": [
+      "prompts/blender-blockout-magi-2-seedance.md"
+    ]
+  },
+  {
+    "tweet_id": "2130180211392348178",
+    "url": "https://x.com/AI_mio_AI/status/2130180211392348178",
+    "case_anchors": [
+      "#case-126"
+    ],
+    "details": [
+      "prompts/a-ginkgo-walk-with-added-breath.md"
+    ]
+  },
+  {
+    "tweet_id": "2130156829670051950",
+    "url": "https://x.com/Dororong_X/status/2130156829670051950",
+    "case_anchors": [
+      "#case-127"
+    ],
+    "details": [
+      "prompts/creature-horror-through-a-helmet-camera.md"
+    ]
+  },
+  {
+    "tweet_id": "2130153762350366991",
+    "url": "https://x.com/meh_agarwal/status/2130153762350366991",
+    "case_anchors": [
+      "#case-128"
+    ],
+    "details": [
+      "prompts/from-raw-footage-to-comics.md"
+    ]
+  },
+  {
+    "tweet_id": "2130153228897829091",
+    "url": "https://x.com/iamsofiaijaz/status/2130153228897829091",
+    "case_anchors": [
+      "#case-129"
+    ],
+    "details": [
+      "prompts/a-mother-makes-a-home.md"
+    ]
+  },
+  {
+    "tweet_id": "2130151442669600806",
+    "url": "https://x.com/_Dripxel/status/2130151442669600806",
+    "case_anchors": [
+      "#case-130"
+    ],
+    "details": [
+      "prompts/higgs-candy-temple-story.md"
+    ]
+  },
+  {
+    "tweet_id": "2130149282632384817",
+    "url": "https://x.com/Sheldon056/status/2130149282632384817",
+    "case_anchors": [
+      "#case-131"
+    ],
+    "details": [
+      "prompts/an-adventure-with-a-lightning-twist.md"
+    ]
+  },
+  {
+    "tweet_id": "2130088170893070831",
+    "url": "https://x.com/cratoxlipper/status/2130088170893070831",
+    "case_anchors": [
+      "#case-132"
+    ],
+    "details": [
+      "prompts/character-references-for-talking-avatars.md"
+    ]
+  },
+  {
+    "tweet_id": "2130081579586421006",
+    "url": "https://x.com/mideum1004/status/2130081579586421006",
+    "case_anchors": [
+      "#case-133"
+    ],
+    "details": [
+      "prompts/a-latte-at-the-coffee-shop.md"
+    ]
+  },
+  {
+    "tweet_id": "2130043232058777903",
+    "url": "https://x.com/YourAlphaMom/status/2130043232058777903",
+    "case_anchors": [
+      "#case-134"
+    ],
+    "details": [
+      "prompts/a-bedroom-hug-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2130036530488176642",
+    "url": "https://x.com/Wivyai/status/2130036530488176642",
+    "case_anchors": [
+      "#case-135"
+    ],
+    "details": [
+      "prompts/two-animated-cats-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2130019959636132207",
+    "url": "https://x.com/arczeal_designs/status/2130019959636132207",
+    "case_anchors": [
+      "#case-136"
+    ],
+    "details": [
+      "prompts/xenia-an-ai-awakening-song.md"
+    ]
+  },
+  {
+    "tweet_id": "2130005736004489280",
+    "url": "https://x.com/eachlabs/status/2130005736004489280",
+    "case_anchors": [
+      "#case-137"
+    ],
+    "details": [
+      "prompts/an-arrow-through-ancient-rome.md"
+    ]
+  },
+  {
+    "tweet_id": "2130004360344293686",
+    "url": "https://x.com/caravfxaigc/status/2130004360344293686",
+    "case_anchors": [
+      "#case-138"
+    ],
+    "details": [
+      "prompts/a-giant-monster-model-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2129997041669640402",
+    "url": "https://x.com/poruru_ai/status/2129997041669640402",
+    "case_anchors": [
+      "#case-139"
+    ],
+    "details": [
+      "prompts/the-guardians-last-tear.md"
+    ]
+  },
+  {
+    "tweet_id": "2129994914565963811",
+    "url": "https://x.com/HexxRL/status/2129994914565963811",
+    "case_anchors": [
+      "#case-140"
+    ],
+    "details": [
+      "prompts/undertow-a-harbor-siege.md"
+    ]
+  },
+  {
+    "tweet_id": "2129990840512811420",
+    "url": "https://x.com/nicravesh/status/2129990840512811420",
+    "case_anchors": [
+      "#case-141"
+    ],
+    "details": [
+      "prompts/testing-gravity-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129983298114032106",
+    "url": "https://x.com/HBCoop_/status/2129983298114032106",
+    "case_anchors": [
+      "#case-142"
+    ],
+    "details": [
+      "prompts/three-js-blockout-for-camera-control.md"
+    ]
+  },
+  {
+    "tweet_id": "2129965974254416075",
+    "url": "https://x.com/des_ai_studio/status/2129965974254416075",
+    "case_anchors": [
+      "#case-143"
+    ],
+    "details": [
+      "prompts/testing-liquid-motion-in-magi-2.md"
+    ]
+  },
+  {
+    "tweet_id": "2129961637243224509",
+    "url": "https://x.com/georgesttock/status/2129961637243224509",
+    "case_anchors": [
+      "#case-144"
+    ],
+    "details": [
+      "prompts/tokyo-vlog-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129958161817936314",
+    "url": "https://x.com/EMC_official_PR/status/2129958161817936314",
+    "case_anchors": [
+      "#case-145"
+    ],
+    "details": [
+      "prompts/agent-directed-sixty-four-dancer-video.md"
+    ]
+  },
+  {
+    "tweet_id": "2129954098808054134",
+    "url": "https://x.com/FynCas/status/2129954098808054134",
+    "case_anchors": [
+      "#case-146"
+    ],
+    "details": [
+      "prompts/a-cafe-scene-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129953272760811809",
+    "url": "https://x.com/0xjaimes_/status/2129953272760811809",
+    "case_anchors": [
+      "#case-147"
+    ],
+    "details": [
+      "prompts/out-on-the-blue.md"
+    ]
+  },
+  {
+    "tweet_id": "2129951977350025236",
+    "url": "https://x.com/abs_crea8or/status/2129951977350025236",
+    "case_anchors": [
+      "#case-148"
+    ],
+    "details": [
+      "prompts/a-conversation-at-the-table.md"
+    ]
+  },
+  {
+    "tweet_id": "2129946073611600313",
+    "url": "https://x.com/poruru_ai/status/2129946073611600313",
+    "case_anchors": [
+      "#case-149"
+    ],
+    "details": [
+      "prompts/the-first-green.md"
+    ]
+  },
+  {
+    "tweet_id": "2129929279668732087",
+    "url": "https://x.com/poruru_ai/status/2129929279668732087",
+    "case_anchors": [
+      "#case-150"
+    ],
+    "details": [
+      "prompts/the-green-scarf.md"
+    ]
+  },
+  {
+    "tweet_id": "2129926499780485169",
+    "url": "https://x.com/JSFILMZ0412/status/2129926499780485169",
+    "case_anchors": [
+      "#case-151"
+    ],
+    "details": [
+      "prompts/happywan-versus-magi-2.md"
+    ]
+  },
+  {
+    "tweet_id": "2129923340177695072",
+    "url": "https://x.com/celestia_hoshi/status/2129923340177695072",
+    "case_anchors": [
+      "#case-152"
+    ],
+    "details": [
+      "prompts/dragon-fire-across-three-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129917471377559652",
+    "url": "https://x.com/AZ8_official/status/2129917471377559652",
+    "case_anchors": [
+      "#case-153"
+    ],
+    "details": [
+      "prompts/one-battle-across-three-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129903054514426286",
+    "url": "https://x.com/TextoCriativo/status/2129903054514426286",
+    "case_anchors": [
+      "#case-154"
+    ],
+    "details": [
+      "prompts/a-storm-in-a-jar.md"
+    ]
+  },
+  {
+    "tweet_id": "2129893678093406405",
+    "url": "https://x.com/rionaifantasy/status/2129893678093406405",
+    "case_anchors": [
+      "#case-155"
+    ],
+    "details": [
+      "prompts/neon-rain-and-a-snowy-blockout.md"
+    ]
+  },
+  {
+    "tweet_id": "2129886136847741261",
+    "url": "https://x.com/anditiarizki/status/2129886136847741261",
+    "case_anchors": [
+      "#case-156"
+    ],
+    "details": [
+      "prompts/she-pulled-up-a-chair.md"
+    ]
+  },
+  {
+    "tweet_id": "2129882234492739790",
+    "url": "https://x.com/AIwithGhotai/status/2129882234492739790",
+    "case_anchors": [
+      "#case-157"
+    ],
+    "details": [
+      "prompts/a-greenhouse-commercial-concept.md"
+    ]
+  },
+  {
+    "tweet_id": "2129881680190255293",
+    "url": "https://x.com/ai_lifehack55/status/2129881680190255293",
+    "case_anchors": [
+      "#case-158"
+    ],
+    "details": [
+      "prompts/a-fantasy-throne-room-compared.md"
+    ]
+  },
+  {
+    "tweet_id": "2129875693920284902",
+    "url": "https://x.com/8co28/status/2129875693920284902",
+    "case_anchors": [
+      "#case-159"
+    ],
+    "details": [
+      "prompts/eight-video-models-in-one-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2129868187621540213",
+    "url": "https://x.com/iam_mian7/status/2129868187621540213",
+    "case_anchors": [
+      "#case-160"
+    ],
+    "details": [
+      "prompts/neon-butterflies-in-a-rescue.md"
+    ]
+  },
+  {
+    "tweet_id": "2129857824834441312",
+    "url": "https://x.com/abs_crea8or/status/2129857824834441312",
+    "case_anchors": [
+      "#case-161"
+    ],
+    "details": [
+      "prompts/a-fiery-giant-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129856146416816219",
+    "url": "https://x.com/pan_dot_hironi3/status/2129856146416816219",
+    "case_anchors": [
+      "#case-162"
+    ],
+    "details": [
+      "prompts/bear-and-rabbit-s-winter-slide.md"
+    ]
+  },
+  {
+    "tweet_id": "2129851806285201746",
+    "url": "https://x.com/z933TfmXkaISSVc/status/2129851806285201746",
+    "case_anchors": [
+      "#case-163"
+    ],
+    "details": [
+      "prompts/welcome-home-across-video-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129832311969468611",
+    "url": "https://x.com/theoardley/status/2129832311969468611",
+    "case_anchors": [
+      "#case-164"
+    ],
+    "details": [
+      "prompts/an-ad-prompt-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129829403010208124",
+    "url": "https://x.com/mideum1004/status/2129829403010208124",
+    "case_anchors": [
+      "#case-165"
+    ],
+    "details": [
+      "prompts/an-office-project-comes-together.md"
+    ]
+  },
+  {
+    "tweet_id": "2129828858245620102",
+    "url": "https://x.com/beluluga_film/status/2129828858245620102",
+    "case_anchors": [
+      "#case-166"
+    ],
+    "details": [
+      "prompts/asset-anniversary-film-model-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2129814410889691235",
+    "url": "https://x.com/ayjaystyle/status/2129814410889691235",
+    "case_anchors": [
+      "#case-167"
+    ],
+    "details": [
+      "prompts/magi-2-versus-seedance-on-manto.md"
+    ]
+  },
+  {
+    "tweet_id": "2129803609353171000",
+    "url": "https://x.com/Inshrah_ali_/status/2129803609353171000",
+    "case_anchors": [
+      "#case-168"
+    ],
+    "details": [
+      "prompts/santa-takes-the-dance-floor.md"
+    ]
+  },
+  {
+    "tweet_id": "2129795744970489870",
+    "url": "https://x.com/iamsofiaijaz/status/2129795744970489870",
+    "case_anchors": [
+      "#case-169"
+    ],
+    "details": [
+      "prompts/together-through-a-storm.md"
+    ]
+  },
+  {
+    "tweet_id": "2129791132200833524",
+    "url": "https://x.com/mideum1004/status/2129791132200833524",
+    "case_anchors": [
+      "#case-170"
+    ],
+    "details": [
+      "prompts/two-heroes-face-airport-giants.md"
+    ]
+  },
+  {
+    "tweet_id": "2129781349426811117",
+    "url": "https://x.com/celestia_hoshi/status/2129781349426811117",
+    "case_anchors": [
+      "#case-171"
+    ],
+    "details": [
+      "prompts/matching-motion-across-three-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129768493319147911",
+    "url": "https://x.com/MiraMusic_AI/status/2129768493319147911",
+    "case_anchors": [
+      "#case-172"
+    ],
+    "details": [
+      "prompts/a-magi-2-and-seed-audio-clip.md"
+    ]
+  },
+  {
+    "tweet_id": "2129759951988089272",
+    "url": "https://x.com/0xbawan/status/2129759951988089272",
+    "case_anchors": [
+      "#case-173"
+    ],
+    "details": [
+      "prompts/eastern-visual-style-in-thirty-seconds.md"
+    ]
+  },
+  {
+    "tweet_id": "2129736287246782927",
+    "url": "https://x.com/yaya90n5/status/2129736287246782927",
+    "case_anchors": [
+      "#case-174"
+    ],
+    "details": [
+      "prompts/pancake-scene-with-reference-noise.md"
+    ]
+  },
+  {
+    "tweet_id": "2129729670392529005",
+    "url": "https://x.com/mideum1004/status/2129729670392529005",
+    "case_anchors": [
+      "#case-175"
+    ],
+    "details": [
+      "prompts/final-episode-of-landing-story.md"
+    ]
+  },
+  {
+    "tweet_id": "2129715891885740497",
+    "url": "https://x.com/YaReYaRu30Life/status/2129715891885740497",
+    "case_anchors": [
+      "#case-176"
+    ],
+    "details": [
+      "prompts/joining-two-space-story-clips.md"
+    ]
+  },
+  {
+    "tweet_id": "2129707728998212034",
+    "url": "https://x.com/AIPulseNewsX/status/2129707728998212034",
+    "case_anchors": [
+      "#case-177"
+    ],
+    "details": [
+      "prompts/a-short-with-a-gaming-punchline.md"
+    ]
+  },
+  {
+    "tweet_id": "2129697397441692003",
+    "url": "https://x.com/AICREATOR_A/status/2129697397441692003",
+    "case_anchors": [
+      "#case-178"
+    ],
+    "details": [
+      "prompts/alice-s-unusually-loud-alarm.md"
+    ]
+  },
+  {
+    "tweet_id": "2129690610487726112",
+    "url": "https://x.com/soranoblue3/status/2129690610487726112",
+    "case_anchors": [
+      "#case-179"
+    ],
+    "details": [
+      "prompts/december-flowers-and-birthstones.md"
+    ]
+  },
+  {
+    "tweet_id": "2129655898209468556",
+    "url": "https://x.com/HexxRL/status/2129655898209468556",
+    "case_anchors": [
+      "#case-180"
+    ],
+    "details": [
+      "prompts/switchyard-super-drift-chase.md"
+    ]
+  },
+  {
+    "tweet_id": "2129652553222668347",
+    "url": "https://x.com/BeyondScaleX/status/2129652553222668347",
+    "case_anchors": [
+      "#case-181"
+    ],
+    "details": [
+      "prompts/three-generations-in-a-dance-battle.md"
+    ]
+  },
+  {
+    "tweet_id": "2129600039056265686",
+    "url": "https://x.com/ShadeLurk/status/2129600039056265686",
+    "case_anchors": [
+      "#case-182"
+    ],
+    "details": [
+      "prompts/editing-many-short-magi-2-generations.md"
+    ]
+  },
+  {
+    "tweet_id": "2129599298207936680",
+    "url": "https://x.com/desolives404/status/2129599298207936680",
+    "case_anchors": [
+      "#case-183"
+    ],
+    "details": [
+      "prompts/a-playful-birthday-clip-for-owen.md"
+    ]
+  },
+  {
+    "tweet_id": "2129586757381599479",
+    "url": "https://x.com/sympannse/status/2129586757381599479",
+    "case_anchors": [
+      "#case-184"
+    ],
+    "details": [
+      "prompts/jejak-pulang-the-yellow-umbrella.md"
+    ]
+  },
+  {
+    "tweet_id": "2129577501425127586",
+    "url": "https://x.com/8co28/status/2129577501425127586",
+    "case_anchors": [
+      "#case-185"
+    ],
+    "details": [
+      "prompts/a-sister-s-gaming-voice-sketch.md"
+    ]
+  },
+  {
+    "tweet_id": "2129574654620913944",
+    "url": "https://x.com/browncatro1/status/2129574654620913944",
+    "case_anchors": [
+      "#case-186"
+    ],
+    "details": [
+      "prompts/morning-turns-to-christmas-lights.md"
+    ]
+  },
+  {
+    "tweet_id": "2129553623348867336",
+    "url": "https://x.com/old_pgmrs_will/status/2129553623348867336",
+    "case_anchors": [
+      "#case-187"
+    ],
+    "details": [
+      "prompts/micro-cuts-in-a-short-video.md"
+    ]
+  },
+  {
+    "tweet_id": "2129547164804334006",
+    "url": "https://x.com/apaajadesainin/status/2129547164804334006",
+    "case_anchors": [
+      "#case-188"
+    ],
+    "details": [
+      "prompts/cinematic-kendo-with-japanese-dialogue.md"
+    ]
+  },
+  {
+    "tweet_id": "2129545120815157325",
+    "url": "https://x.com/HetareIvory/status/2129545120815157325",
+    "case_anchors": [
+      "#case-189"
+    ],
+    "details": [
+      "prompts/crystal-sculpture-formed-from-water.md"
+    ]
+  },
+  {
+    "tweet_id": "2129539465765159403",
+    "url": "https://x.com/sena_designer/status/2129539465765159403",
+    "case_anchors": [
+      "#case-190"
+    ],
+    "details": [
+      "prompts/reference-fidelity-and-expression-compared.md"
+    ]
+  },
+  {
+    "tweet_id": "2129534979789238726",
+    "url": "https://x.com/poruru_ai/status/2129534979789238726",
+    "case_anchors": [
+      "#case-191"
+    ],
+    "details": [
+      "prompts/the-little-lantern-stop-motion-short.md"
+    ]
+  },
+  {
+    "tweet_id": "2129527055629140150",
+    "url": "https://x.com/ai_lifehack55/status/2129527055629140150",
+    "case_anchors": [
+      "#case-192"
+    ],
+    "details": [
+      "prompts/fashion-poses-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129524164981613032",
+    "url": "https://x.com/BeyondScaleX/status/2129524164981613032",
+    "case_anchors": [
+      "#case-193"
+    ],
+    "details": [
+      "prompts/seedance-and-magi-2-at-1080p.md"
+    ]
+  },
+  {
+    "tweet_id": "2129518460824904074",
+    "url": "https://x.com/yyu_hase/status/2129518460824904074",
+    "case_anchors": [
+      "#case-194"
+    ],
+    "details": [
+      "prompts/retiming-japanese-dialogue-with-lip-sync.md"
+    ]
+  },
+  {
+    "tweet_id": "2129515689040105802",
+    "url": "https://x.com/iam_mian7/status/2129515689040105802",
+    "case_anchors": [
+      "#case-195"
+    ],
+    "details": [
+      "prompts/a-skiing-and-flirting-comedy.md"
+    ]
+  },
+  {
+    "tweet_id": "2129508226957971503",
+    "url": "https://x.com/TanLuAI/status/2129508226957971503",
+    "case_anchors": [
+      "#case-196"
+    ],
+    "details": [
+      "prompts/two-workflows-for-a-wedding-film.md"
+    ]
+  },
+  {
+    "tweet_id": "2129501384496316435",
+    "url": "https://x.com/ou_zhen599/status/2129501384496316435",
+    "case_anchors": [
+      "#case-197"
+    ],
+    "details": [
+      "prompts/one-generation-across-three-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129501100009279937",
+    "url": "https://x.com/AI_GIRL_DESIGN/status/2129501100009279937",
+    "case_anchors": [
+      "#case-198"
+    ],
+    "details": [
+      "prompts/building-a-mobile-game-ad.md"
+    ]
+  },
+  {
+    "tweet_id": "2129493550819688496",
+    "url": "https://x.com/AICREATOR_A/status/2129493550819688496",
+    "case_anchors": [
+      "#case-199"
+    ],
+    "details": [
+      "prompts/alice-flies-to-a-space-palace.md"
+    ]
+  },
+  {
+    "tweet_id": "2129493183134650633",
+    "url": "https://x.com/ai_japan_muse/status/2129493183134650633",
+    "case_anchors": [
+      "#case-200"
+    ],
+    "details": [
+      "prompts/music-and-image-references-in-zumi.md"
+    ]
+  },
+  {
+    "tweet_id": "2129482754899493150",
+    "url": "https://x.com/yu_hito_00/status/2129482754899493150",
+    "case_anchors": [
+      "#case-201"
+    ],
+    "details": [
+      "prompts/finding-light-in-a-snowfield.md"
+    ]
+  },
+  {
+    "tweet_id": "2129480712453517407",
+    "url": "https://x.com/xiaomovps/status/2129480712453517407",
+    "case_anchors": [
+      "#case-202"
+    ],
+    "details": [
+      "prompts/one-blacksmith-shot-across-three-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129471769249743234",
+    "url": "https://x.com/doctorwasif/status/2129471769249743234",
+    "case_anchors": [
+      "#case-203"
+    ],
+    "details": [
+      "prompts/felt-silk-road-eleven-cities.md"
+    ]
+  },
+  {
+    "tweet_id": "2129470944251089042",
+    "url": "https://x.com/alin_zone/status/2129470944251089042",
+    "case_anchors": [
+      "#case-204"
+    ],
+    "details": [
+      "prompts/impact-and-camera-shake-in-sync.md"
+    ]
+  },
+  {
+    "tweet_id": "2129470403584422353",
+    "url": "https://x.com/poruru_ai/status/2129470403584422353",
+    "case_anchors": [
+      "#case-205"
+    ],
+    "details": [
+      "prompts/a-dream-of-the-perfect-family.md"
+    ]
+  },
+  {
+    "tweet_id": "2129460336193671493",
+    "url": "https://x.com/Andikur_x/status/2129460336193671493",
+    "case_anchors": [
+      "#case-206"
+    ],
+    "details": [
+      "prompts/an-ordinary-car-with-magi-2.md"
+    ]
+  },
+  {
+    "tweet_id": "2129453215188177092",
+    "url": "https://x.com/nbykos/status/2129453215188177092",
+    "case_anchors": [
+      "#case-207"
+    ],
+    "details": [
+      "prompts/model-test-for-reference-shapes.md"
+    ]
+  },
+  {
+    "tweet_id": "2129451706136322053",
+    "url": "https://x.com/kurahu_capten/status/2129451706136322053",
+    "case_anchors": [
+      "#case-208"
+    ],
+    "details": [
+      "prompts/a-giant-approaches-the-city.md"
+    ]
+  },
+  {
+    "tweet_id": "2129437526540829073",
+    "url": "https://x.com/mi7_crypto/status/2129437526540829073",
+    "case_anchors": [
+      "#case-209"
+    ],
+    "details": [
+      "prompts/mosquito-pov-game-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129436996221169996",
+    "url": "https://x.com/vladimircherner/status/2129436996221169996",
+    "case_anchors": [
+      "#case-210"
+    ],
+    "details": [
+      "prompts/fall-acceleration-and-impact-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2129432614725648475",
+    "url": "https://x.com/iamsofiaijaz/status/2129432614725648475",
+    "case_anchors": [
+      "#case-211"
+    ],
+    "details": [
+      "prompts/a-lifetime-together-in-miniature.md"
+    ]
+  },
+  {
+    "tweet_id": "2129422750645399556",
+    "url": "https://x.com/HappyRuler/status/2129422750645399556",
+    "case_anchors": [
+      "#case-212"
+    ],
+    "details": [
+      "prompts/pizza-raid-from-another-viewpoint.md"
+    ]
+  },
+  {
+    "tweet_id": "2129418883199316152",
+    "url": "https://x.com/mideum1004/status/2129418883199316152",
+    "case_anchors": [
+      "#case-213"
+    ],
+    "details": [
+      "prompts/third-episode-of-landing-story.md"
+    ]
+  },
+  {
+    "tweet_id": "2129414821779251526",
+    "url": "https://x.com/yaya90n5/status/2129414821779251526",
+    "case_anchors": [
+      "#case-214"
+    ],
+    "details": [
+      "prompts/just-in-time-for-school.md"
+    ]
+  },
+  {
+    "tweet_id": "2129413753339080896",
+    "url": "https://x.com/yyu_hase/status/2129413753339080896",
+    "case_anchors": [
+      "#case-215"
+    ],
+    "details": [
+      "prompts/one-animation-with-two-dialogues.md"
+    ]
+  },
+  {
+    "tweet_id": "2129410513822175301",
+    "url": "https://x.com/AI_money_club/status/2129410513822175301",
+    "case_anchors": [
+      "#case-216"
+    ],
+    "details": [
+      "prompts/one-character-across-ten-shots.md"
+    ]
+  },
+  {
+    "tweet_id": "2129408980086825278",
+    "url": "https://x.com/Inspo_live/status/2129408980086825278",
+    "case_anchors": [
+      "#case-217"
+    ],
+    "details": [
+      "prompts/a-paper-dog-in-motion.md"
+    ]
+  },
+  {
+    "tweet_id": "2129400464253026412",
+    "url": "https://x.com/ShadeLurk/status/2129400464253026412",
+    "case_anchors": [
+      "#case-218"
+    ],
+    "details": [
+      "prompts/a-rookie-ai-creator-s-story.md"
+    ]
+  },
+  {
+    "tweet_id": "2129398866634007017",
+    "url": "https://x.com/JasonHeatony7/status/2129398866634007017",
+    "case_anchors": [
+      "#case-219"
+    ],
+    "details": [
+      "prompts/a-tornado-scene-in-texas.md"
+    ]
+  },
+  {
+    "tweet_id": "2129390715906199570",
+    "url": "https://x.com/aehyok/status/2129390715906199570",
+    "case_anchors": [
+      "#case-220"
+    ],
+    "details": [
+      "prompts/rendering-a-reused-blender-blockout.md"
+    ]
+  },
+  {
+    "tweet_id": "2129349408546570568",
+    "url": "https://x.com/su_nagomi/status/2129349408546570568",
+    "case_anchors": [
+      "#case-221"
+    ],
+    "details": [
+      "prompts/a-midnight-pudding-game-mission.md"
+    ]
+  },
+  {
+    "tweet_id": "2129335512192483639",
+    "url": "https://x.com/Yukai_DaiShikyo/status/2129335512192483639",
+    "case_anchors": [
+      "#case-222"
+    ],
+    "details": [
+      "prompts/agent-directed-dance-and-music-videos.md"
+    ]
+  },
+  {
+    "tweet_id": "2129335007890252139",
+    "url": "https://x.com/AI_GIRL_DESIGN/status/2129335007890252139",
+    "case_anchors": [
+      "#case-223"
+    ],
+    "details": [
+      "prompts/matching-action-with-identical-references.md"
+    ]
+  },
+  {
+    "tweet_id": "2129331392978829681",
+    "url": "https://x.com/jambenok/status/2129331392978829681",
+    "case_anchors": [
+      "#case-224"
+    ],
+    "details": [
+      "prompts/a-blender-car-scene-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2129261160411037949",
+    "url": "https://x.com/zeng_wt/status/2129261160411037949",
+    "case_anchors": [
+      "#case-225"
+    ],
+    "details": [
+      "prompts/a-feather-above-still-water.md"
+    ]
+  },
+  {
+    "tweet_id": "2129259511319785940",
+    "url": "https://x.com/HeyOz_AI/status/2129259511319785940",
+    "case_anchors": [
+      "#case-226"
+    ],
+    "details": [
+      "prompts/iced-coffee-becomes-a-tree.md"
+    ]
+  },
+  {
+    "tweet_id": "2129244511289127229",
+    "url": "https://x.com/CharaspowerAI/status/2129244511289127229",
+    "case_anchors": [
+      "#case-227"
+    ],
+    "details": [
+      "prompts/omni-reference-action-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129242719063003373",
+    "url": "https://x.com/nicravesh/status/2129242719063003373",
+    "case_anchors": [
+      "#case-228"
+    ],
+    "details": [
+      "prompts/a-robot-carves-thanksgiving-turkey.md"
+    ]
+  },
+  {
+    "tweet_id": "2129229309844074802",
+    "url": "https://x.com/os_orabi/status/2129229309844074802",
+    "case_anchors": [
+      "#case-229"
+    ],
+    "details": [
+      "prompts/wings-of-vengeance-short.md"
+    ]
+  },
+  {
+    "tweet_id": "2129227453411315768",
+    "url": "https://x.com/abs_crea8or/status/2129227453411315768",
+    "case_anchors": [
+      "#case-230"
+    ],
+    "details": [
+      "prompts/magi-2-versus-omni-1-2.md"
+    ]
+  },
+  {
+    "tweet_id": "2129226011954811324",
+    "url": "https://x.com/johnAGI168/status/2129226011954811324",
+    "case_anchors": [
+      "#case-231"
+    ],
+    "details": [
+      "prompts/fast-speech-across-two-video-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129219102887567517",
+    "url": "https://x.com/sulli0ne/status/2129219102887567517",
+    "case_anchors": [
+      "#case-232"
+    ],
+    "details": [
+      "prompts/two-episodes-with-different-workflows.md"
+    ]
+  },
+  {
+    "tweet_id": "2129210031333622019",
+    "url": "https://x.com/minuitIA/status/2129210031333622019",
+    "case_anchors": [
+      "#case-233"
+    ],
+    "details": [
+      "prompts/when-the-ocean-meets-the-sky.md"
+    ]
+  },
+  {
+    "tweet_id": "2129205415615566077",
+    "url": "https://x.com/xfchjys/status/2129205415615566077",
+    "case_anchors": [
+      "#case-234"
+    ],
+    "details": [
+      "prompts/transitions-from-text-in-thirty-seconds.md"
+    ]
+  },
+  {
+    "tweet_id": "2129200339387855070",
+    "url": "https://x.com/CuriousOne_01/status/2129200339387855070",
+    "case_anchors": [
+      "#case-235"
+    ],
+    "details": [
+      "prompts/a-cyberpunk-police-car-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2129198100757545240",
+    "url": "https://x.com/godswayfoundinc/status/2129198100757545240",
+    "case_anchors": [
+      "#case-236"
+    ],
+    "details": [
+      "prompts/a-rain-scene-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129188154884419912",
+    "url": "https://x.com/jasonugc/status/2129188154884419912",
+    "case_anchors": [
+      "#case-237"
+    ],
+    "details": [
+      "prompts/a-talking-character-in-a-podcast.md"
+    ]
+  },
+  {
+    "tweet_id": "2129143142842859583",
+    "url": "https://x.com/semchain/status/2129143142842859583",
+    "case_anchors": [
+      "#case-238"
+    ],
+    "details": [
+      "prompts/first-run-with-plate-references.md"
+    ]
+  },
+  {
+    "tweet_id": "2129130020379734150",
+    "url": "https://x.com/Dororong_X/status/2129130020379734150",
+    "case_anchors": [
+      "#case-239"
+    ],
+    "details": [
+      "prompts/abandoned-hospital-bodycam-horror.md"
+    ]
+  },
+  {
+    "tweet_id": "2129128224840147355",
+    "url": "https://x.com/k_kaori_dododo/status/2129128224840147355",
+    "case_anchors": [
+      "#case-240"
+    ],
+    "details": [
+      "prompts/an-unofficial-picc-spot.md"
+    ]
+  },
+  {
+    "tweet_id": "2129123924822942203",
+    "url": "https://x.com/pie_highsugar/status/2129123924822942203",
+    "case_anchors": [
+      "#case-241"
+    ],
+    "details": [
+      "prompts/testing-a-character-sheet-in-motion.md"
+    ]
+  },
+  {
+    "tweet_id": "2129094264974176404",
+    "url": "https://x.com/fxmqs/status/2129094264974176404",
+    "case_anchors": [
+      "#case-242"
+    ],
+    "details": [
+      "prompts/museum-guards-and-terracotta-warriors.md"
+    ]
+  },
+  {
+    "tweet_id": "2129086117840568454",
+    "url": "https://x.com/AwajiAqua/status/2129086117840568454",
+    "case_anchors": [
+      "#case-243"
+    ],
+    "details": [
+      "prompts/grok-motion-reference-versus-seedance.md"
+    ]
+  },
+  {
+    "tweet_id": "2129070592053981655",
+    "url": "https://x.com/lgwny0120/status/2129070592053981655",
+    "case_anchors": [
+      "#case-244"
+    ],
+    "details": [
+      "prompts/keeping-timing-in-a-kitchen-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2129062130783867075",
+    "url": "https://x.com/iamsofiaijaz/status/2129062130783867075",
+    "case_anchors": [
+      "#case-245"
+    ],
+    "details": [
+      "prompts/a-tiny-home-in-a-cave.md"
+    ]
+  },
+  {
+    "tweet_id": "2129060231191924982",
+    "url": "https://x.com/taa0802/status/2129060231191924982",
+    "case_anchors": [
+      "#case-246"
+    ],
+    "details": [
+      "prompts/an-umbrella-handoff-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129060068377419902",
+    "url": "https://x.com/mideum1004/status/2129060068377419902",
+    "case_anchors": [
+      "#case-247"
+    ],
+    "details": [
+      "prompts/noctis-joins-the-airport-story.md"
+    ]
+  },
+  {
+    "tweet_id": "2129055603310125203",
+    "url": "https://x.com/ai_lifehack55/status/2129055603310125203",
+    "case_anchors": [
+      "#case-248"
+    ],
+    "details": [
+      "prompts/live-action-kagura-hall-adaptation.md"
+    ]
+  },
+  {
+    "tweet_id": "2129053062648209479",
+    "url": "https://x.com/aehyok/status/2129053062648209479",
+    "case_anchors": [
+      "#case-249"
+    ],
+    "details": [
+      "prompts/blender-previs-tested-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2129043776966643885",
+    "url": "https://x.com/Naonekozamurai/status/2129043776966643885",
+    "case_anchors": [
+      "#case-250"
+    ],
+    "details": [
+      "prompts/music-video-lip-sync-compared.md"
+    ]
+  },
+  {
+    "tweet_id": "2129039262486319525",
+    "url": "https://x.com/Danzeronero/status/2129039262486319525",
+    "case_anchors": [
+      "#case-251"
+    ],
+    "details": [
+      "prompts/an-ai-game-style-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2129030932262949282",
+    "url": "https://x.com/mideum1004/status/2129030932262949282",
+    "case_anchors": [
+      "#case-252"
+    ],
+    "details": [
+      "prompts/second-episode-of-landing-story.md"
+    ]
+  },
+  {
+    "tweet_id": "2129017951907188785",
+    "url": "https://x.com/lugerroom493/status/2129017951907188785",
+    "case_anchors": [
+      "#case-253"
+    ],
+    "details": [
+      "prompts/dokeko-s-offshore-day.md"
+    ]
+  },
+  {
+    "tweet_id": "2129007964480819435",
+    "url": "https://x.com/ICO_AIvideo/status/2129007964480819435",
+    "case_anchors": [
+      "#case-254"
+    ],
+    "details": [
+      "prompts/a-character-explains-the-animation-workflow.md"
+    ]
+  },
+  {
+    "tweet_id": "2129005716279374130",
+    "url": "https://x.com/DeepForest_Inc/status/2129005716279374130",
+    "case_anchors": [
+      "#case-255"
+    ],
+    "details": [
+      "prompts/a-single-shot-into-an-iris.md"
+    ]
+  },
+  {
+    "tweet_id": "2129005469687841259",
+    "url": "https://x.com/cosvexai/status/2129005469687841259",
+    "case_anchors": [
+      "#case-256"
+    ],
+    "details": [
+      "prompts/a-city-waking-at-dawn.md"
+    ]
+  },
+  {
+    "tweet_id": "2128994563440402440",
+    "url": "https://x.com/PDyv9gdatT4132/status/2128994563440402440",
+    "case_anchors": [
+      "#case-257"
+    ],
+    "details": [
+      "prompts/an-original-hud-for-backyard-mission.md"
+    ]
+  },
+  {
+    "tweet_id": "2128981278032883942",
+    "url": "https://x.com/ai_artworkgen/status/2128981278032883942",
+    "case_anchors": [
+      "#case-258"
+    ],
+    "details": [
+      "prompts/one-start-frame-six-prompts.md"
+    ]
+  },
+  {
+    "tweet_id": "2128977253245882666",
+    "url": "https://x.com/pr3tender/status/2128977253245882666",
+    "case_anchors": [
+      "#case-259"
+    ],
+    "details": [
+      "prompts/a-marketing-video-for-teamabled.md"
+    ]
+  },
+  {
+    "tweet_id": "2128972796374270052",
+    "url": "https://x.com/DeepForest_Inc/status/2128972796374270052",
+    "case_anchors": [
+      "#case-260"
+    ],
+    "details": [
+      "prompts/twelve-cuts-in-ten-seconds.md"
+    ]
+  },
+  {
+    "tweet_id": "2128972620519358570",
+    "url": "https://x.com/AICREATOR_A/status/2128972620519358570",
+    "case_anchors": [
+      "#case-261"
+    ],
+    "details": [
+      "prompts/alice-s-saturday-with-white-rabbit.md"
+    ]
+  },
+  {
+    "tweet_id": "2128967818926555245",
+    "url": "https://x.com/leemahcreates/status/2128967818926555245",
+    "case_anchors": [
+      "#case-262"
+    ],
+    "details": [
+      "prompts/fruit-imagery-in-a-product-ad.md"
+    ]
+  },
+  {
+    "tweet_id": "2128952647667622372",
+    "url": "https://x.com/ckhmod/status/2128952647667622372",
+    "case_anchors": [
+      "#case-263"
+    ],
+    "details": [
+      "prompts/an-osaka-rooftop-choreography-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2128933879998451879",
+    "url": "https://x.com/minuitIA/status/2128933879998451879",
+    "case_anchors": [
+      "#case-264"
+    ],
+    "details": [
+      "prompts/orphism-in-a-fashion-video.md"
+    ]
+  },
+  {
+    "tweet_id": "2128927343750025564",
+    "url": "https://x.com/LudovicCreator/status/2128927343750025564",
+    "case_anchors": [
+      "#case-265"
+    ],
+    "details": [
+      "prompts/two-passengers-miss-the-train.md"
+    ]
+  },
+  {
+    "tweet_id": "2128924879466401794",
+    "url": "https://x.com/LumeStudioo/status/2128924879466401794",
+    "case_anchors": [
+      "#case-266"
+    ],
+    "details": [
+      "prompts/six-film-scenes-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128914017385140724",
+    "url": "https://x.com/HexxRL/status/2128914017385140724",
+    "case_anchors": [
+      "#case-267"
+    ],
+    "details": [
+      "prompts/the-bellkeeper-and-the-giant.md"
+    ]
+  },
+  {
+    "tweet_id": "2128897385275257142",
+    "url": "https://x.com/SocialSight/status/2128897385275257142",
+    "case_anchors": [
+      "#case-268"
+    ],
+    "details": [
+      "prompts/a-yakiniku-stall-in-snow.md"
+    ]
+  },
+  {
+    "tweet_id": "2128896798710485429",
+    "url": "https://x.com/huntangai/status/2128896798710485429",
+    "case_anchors": [
+      "#case-269"
+    ],
+    "details": [
+      "prompts/a-comparison-across-four-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128882256655904932",
+    "url": "https://x.com/wtry1102/status/2128882256655904932",
+    "case_anchors": [
+      "#case-270"
+    ],
+    "details": [
+      "prompts/depth-previs-for-cel-style-motion.md"
+    ]
+  },
+  {
+    "tweet_id": "2128881871501361552",
+    "url": "https://x.com/T83270939Tarou/status/2128881871501361552",
+    "case_anchors": [
+      "#case-271"
+    ],
+    "details": [
+      "prompts/a-mecha-scene-remade-after-feedback.md"
+    ]
+  },
+  {
+    "tweet_id": "2128876453924159797",
+    "url": "https://x.com/nicravesh/status/2128876453924159797",
+    "case_anchors": [
+      "#case-272"
+    ],
+    "details": [
+      "prompts/christmas-at-rockefeller-center.md"
+    ]
+  },
+  {
+    "tweet_id": "2128860280713359472",
+    "url": "https://x.com/iamsofiaijaz/status/2128860280713359472",
+    "case_anchors": [
+      "#case-273"
+    ],
+    "details": [
+      "prompts/a-cats-winter-feast.md"
+    ]
+  },
+  {
+    "tweet_id": "2128857004152373251",
+    "url": "https://x.com/Manto_ai/status/2128857004152373251",
+    "case_anchors": [
+      "#case-274"
+    ],
+    "details": [
+      "prompts/four-short-visual-effects.md"
+    ]
+  },
+  {
+    "tweet_id": "2128854141363802504",
+    "url": "https://x.com/Bharambe2Kiran/status/2128854141363802504",
+    "case_anchors": [
+      "#case-275"
+    ],
+    "details": [
+      "prompts/sound-perspective-in-a-mountain-ad.md"
+    ]
+  },
+  {
+    "tweet_id": "2128846016913068212",
+    "url": "https://x.com/Nayak__Ai/status/2128846016913068212",
+    "case_anchors": [
+      "#case-276"
+    ],
+    "details": [
+      "prompts/rain-and-footsteps-in-a-thriller.md"
+    ]
+  },
+  {
+    "tweet_id": "2128844451120603162",
+    "url": "https://x.com/MiraMusic_AI/status/2128844451120603162",
+    "case_anchors": [
+      "#case-277"
+    ],
+    "details": [
+      "prompts/an-agent-assisted-video-workflow.md"
+    ]
+  },
+  {
+    "tweet_id": "2128831737866424676",
+    "url": "https://x.com/Adam38363368936/status/2128831737866424676",
+    "case_anchors": [
+      "#case-278"
+    ],
+    "details": [
+      "prompts/two-models-for-stylized-action.md"
+    ]
+  },
+  {
+    "tweet_id": "2128816797571076263",
+    "url": "https://x.com/0xbisc/status/2128816797571076263",
+    "case_anchors": [
+      "#case-279"
+    ],
+    "details": [
+      "prompts/unexpected-enemy-a-magi-2-short.md"
+    ]
+  },
+  {
+    "tweet_id": "2128801712135970917",
+    "url": "https://x.com/wtry1102/status/2128801712135970917",
+    "case_anchors": [
+      "#case-280"
+    ],
+    "details": [
+      "prompts/depth-reference-across-four-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128787645467926629",
+    "url": "https://x.com/wquguru/status/2128787645467926629",
+    "case_anchors": [
+      "#case-281"
+    ],
+    "details": [
+      "prompts/minimax-h3-or-magi-2.md"
+    ]
+  },
+  {
+    "tweet_id": "2128783873844855263",
+    "url": "https://x.com/Stargridcompass/status/2128783873844855263",
+    "case_anchors": [
+      "#case-282"
+    ],
+    "details": [
+      "prompts/a-coconut-water-commercial-workflow.md"
+    ]
+  },
+  {
+    "tweet_id": "2128776257173348732",
+    "url": "https://x.com/kalamimi27/status/2128776257173348732",
+    "case_anchors": [
+      "#case-283"
+    ],
+    "details": [
+      "prompts/native-audio-and-a-sound-postpass.md"
+    ]
+  },
+  {
+    "tweet_id": "2128768740519260391",
+    "url": "https://x.com/T83270939Tarou/status/2128768740519260391",
+    "case_anchors": [
+      "#case-284"
+    ],
+    "details": [
+      "prompts/character-and-voice-video-references.md"
+    ]
+  },
+  {
+    "tweet_id": "2128763886124048438",
+    "url": "https://x.com/Nezko2026/status/2128763886124048438",
+    "case_anchors": [
+      "#case-285"
+    ],
+    "details": [
+      "prompts/a-first-person-wild-boar-chase.md"
+    ]
+  },
+  {
+    "tweet_id": "2128729191810224560",
+    "url": "https://x.com/mideum1004/status/2128729191810224560",
+    "case_anchors": [
+      "#case-286"
+    ],
+    "details": [
+      "prompts/valkyria-joins-the-airport-story.md"
+    ]
+  },
+  {
+    "tweet_id": "2128721635892961445",
+    "url": "https://x.com/HexxRL/status/2128721635892961445",
+    "case_anchors": [
+      "#case-287"
+    ],
+    "details": [
+      "prompts/a-continuous-take-in-a-greenhouse.md"
+    ]
+  },
+  {
+    "tweet_id": "2128715087997444363",
+    "url": "https://x.com/iamrealsnow/status/2128715087997444363",
+    "case_anchors": [
+      "#case-288"
+    ],
+    "details": [
+      "prompts/one-kick-against-the-boss.md"
+    ]
+  },
+  {
+    "tweet_id": "2128710265642627408",
+    "url": "https://x.com/ICO_AIvideo/status/2128710265642627408",
+    "case_anchors": [
+      "#case-289"
+    ],
+    "details": [
+      "prompts/redubbing-a-robot-repair-shop.md"
+    ]
+  },
+  {
+    "tweet_id": "2128697135663395257",
+    "url": "https://x.com/iamsofiaijaz/status/2128697135663395257",
+    "case_anchors": [
+      "#case-290"
+    ],
+    "details": [
+      "prompts/a-wordless-story-at-home.md"
+    ]
+  },
+  {
+    "tweet_id": "2128691781466558620",
+    "url": "https://x.com/ImaStudio_ai/status/2128691781466558620",
+    "case_anchors": [
+      "#case-291"
+    ],
+    "details": [
+      "prompts/action-emotion-and-dialogue-compared.md"
+    ]
+  },
+  {
+    "tweet_id": "2128689744406368315",
+    "url": "https://x.com/iyamaita/status/2128689744406368315",
+    "case_anchors": [
+      "#case-292"
+    ],
+    "details": [
+      "prompts/ten-image-references-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128688841439781366",
+    "url": "https://x.com/taa0802/status/2128688841439781366",
+    "case_anchors": [
+      "#case-293"
+    ],
+    "details": [
+      "prompts/the-same-start-frame-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128679269996151210",
+    "url": "https://x.com/ofse2749841/status/2128679269996151210",
+    "case_anchors": [
+      "#case-294"
+    ],
+    "details": [
+      "prompts/a-stealth-game-for-bento.md"
+    ]
+  },
+  {
+    "tweet_id": "2128663577338728736",
+    "url": "https://x.com/traqscales/status/2128663577338728736",
+    "case_anchors": [
+      "#case-295"
+    ],
+    "details": [
+      "prompts/an-avatar-from-a-character-sheet.md"
+    ]
+  },
+  {
+    "tweet_id": "2128638780450226522",
+    "url": "https://x.com/aehyok/status/2128638780450226522",
+    "case_anchors": [
+      "#case-296"
+    ],
+    "details": [
+      "prompts/sound-for-a-buffett-biopic.md"
+    ]
+  },
+  {
+    "tweet_id": "2128638448689205747",
+    "url": "https://x.com/bmx_ai13/status/2128638448689205747",
+    "case_anchors": [
+      "#case-297"
+    ],
+    "details": [
+      "prompts/a-dive-into-an-underwater-forest.md"
+    ]
+  },
+  {
+    "tweet_id": "2128634073547473099",
+    "url": "https://x.com/AllaAisling/status/2128634073547473099",
+    "case_anchors": [
+      "#case-298"
+    ],
+    "details": [
+      "prompts/a-spacecraft-at-high-speed.md"
+    ]
+  },
+  {
+    "tweet_id": "2128616231297290537",
+    "url": "https://x.com/manga_nimation/status/2128616231297290537",
+    "case_anchors": [
+      "#case-299"
+    ],
+    "details": [
+      "prompts/bargaining-for-three-daikon.md"
+    ]
+  },
+  {
+    "tweet_id": "2128606452327608668",
+    "url": "https://x.com/a0mUYucgm3JTJp9/status/2128606452327608668",
+    "case_anchors": [
+      "#case-300"
+    ],
+    "details": [
+      "prompts/concert-for-two-after-the-end.md"
+    ]
+  },
+  {
+    "tweet_id": "2128605192916775063",
+    "url": "https://x.com/taa0802/status/2128605192916775063",
+    "case_anchors": [
+      "#case-301"
+    ],
+    "details": [
+      "prompts/travel-vignette-with-a-hair-mismatch.md"
+    ]
+  },
+  {
+    "tweet_id": "2128602681325346845",
+    "url": "https://x.com/TSuga5795/status/2128602681325346845",
+    "case_anchors": [
+      "#case-302"
+    ],
+    "details": [
+      "prompts/sponsored-live-action-fight-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2128598624858935652",
+    "url": "https://x.com/MISTAR_FIJITA/status/2128598624858935652",
+    "case_anchors": [
+      "#case-303"
+    ],
+    "details": [
+      "prompts/an-animated-demon-slayer-duel.md"
+    ]
+  },
+  {
+    "tweet_id": "2128565018299961597",
+    "url": "https://x.com/CharaspowerAI/status/2128565018299961597",
+    "case_anchors": [
+      "#case-304"
+    ],
+    "details": [
+      "prompts/multi-reference-action-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128552610105819547",
+    "url": "https://x.com/DW_MidJourney/status/2128552610105819547",
+    "case_anchors": [
+      "#case-305"
+    ],
+    "details": [
+      "prompts/a-lip-sync-limitation-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2128551546870702549",
+    "url": "https://x.com/wilzap/status/2128551546870702549",
+    "case_anchors": [
+      "#case-306"
+    ],
+    "details": [
+      "prompts/a-finishing-move-comedy.md"
+    ]
+  },
+  {
+    "tweet_id": "2128542984865997056",
+    "url": "https://x.com/_LaurentB/status/2128542984865997056",
+    "case_anchors": [
+      "#case-307"
+    ],
+    "details": [
+      "prompts/ailleurs-an-animated-collage.md"
+    ]
+  },
+  {
+    "tweet_id": "2128526651697078351",
+    "url": "https://x.com/leemahcreates/status/2128526651697078351",
+    "case_anchors": [
+      "#case-308"
+    ],
+    "details": [
+      "prompts/an-african-family-drama.md"
+    ]
+  },
+  {
+    "tweet_id": "2128524662430982463",
+    "url": "https://x.com/TopviewAIhq/status/2128524662430982463",
+    "case_anchors": [
+      "#case-309"
+    ],
+    "details": [
+      "prompts/a-snowy-escape-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128522050524389877",
+    "url": "https://x.com/Vanina____/status/2128522050524389877",
+    "case_anchors": [
+      "#case-310"
+    ],
+    "details": [
+      "prompts/a-dance-with-musical-timing.md"
+    ]
+  },
+  {
+    "tweet_id": "2128512290093986279",
+    "url": "https://x.com/roco_kn_roco/status/2128512290093986279",
+    "case_anchors": [
+      "#case-311"
+    ],
+    "details": [
+      "prompts/revisiting-characters-in-3d-motion.md"
+    ]
+  },
+  {
+    "tweet_id": "2128512041275044350",
+    "url": "https://x.com/johnAGI168/status/2128512041275044350",
+    "case_anchors": [
+      "#case-312"
+    ],
+    "details": [
+      "prompts/a-four-view-character-reference-trial.md"
+    ]
+  },
+  {
+    "tweet_id": "2128506531708551288",
+    "url": "https://x.com/YouArtStudio/status/2128506531708551288",
+    "case_anchors": [
+      "#case-313"
+    ],
+    "details": [
+      "prompts/a-creature-reveal-in-the-desert.md"
+    ]
+  },
+  {
+    "tweet_id": "2128492957636678118",
+    "url": "https://x.com/wquguru/status/2128492957636678118",
+    "case_anchors": [
+      "#case-314"
+    ],
+    "details": [
+      "prompts/a-short-magi-2-test-video.md"
+    ]
+  },
+  {
+    "tweet_id": "2128488155401846982",
+    "url": "https://x.com/Polanco_IA/status/2128488155401846982",
+    "case_anchors": [
+      "#case-315"
+    ],
+    "details": [
+      "prompts/a-miniature-winter-coat-campaign.md"
+    ]
+  },
+  {
+    "tweet_id": "2128483015429181646",
+    "url": "https://x.com/UtomoMongso/status/2128483015429181646",
+    "case_anchors": [
+      "#case-316"
+    ],
+    "details": [
+      "prompts/a-magi-2-test-with-pollo.md"
+    ]
+  },
+  {
+    "tweet_id": "2128478860714889316",
+    "url": "https://x.com/TopviewAIhq/status/2128478860714889316",
+    "case_anchors": [
+      "#case-317"
+    ],
+    "details": [
+      "prompts/holiday-chaos-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128477941768090015",
+    "url": "https://x.com/nicravesh/status/2128477941768090015",
+    "case_anchors": [
+      "#case-318"
+    ],
+    "details": [
+      "prompts/manhattan-skyline-at-golden-hour.md"
+    ]
+  },
+  {
+    "tweet_id": "2128475281425940750",
+    "url": "https://x.com/SocialSight/status/2128475281425940750",
+    "case_anchors": [
+      "#case-319"
+    ],
+    "details": [
+      "prompts/a-neon-dart-through-seoul.md"
+    ]
+  },
+  {
+    "tweet_id": "2128474834602508758",
+    "url": "https://x.com/ProperPrompter/status/2128474834602508758",
+    "case_anchors": [
+      "#case-320"
+    ],
+    "details": [
+      "prompts/an-image-to-animation-style-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2128469744755888483",
+    "url": "https://x.com/maxescu/status/2128469744755888483",
+    "case_anchors": [
+      "#case-321"
+    ],
+    "details": [
+      "prompts/magi-2-and-seedance-film-tests.md"
+    ]
+  },
+  {
+    "tweet_id": "2128460310738825619",
+    "url": "https://x.com/cosvexai/status/2128460310738825619",
+    "case_anchors": [
+      "#case-322"
+    ],
+    "details": [
+      "prompts/a-studio-film-made-with-magi-2.md"
+    ]
+  },
+  {
+    "tweet_id": "2128458891956720106",
+    "url": "https://x.com/Dororong_X/status/2128458891956720106",
+    "case_anchors": [
+      "#case-323"
+    ],
+    "details": [
+      "prompts/ceiling-horror-episode-eight.md"
+    ]
+  },
+  {
+    "tweet_id": "2128457834883113355",
+    "url": "https://x.com/ou_zhen599/status/2128457834883113355",
+    "case_anchors": [
+      "#case-324"
+    ],
+    "details": [
+      "prompts/seedance-2-5-versus-magi-2.md"
+    ]
+  },
+  {
+    "tweet_id": "2128454794885115916",
+    "url": "https://x.com/z933TfmXkaISSVc/status/2128454794885115916",
+    "case_anchors": [
+      "#case-325"
+    ],
+    "details": [
+      "prompts/a-dance-from-one-short-instruction.md"
+    ]
+  },
+  {
+    "tweet_id": "2128452678439285212",
+    "url": "https://x.com/taa0802/status/2128452678439285212",
+    "case_anchors": [
+      "#case-326"
+    ],
+    "details": [
+      "prompts/a-comic-thief-warning.md"
+    ]
+  },
+  {
+    "tweet_id": "2128452325996175427",
+    "url": "https://x.com/hadairo_202508/status/2128452325996175427",
+    "case_anchors": [
+      "#case-327"
+    ],
+    "details": [
+      "prompts/a-fluffy-character-s-simple-dance.md"
+    ]
+  },
+  {
+    "tweet_id": "2128451039070429402",
+    "url": "https://x.com/luche_whitewing/status/2128451039070429402",
+    "case_anchors": [
+      "#case-328"
+    ],
+    "details": [
+      "prompts/warm-light-in-a-quiet-lounge.md"
+    ]
+  },
+  {
+    "tweet_id": "2128450414534377799",
+    "url": "https://x.com/my189/status/2128450414534377799",
+    "case_anchors": [
+      "#case-329"
+    ],
+    "details": [
+      "prompts/a-new-lead-keeps-the-footwork.md"
+    ]
+  },
+  {
+    "tweet_id": "2128444173548413266",
+    "url": "https://x.com/wquguru/status/2128444173548413266",
+    "case_anchors": [
+      "#case-330"
+    ],
+    "details": [
+      "prompts/testing-live-action-realism.md"
+    ]
+  },
+  {
+    "tweet_id": "2128444148839600284",
+    "url": "https://x.com/CuriousOne_01/status/2128444148839600284",
+    "case_anchors": [
+      "#case-331"
+    ],
+    "details": [
+      "prompts/a-minimal-blender-video-reference.md"
+    ]
+  },
+  {
+    "tweet_id": "2128444142258925876",
+    "url": "https://x.com/zioaxie/status/2128444142258925876",
+    "case_anchors": [
+      "#case-332"
+    ],
+    "details": [
+      "prompts/a-surf-commercial-for-pyroclash.md"
+    ]
+  },
+  {
+    "tweet_id": "2128443434449162629",
+    "url": "https://x.com/tngqingtng15022/status/2128443434449162629",
+    "case_anchors": [
+      "#case-333"
+    ],
+    "details": [
+      "prompts/a-second-take-in-seedance.md"
+    ]
+  },
+  {
+    "tweet_id": "2128429036762476641",
+    "url": "https://x.com/challenger_ND/status/2128429036762476641",
+    "case_anchors": [
+      "#case-334"
+    ],
+    "details": [
+      "prompts/new-staging-for-a-fantasy-series.md"
+    ]
+  },
+  {
+    "tweet_id": "2128426428261921135",
+    "url": "https://x.com/noahduck283/status/2128426428261921135",
+    "case_anchors": [
+      "#case-335"
+    ],
+    "details": [
+      "prompts/a-cat-game-with-video-endings.md"
+    ]
+  },
+  {
+    "tweet_id": "2128425760788709773",
+    "url": "https://x.com/liyue_ai/status/2128425760788709773",
+    "case_anchors": [
+      "#case-336"
+    ],
+    "details": [
+      "prompts/a-monster-arrives-in-neon-rain.md"
+    ]
+  },
+  {
+    "tweet_id": "2128424018483011966",
+    "url": "https://x.com/Jovia_creates/status/2128424018483011966",
+    "case_anchors": [
+      "#case-337"
+    ],
+    "details": [
+      "prompts/an-ai-commercial-for-lontor.md"
+    ]
+  },
+  {
+    "tweet_id": "2128415711907418494",
+    "url": "https://x.com/wquguru/status/2128415711907418494",
+    "case_anchors": [
+      "#case-338"
+    ],
+    "details": [
+      "prompts/a-fashion-lookbook-in-motion.md"
+    ]
+  },
+  {
+    "tweet_id": "2128412583174799639",
+    "url": "https://x.com/floozi_official/status/2128412583174799639",
+    "case_anchors": [
+      "#case-339"
+    ],
+    "details": [
+      "prompts/asking-for-one-small-bite.md"
+    ]
+  },
+  {
+    "tweet_id": "2128412558852063270",
+    "url": "https://x.com/T83270939Tarou/status/2128412558852063270",
+    "case_anchors": [
+      "#case-340"
+    ],
+    "details": [
+      "prompts/previs-for-aircraft-orientation-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2128402706700390807",
+    "url": "https://x.com/RoselieProject/status/2128402706700390807",
+    "case_anchors": [
+      "#case-341"
+    ],
+    "details": [
+      "prompts/saint-roselie-meets-a-fan.md"
+    ]
+  },
+  {
+    "tweet_id": "2128402692414558374",
+    "url": "https://x.com/dragono64v/status/2128402692414558374",
+    "case_anchors": [
+      "#case-342"
+    ],
+    "details": [
+      "prompts/two-mecha-shots-from-storyboards.md"
+    ]
+  },
+  {
+    "tweet_id": "2128397575052996779",
+    "url": "https://x.com/Lonely__MH/status/2128397575052996779",
+    "case_anchors": [
+      "#case-343"
+    ],
+    "details": [
+      "prompts/a-dive-and-a-cheering-crowd.md"
+    ]
+  },
+  {
+    "tweet_id": "2128397303350489392",
+    "url": "https://x.com/jasonugc/status/2128397303350489392",
+    "case_anchors": [
+      "#case-344"
+    ],
+    "details": [
+      "prompts/reference-driven-outdoor-talking-avatar.md"
+    ]
+  },
+  {
+    "tweet_id": "2128396121559175383",
+    "url": "https://x.com/PDyv9gdatT4132/status/2128396121559175383",
+    "case_anchors": [
+      "#case-345"
+    ],
+    "details": [
+      "prompts/a-morning-routine-as-missions.md"
+    ]
+  },
+  {
+    "tweet_id": "2128374679291437292",
+    "url": "https://x.com/EMC_official_PR/status/2128374679291437292",
+    "case_anchors": [
+      "#case-346"
+    ],
+    "details": [
+      "prompts/a-christmas-picture-book-short.md"
+    ]
+  },
+  {
+    "tweet_id": "2128372104793919518",
+    "url": "https://x.com/abs_crea8or/status/2128372104793919518",
+    "case_anchors": [
+      "#case-347"
+    ],
+    "details": [
+      "prompts/a-mens-moisturizer-unboxing.md"
+    ]
+  },
+  {
+    "tweet_id": "2128370539849003284",
+    "url": "https://x.com/MateSpaceAU/status/2128370539849003284",
+    "case_anchors": [
+      "#case-348"
+    ],
+    "details": [
+      "prompts/the-last-stand-concept-story.md"
+    ]
+  },
+  {
+    "tweet_id": "2128364409093271793",
+    "url": "https://x.com/fengdu2077/status/2128364409093271793",
+    "case_anchors": [
+      "#case-349"
+    ],
+    "details": [
+      "prompts/storyboarding-a-mechanical-dragon-sequence.md"
+    ]
+  },
+  {
+    "tweet_id": "2128364361626558514",
+    "url": "https://x.com/GeekCatX/status/2128364361626558514",
+    "case_anchors": [
+      "#case-350"
+    ],
+    "details": [
+      "prompts/reusable-blockout-for-dance-motion.md"
+    ]
+  },
+  {
+    "tweet_id": "2128360800150778036",
+    "url": "https://x.com/HarriesSteele/status/2128360800150778036",
+    "case_anchors": [
+      "#case-351"
+    ],
+    "details": [
+      "prompts/an-agent-made-product-promo.md"
+    ]
+  },
+  {
+    "tweet_id": "2128357762698715538",
+    "url": "https://x.com/gaoqian2580/status/2128357762698715538",
+    "case_anchors": [
+      "#case-352"
+    ],
+    "details": [
+      "prompts/a-hamster-commutes-with-sound.md"
+    ]
+  },
+  {
+    "tweet_id": "2128348779279483283",
+    "url": "https://x.com/YouArtStudio/status/2128348779279483283",
+    "case_anchors": [
+      "#case-353"
+    ],
+    "details": [
+      "prompts/a-hamster-obstacle-course.md"
+    ]
+  },
+  {
+    "tweet_id": "2128347294986846395",
+    "url": "https://x.com/aehyok/status/2128347294986846395",
+    "case_anchors": [
+      "#case-354"
+    ],
+    "details": [
+      "prompts/an-outfit-change-with-magi-2.md"
+    ]
+  },
+  {
+    "tweet_id": "2128347077298233682",
+    "url": "https://x.com/lgwny0120/status/2128347077298233682",
+    "case_anchors": [
+      "#case-355"
+    ],
+    "details": [
+      "prompts/two-dancers-from-a-blank-rig.md"
+    ]
+  },
+  {
+    "tweet_id": "2128344530227437860",
+    "url": "https://x.com/xoyif63862452/status/2128344530227437860",
+    "case_anchors": [
+      "#case-356"
+    ],
+    "details": [
+      "prompts/close-inspection-of-light-and-detail.md"
+    ]
+  },
+  {
+    "tweet_id": "2128343442937860358",
+    "url": "https://x.com/CY160909/status/2128343442937860358",
+    "case_anchors": [
+      "#case-357"
+    ],
+    "details": [
+      "prompts/a-surreal-film-about-screens.md"
+    ]
+  },
+  {
+    "tweet_id": "2128341141674496203",
+    "url": "https://x.com/MANISH1027512/status/2128341141674496203",
+    "case_anchors": [
+      "#case-358"
+    ],
+    "details": [
+      "prompts/the-last-point-of-agreement.md"
+    ]
+  },
+  {
+    "tweet_id": "2128337804187115643",
+    "url": "https://x.com/RockzAiLab/status/2128337804187115643",
+    "case_anchors": [
+      "#case-359"
+    ],
+    "details": [
+      "prompts/slot-machine-reels-and-timing.md"
+    ]
+  },
+  {
+    "tweet_id": "2128337262069047625",
+    "url": "https://x.com/iamsofiaijaz/status/2128337262069047625",
+    "case_anchors": [
+      "#case-360"
+    ],
+    "details": [
+      "prompts/a-miniature-family-in-a-cave.md"
+    ]
+  },
+  {
+    "tweet_id": "2128336450735268089",
+    "url": "https://x.com/YouArtStudio/status/2128336450735268089",
+    "case_anchors": [
+      "#case-361"
+    ],
+    "details": [
+      "prompts/a-trip-through-space.md"
+    ]
+  },
+  {
+    "tweet_id": "2128324130567065715",
+    "url": "https://x.com/YouArtStudio/status/2128324130567065715",
+    "case_anchors": [
+      "#case-362"
+    ],
+    "details": [
+      "prompts/tiny-chefs-make-a-dumpling.md"
+    ]
+  },
+  {
+    "tweet_id": "2128320244003561646",
+    "url": "https://x.com/Project_RionaAI/status/2128320244003561646",
+    "case_anchors": [
+      "#case-363"
+    ],
+    "details": [
+      "prompts/depth-maps-for-character-replacement.md"
+    ]
+  },
+  {
+    "tweet_id": "2128313806770094108",
+    "url": "https://x.com/YouArtStudio/status/2128313806770094108",
+    "case_anchors": [
+      "#case-364"
+    ],
+    "details": [
+      "prompts/a-fictional-getaway-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2128307355523887380",
+    "url": "https://x.com/Rainandust/status/2128307355523887380",
+    "case_anchors": [
+      "#case-365"
+    ],
+    "details": [
+      "prompts/an-animated-music-video-showcase.md"
+    ]
+  },
+  {
+    "tweet_id": "2128301011777331227",
+    "url": "https://x.com/YouArtStudio/status/2128301011777331227",
+    "case_anchors": [
+      "#case-366"
+    ],
+    "details": [
+      "prompts/a-cat-baker-in-the-rain.md"
+    ]
+  },
+  {
+    "tweet_id": "2128300690459992108",
+    "url": "https://x.com/shadouyoua/status/2128300690459992108",
+    "case_anchors": [
+      "#case-367"
+    ],
+    "details": [
+      "prompts/three-stills-for-six-comic-shots.md"
+    ]
+  },
+  {
+    "tweet_id": "2128297732595233137",
+    "url": "https://x.com/warrenzp8/status/2128297732595233137",
+    "case_anchors": [
+      "#case-368"
+    ],
+    "details": [
+      "prompts/one-dance-in-two-settings.md"
+    ]
+  },
+  {
+    "tweet_id": "2128297042426642599",
+    "url": "https://x.com/krienknight/status/2128297042426642599",
+    "case_anchors": [
+      "#case-369"
+    ],
+    "details": [
+      "prompts/matched-prompt-and-camera-control.md"
+    ]
+  },
+  {
+    "tweet_id": "2128294259493359862",
+    "url": "https://x.com/midori_tatsuta/status/2128294259493359862",
+    "case_anchors": [
+      "#case-370"
+    ],
+    "details": [
+      "prompts/single-image-test-at-increased-speed.md"
+    ]
+  },
+  {
+    "tweet_id": "2128292218813514215",
+    "url": "https://x.com/ieddysun/status/2128292218813514215",
+    "case_anchors": [
+      "#case-371"
+    ],
+    "details": [
+      "prompts/an-intro-for-a-dxf-viewer.md"
+    ]
+  },
+  {
+    "tweet_id": "2128277462488699207",
+    "url": "https://x.com/omiya_yuko/status/2128277462488699207",
+    "case_anchors": [
+      "#case-372"
+    ],
+    "details": [
+      "prompts/a-fairy-beside-a-crying-girl.md"
+    ]
+  },
+  {
+    "tweet_id": "2128264079215108454",
+    "url": "https://x.com/YouArtStudio/status/2128264079215108454",
+    "case_anchors": [
+      "#case-373"
+    ],
+    "details": [
+      "prompts/an-anime-pizza-run.md"
+    ]
+  },
+  {
+    "tweet_id": "2128262939438387404",
+    "url": "https://x.com/ModengSir/status/2128262939438387404",
+    "case_anchors": [
+      "#case-374"
+    ],
+    "details": [
+      "prompts/a-ramen-stall-in-a-snow-globe.md"
+    ]
+  },
+  {
+    "tweet_id": "2128261101506936858",
+    "url": "https://x.com/izesaki/status/2128261101506936858",
+    "case_anchors": [
+      "#case-375"
+    ],
+    "details": [
+      "prompts/tithe-a-midnight-deadline.md"
+    ]
+  },
+  {
+    "tweet_id": "2128247841340416449",
+    "url": "https://x.com/AICREATOR_A/status/2128247841340416449",
+    "case_anchors": [
+      "#case-376"
+    ],
+    "details": [
+      "prompts/an-underwater-adventure-with-dialogue-options.md"
+    ]
+  },
+  {
+    "tweet_id": "2128227275254776154",
+    "url": "https://x.com/Kiber_Alla/status/2128227275254776154",
+    "case_anchors": [
+      "#case-377"
+    ],
+    "details": [
+      "prompts/retouching-a-magi-2-close-up.md"
+    ]
+  },
+  {
+    "tweet_id": "2128225986281906355",
+    "url": "https://x.com/YouArtStudio/status/2128225986281906355",
+    "case_anchors": [
+      "#case-378"
+    ],
+    "details": [
+      "prompts/a-blue-morpho-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128220653178540499",
+    "url": "https://x.com/tngqingtng15022/status/2128220653178540499",
+    "case_anchors": [
+      "#case-379"
+    ],
+    "details": [
+      "prompts/long-time-no-see.md"
+    ]
+  },
+  {
+    "tweet_id": "2128219893774598460",
+    "url": "https://x.com/ICO_AIvideo/status/2128219893774598460",
+    "case_anchors": [
+      "#case-380"
+    ],
+    "details": [
+      "prompts/light-footwork-for-a-robot-girl.md"
+    ]
+  },
+  {
+    "tweet_id": "2128214292801392760",
+    "url": "https://x.com/itsAishaFaith/status/2128214292801392760",
+    "case_anchors": [
+      "#case-381"
+    ],
+    "details": [
+      "prompts/a-running-scene-from-text.md"
+    ]
+  },
+  {
+    "tweet_id": "2128209724420264382",
+    "url": "https://x.com/direkturcrypto/status/2128209724420264382",
+    "case_anchors": [
+      "#case-382"
+    ],
+    "details": [
+      "prompts/an-affiliate-spot-from-three-messages.md"
+    ]
+  },
+  {
+    "tweet_id": "2128206648158425573",
+    "url": "https://x.com/00alpius/status/2128206648158425573",
+    "case_anchors": [
+      "#case-383"
+    ],
+    "details": [
+      "prompts/keyboard-voice-and-microwaves.md"
+    ]
+  },
+  {
+    "tweet_id": "2128202625241792964",
+    "url": "https://x.com/LudovicCreator/status/2128202625241792964",
+    "case_anchors": [
+      "#case-384"
+    ],
+    "details": [
+      "prompts/anime-festival-with-generated-sound.md"
+    ]
+  },
+  {
+    "tweet_id": "2128201939913699444",
+    "url": "https://x.com/HexxRL/status/2128201939913699444",
+    "case_anchors": [
+      "#case-385"
+    ],
+    "details": [
+      "prompts/a-flight-path-through-rings.md"
+    ]
+  },
+  {
+    "tweet_id": "2128195529351778778",
+    "url": "https://x.com/YouArtStudio/status/2128195529351778778",
+    "case_anchors": [
+      "#case-386"
+    ],
+    "details": [
+      "prompts/a-rally-pit-stop-compared.md"
+    ]
+  },
+  {
+    "tweet_id": "2128191462785364114",
+    "url": "https://x.com/Kiber_Alla/status/2128191462785364114",
+    "case_anchors": [
+      "#case-387"
+    ],
+    "details": [
+      "prompts/reusing-a-seedance-prompt.md"
+    ]
+  },
+  {
+    "tweet_id": "2128187236932002247",
+    "url": "https://x.com/HBCoop_/status/2128187236932002247",
+    "case_anchors": [
+      "#case-388"
+    ],
+    "details": [
+      "prompts/a-ship-boarding-depth-pass.md"
+    ]
+  },
+  {
+    "tweet_id": "2128186566833295702",
+    "url": "https://x.com/0xNeuroBlue/status/2128186566833295702",
+    "case_anchors": [
+      "#case-389"
+    ],
+    "details": [
+      "prompts/a-frozen-lake-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128185971514470604",
+    "url": "https://x.com/YouArtStudio/status/2128185971514470604",
+    "case_anchors": [
+      "#case-390"
+    ],
+    "details": [
+      "prompts/a-monkey-and-infinite-button.md"
+    ]
+  },
+  {
+    "tweet_id": "2128184516883759583",
+    "url": "https://x.com/wilzap/status/2128184516883759583",
+    "case_anchors": [
+      "#case-391"
+    ],
+    "details": [
+      "prompts/a-close-up-mouse-comedy.md"
+    ]
+  },
+  {
+    "tweet_id": "2128178186785587358",
+    "url": "https://x.com/YouArtStudio/status/2128178186785587358",
+    "case_anchors": [
+      "#case-392"
+    ],
+    "details": [
+      "prompts/a-cartoon-bunny-skates.md"
+    ]
+  },
+  {
+    "tweet_id": "2128175688322634035",
+    "url": "https://x.com/PrometheanAIX/status/2128175688322634035",
+    "case_anchors": [
+      "#case-393"
+    ],
+    "details": [
+      "prompts/a-porsche-garage-story.md"
+    ]
+  },
+  {
+    "tweet_id": "2128170360826712159",
+    "url": "https://x.com/YouArtStudio/status/2128170360826712159",
+    "case_anchors": [
+      "#case-394"
+    ],
+    "details": [
+      "prompts/pastel-hotel-scene-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128166991588647324",
+    "url": "https://x.com/skavenps1/status/2128166991588647324",
+    "case_anchors": [
+      "#case-395"
+    ],
+    "details": [
+      "prompts/changing-a-shorts-main-character.md"
+    ]
+  },
+  {
+    "tweet_id": "2128162677449015300",
+    "url": "https://x.com/Vanina____/status/2128162677449015300",
+    "case_anchors": [
+      "#case-396"
+    ],
+    "details": [
+      "prompts/the-sand-titan-trailer.md"
+    ]
+  },
+  {
+    "tweet_id": "2128162577733616003",
+    "url": "https://x.com/YouArtStudio/status/2128162577733616003",
+    "case_anchors": [
+      "#case-397"
+    ],
+    "details": [
+      "prompts/a-mecha-city-battle-compared.md"
+    ]
+  },
+  {
+    "tweet_id": "2128161225813238023",
+    "url": "https://x.com/SuperByteSpace/status/2128161225813238023",
+    "case_anchors": [
+      "#case-398"
+    ],
+    "details": [
+      "prompts/a-tiny-astronaut-falls-into-foam.md"
+    ]
+  },
+  {
+    "tweet_id": "2128148182802534795",
+    "url": "https://x.com/TopviewAIhq/status/2128148182802534795",
+    "case_anchors": [
+      "#case-399"
+    ],
+    "details": [
+      "prompts/a-film-noir-lipstick-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2128147713619603875",
+    "url": "https://x.com/JADM823/status/2128147713619603875",
+    "case_anchors": [
+      "#case-400"
+    ],
+    "details": [
+      "prompts/a-depth-pass-coffee-clip.md"
+    ]
+  },
+  {
+    "tweet_id": "2128147449554641108",
+    "url": "https://x.com/mxvdxn/status/2128147449554641108",
+    "case_anchors": [
+      "#case-401"
+    ],
+    "details": [
+      "prompts/after-school-agents-holiday-short.md"
+    ]
+  },
+  {
+    "tweet_id": "2128139655887700354",
+    "url": "https://x.com/rwayne/status/2128139655887700354",
+    "case_anchors": [
+      "#case-402"
+    ],
+    "details": [
+      "prompts/a-video-generated-from-an-agent.md"
+    ]
+  },
+  {
+    "tweet_id": "2128136251278508179",
+    "url": "https://x.com/nicravesh/status/2128136251278508179",
+    "case_anchors": [
+      "#case-403"
+    ],
+    "details": [
+      "prompts/rain-neon-and-a-shattered-cup.md"
+    ]
+  },
+  {
+    "tweet_id": "2128129144789594215",
+    "url": "https://x.com/johnAGI168/status/2128129144789594215",
+    "case_anchors": [
+      "#case-404"
+    ],
+    "details": [
+      "prompts/a-figurine-becomes-a-person.md"
+    ]
+  },
+  {
+    "tweet_id": "2128128984475226593",
+    "url": "https://x.com/challenger_ND/status/2128128984475226593",
+    "case_anchors": [
+      "#case-405"
+    ],
+    "details": [
+      "prompts/monochrome-manga-as-an-animation-storyboard.md"
+    ]
+  },
+  {
+    "tweet_id": "2128127224280732134",
+    "url": "https://x.com/Bic_Revelation/status/2128127224280732134",
+    "case_anchors": [
+      "#case-406"
+    ],
+    "details": [
+      "prompts/six-worlds-in-one-film.md"
+    ]
+  },
+  {
+    "tweet_id": "2128126458048761927",
+    "url": "https://x.com/iamrealsnow/status/2128126458048761927",
+    "case_anchors": [
+      "#case-407"
+    ],
+    "details": [
+      "prompts/an-arrow-through-a-market.md"
+    ]
+  },
+  {
+    "tweet_id": "2128111954736882092",
+    "url": "https://x.com/TechWithTimm/status/2128111954736882092",
+    "case_anchors": [
+      "#case-408"
+    ],
+    "details": [
+      "prompts/magi-2-in-a-longer-workflow.md"
+    ]
+  },
+  {
+    "tweet_id": "2128102340448379319",
+    "url": "https://x.com/hadairo_202508/status/2128102340448379319",
+    "case_anchors": [
+      "#case-409"
+    ],
+    "details": [
+      "prompts/a-clock-rabbit-goodnight.md"
+    ]
+  },
+  {
+    "tweet_id": "2128102128195625312",
+    "url": "https://x.com/TopviewAIhq/status/2128102128195625312",
+    "case_anchors": [
+      "#case-410"
+    ],
+    "details": [
+      "prompts/blender-previs-for-city-collapse.md"
+    ]
+  },
+  {
+    "tweet_id": "2128101231948431719",
+    "url": "https://x.com/ICO_AIvideo/status/2128101231948431719",
+    "case_anchors": [
+      "#case-411"
+    ],
+    "details": [
+      "prompts/magi-2-video-with-voice-and-upscaling.md"
+    ]
+  },
+  {
+    "tweet_id": "2128097926417449329",
+    "url": "https://x.com/lb1800/status/2128097926417449329",
+    "case_anchors": [
+      "#case-412"
+    ],
+    "details": [
+      "prompts/the-reaper-with-a-list.md"
+    ]
+  },
+  {
+    "tweet_id": "2128095954775552215",
+    "url": "https://x.com/SeharShinwari/status/2128095954775552215",
+    "case_anchors": [
+      "#case-413"
+    ],
+    "details": [
+      "prompts/a-cinematic-football-match.md"
+    ]
+  },
+  {
+    "tweet_id": "2128091896589492634",
+    "url": "https://x.com/viva_artificial/status/2128091896589492634",
+    "case_anchors": [
+      "#case-414"
+    ],
+    "details": [
+      "prompts/a-magi-2-music-video.md"
+    ]
+  },
+  {
+    "tweet_id": "2128091810258129399",
+    "url": "https://x.com/nanyuan0412/status/2128091810258129399",
+    "case_anchors": [
+      "#case-415"
+    ],
+    "details": [
+      "prompts/an-expressive-human-close-up.md"
+    ]
+  },
+  {
+    "tweet_id": "2128088641042043112",
+    "url": "https://x.com/auqibhabib/status/2128088641042043112",
+    "case_anchors": [
+      "#case-416"
+    ],
+    "details": [
+      "prompts/mission-failed-successfully.md"
+    ]
+  },
+  {
+    "tweet_id": "2128088461982982617",
+    "url": "https://x.com/noel_ai_lab/status/2128088461982982617",
+    "case_anchors": [
+      "#case-417"
+    ],
+    "details": [
+      "prompts/stained-glass-on-the-runway.md"
+    ]
+  },
+  {
+    "tweet_id": "2128088054246342992",
+    "url": "https://x.com/Cupang1997/status/2128088054246342992",
+    "case_anchors": [
+      "#case-418"
+    ],
+    "details": [
+      "prompts/painterly-basketball-at-sunset.md"
+    ]
+  },
+  {
+    "tweet_id": "2128087892665008571",
+    "url": "https://x.com/Eris_Create_Lab/status/2128087892665008571",
+    "case_anchors": [
+      "#case-419"
+    ],
+    "details": [
+      "prompts/dj-motion-and-character-consistency.md"
+    ]
+  },
+  {
+    "tweet_id": "2128086965870338468",
+    "url": "https://x.com/ertanlabs/status/2128086965870338468",
+    "case_anchors": [
+      "#case-420"
+    ],
+    "details": [
+      "prompts/three-reference-images-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128081750320722299",
+    "url": "https://x.com/zioaxie/status/2128081750320722299",
+    "case_anchors": [
+      "#case-421"
+    ],
+    "details": [
+      "prompts/an-orbital-steadicam-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2128074198404997574",
+    "url": "https://x.com/anditiarizki/status/2128074198404997574",
+    "case_anchors": [
+      "#case-422"
+    ],
+    "details": [
+      "prompts/one-unbroken-night-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2128071348367098173",
+    "url": "https://x.com/ImaStudio_ai/status/2128071348367098173",
+    "case_anchors": [
+      "#case-423"
+    ],
+    "details": [
+      "prompts/one-concept-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128057447793430883",
+    "url": "https://x.com/luche_whitewing/status/2128057447793430883",
+    "case_anchors": [
+      "#case-424"
+    ],
+    "details": [
+      "prompts/a-kitten-s-first-snow.md"
+    ]
+  },
+  {
+    "tweet_id": "2128055347797737822",
+    "url": "https://x.com/catfusolana/status/2128055347797737822",
+    "case_anchors": [
+      "#case-425"
+    ],
+    "details": [
+      "prompts/mihao-interrupts-a-surf-outing.md"
+    ]
+  },
+  {
+    "tweet_id": "2128045041696350319",
+    "url": "https://x.com/johnAGI168/status/2128045041696350319",
+    "case_anchors": [
+      "#case-426"
+    ],
+    "details": [
+      "prompts/matched-video-reference-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128044089291743574",
+    "url": "https://x.com/lgwny0120/status/2128044089291743574",
+    "case_anchors": [
+      "#case-427"
+    ],
+    "details": [
+      "prompts/a-dress-follows-a-color-swatch.md"
+    ]
+  },
+  {
+    "tweet_id": "2128026787343212785",
+    "url": "https://x.com/mideum1004/status/2128026787343212785",
+    "case_anchors": [
+      "#case-428"
+    ],
+    "details": [
+      "prompts/the-airport-giants-reach-seraphina.md"
+    ]
+  },
+  {
+    "tweet_id": "2128024093433991348",
+    "url": "https://x.com/Nezko2026/status/2128024093433991348",
+    "case_anchors": [
+      "#case-429"
+    ],
+    "details": [
+      "prompts/first-person-robot-escape-short.md"
+    ]
+  },
+  {
+    "tweet_id": "2128023564679090450",
+    "url": "https://x.com/lgwny0120/status/2128023564679090450",
+    "case_anchors": [
+      "#case-430"
+    ],
+    "details": [
+      "prompts/a-second-take-on-cat-styling.md"
+    ]
+  },
+  {
+    "tweet_id": "2128022814120628666",
+    "url": "https://x.com/iam_idayat/status/2128022814120628666",
+    "case_anchors": [
+      "#case-431"
+    ],
+    "details": [
+      "prompts/christabels-detty-december-begins.md"
+    ]
+  },
+  {
+    "tweet_id": "2128021006858223724",
+    "url": "https://x.com/XChatScout/status/2128021006858223724",
+    "case_anchors": [
+      "#case-432"
+    ],
+    "details": [
+      "prompts/generating-a-website-video-asset.md"
+    ]
+  },
+  {
+    "tweet_id": "2128018321669063007",
+    "url": "https://x.com/Pastel_Illust_/status/2128018321669063007",
+    "case_anchors": [
+      "#case-433"
+    ],
+    "details": [
+      "prompts/an-opening-for-a-cat-anime.md"
+    ]
+  },
+  {
+    "tweet_id": "2128016080174235903",
+    "url": "https://x.com/UtomoMongso/status/2128016080174235903",
+    "case_anchors": [
+      "#case-434"
+    ],
+    "details": [
+      "prompts/a-music-video-for-working-families.md"
+    ]
+  },
+  {
+    "tweet_id": "2128013799609204928",
+    "url": "https://x.com/fxmqs/status/2128013799609204928",
+    "case_anchors": [
+      "#case-435"
+    ],
+    "details": [
+      "prompts/a-fantasy-sword-fight-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2128010307352383530",
+    "url": "https://x.com/AYi_AInotes/status/2128010307352383530",
+    "case_anchors": [
+      "#case-436"
+    ],
+    "details": [
+      "prompts/a-portrait-and-point-of-view-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2128006254333448613",
+    "url": "https://x.com/luche_whitewing/status/2128006254333448613",
+    "case_anchors": [
+      "#case-437"
+    ],
+    "details": [
+      "prompts/christmas-stage-with-singing-and-dance.md"
+    ]
+  },
+  {
+    "tweet_id": "2128004968120566249",
+    "url": "https://x.com/claire44/status/2128004968120566249",
+    "case_anchors": [
+      "#case-438"
+    ],
+    "details": [
+      "prompts/a-scene-from-tysons-biggest-bet.md"
+    ]
+  },
+  {
+    "tweet_id": "2128002348823769416",
+    "url": "https://x.com/Xaroon_x/status/2128002348823769416",
+    "case_anchors": [
+      "#case-439"
+    ],
+    "details": [
+      "prompts/street-legends-arena-in-pixel-art.md"
+    ]
+  },
+  {
+    "tweet_id": "2127994234057765198",
+    "url": "https://x.com/saniaspeaks_/status/2127994234057765198",
+    "case_anchors": [
+      "#case-440"
+    ],
+    "details": [
+      "prompts/a-solo-motorcycle-adventure.md"
+    ]
+  },
+  {
+    "tweet_id": "2127976299104800850",
+    "url": "https://x.com/fxmqs/status/2127976299104800850",
+    "case_anchors": [
+      "#case-441"
+    ],
+    "details": [
+      "prompts/a-turkish-ice-cream-model-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127953047309672683",
+    "url": "https://x.com/Jackson77li/status/2127953047309672683",
+    "case_anchors": [
+      "#case-442"
+    ],
+    "details": [
+      "prompts/a-fan-made-notebook-commercial.md"
+    ]
+  },
+  {
+    "tweet_id": "2127918938927571392",
+    "url": "https://x.com/bmx_ai13/status/2127918938927571392",
+    "case_anchors": [
+      "#case-443"
+    ],
+    "details": [
+      "prompts/a-socialsight-product-clip.md"
+    ]
+  },
+  {
+    "tweet_id": "2127905080359989655",
+    "url": "https://x.com/AllaAisling/status/2127905080359989655",
+    "case_anchors": [
+      "#case-444"
+    ],
+    "details": [
+      "prompts/the-hidden-fleet.md"
+    ]
+  },
+  {
+    "tweet_id": "2127881675409396215",
+    "url": "https://x.com/a0mUYucgm3JTJp9/status/2127881675409396215",
+    "case_anchors": [
+      "#case-445"
+    ],
+    "details": [
+      "prompts/previs-motion-for-a-room-visit.md"
+    ]
+  },
+  {
+    "tweet_id": "2127878052285653279",
+    "url": "https://x.com/jambenok/status/2127878052285653279",
+    "case_anchors": [
+      "#case-446"
+    ],
+    "details": [
+      "prompts/one-blender-scene-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127865733858394435",
+    "url": "https://x.com/Hope_Ai01/status/2127865733858394435",
+    "case_anchors": [
+      "#case-447"
+    ],
+    "details": [
+      "prompts/a-bus-on-a-collapsing-bridge.md"
+    ]
+  },
+  {
+    "tweet_id": "2127854969743352141",
+    "url": "https://x.com/0xKiriKev/status/2127854969743352141",
+    "case_anchors": [
+      "#case-448"
+    ],
+    "details": [
+      "prompts/wizard-versus-warrior-model-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127832146119107020",
+    "url": "https://x.com/YouArtStudio/status/2127832146119107020",
+    "case_anchors": [
+      "#case-449"
+    ],
+    "details": [
+      "prompts/a-fifties-commercial-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127824576654520489",
+    "url": "https://x.com/YouArtStudio/status/2127824576654520489",
+    "case_anchors": [
+      "#case-450"
+    ],
+    "details": [
+      "prompts/two-cat-chefs-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127818384729427979",
+    "url": "https://x.com/YouArtStudio/status/2127818384729427979",
+    "case_anchors": [
+      "#case-451"
+    ],
+    "details": [
+      "prompts/a-paper-boat-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127812819571613777",
+    "url": "https://x.com/YouArtStudio/status/2127812819571613777",
+    "case_anchors": [
+      "#case-452"
+    ],
+    "details": [
+      "prompts/paper-koi-to-dragon-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2127811922993025151",
+    "url": "https://x.com/MaxfusionAI/status/2127811922993025151",
+    "case_anchors": [
+      "#case-453"
+    ],
+    "details": [
+      "prompts/a-claymation-science-explainer.md"
+    ]
+  },
+  {
+    "tweet_id": "2127811217238466807",
+    "url": "https://x.com/SocialSight/status/2127811217238466807",
+    "case_anchors": [
+      "#case-454"
+    ],
+    "details": [
+      "prompts/one-dart-through-a-house-party.md"
+    ]
+  },
+  {
+    "tweet_id": "2127806496377606571",
+    "url": "https://x.com/SH87k/status/2127806496377606571",
+    "case_anchors": [
+      "#case-455"
+    ],
+    "details": [
+      "prompts/giant-robot-prompt-reuse.md"
+    ]
+  },
+  {
+    "tweet_id": "2127803802388729959",
+    "url": "https://x.com/HexxRL/status/2127803802388729959",
+    "case_anchors": [
+      "#case-456"
+    ],
+    "details": [
+      "prompts/lip-sync-in-a-k-drama-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2127802185362670034",
+    "url": "https://x.com/YouArtStudio/status/2127802185362670034",
+    "case_anchors": [
+      "#case-457"
+    ],
+    "details": [
+      "prompts/a-christmas-surprise-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127796725440012543",
+    "url": "https://x.com/YouArtStudio/status/2127796725440012543",
+    "case_anchors": [
+      "#case-458"
+    ],
+    "details": [
+      "prompts/a-panther-leap-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127796189416640587",
+    "url": "https://x.com/AiVickai/status/2127796189416640587",
+    "case_anchors": [
+      "#case-459"
+    ],
+    "details": [
+      "prompts/a-roller-coaster-of-love.md"
+    ]
+  },
+  {
+    "tweet_id": "2127795019645915586",
+    "url": "https://x.com/PrometheanAIX/status/2127795019645915586",
+    "case_anchors": [
+      "#case-460"
+    ],
+    "details": [
+      "prompts/a-fashion-pitch-in-milan.md"
+    ]
+  },
+  {
+    "tweet_id": "2127791865684787596",
+    "url": "https://x.com/youhatefive/status/2127791865684787596",
+    "case_anchors": [
+      "#case-461"
+    ],
+    "details": [
+      "prompts/a-trailer-about-machiavelli.md"
+    ]
+  },
+  {
+    "tweet_id": "2127788009336574133",
+    "url": "https://x.com/YouArtStudio/status/2127788009336574133",
+    "case_anchors": [
+      "#case-462"
+    ],
+    "details": [
+      "prompts/a-gingerbread-chase-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127778256350851170",
+    "url": "https://x.com/CallMeAlgy/status/2127778256350851170",
+    "case_anchors": [
+      "#case-463"
+    ],
+    "details": [
+      "prompts/a-first-magi-2-film-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127776478335299608",
+    "url": "https://x.com/AiNamanari33743/status/2127776478335299608",
+    "case_anchors": [
+      "#case-464"
+    ],
+    "details": [
+      "prompts/train-at-dusk-with-blender.md"
+    ]
+  },
+  {
+    "tweet_id": "2127774789070979379",
+    "url": "https://x.com/Iancu_ai/status/2127774789070979379",
+    "case_anchors": [
+      "#case-465"
+    ],
+    "details": [
+      "prompts/fpv-action-across-three-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127772209129382299",
+    "url": "https://x.com/vadooai/status/2127772209129382299",
+    "case_anchors": [
+      "#case-466"
+    ],
+    "details": [
+      "prompts/a-sci-fi-battle-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127762890174431317",
+    "url": "https://x.com/Astronaut_1216/status/2127762890174431317",
+    "case_anchors": [
+      "#case-467"
+    ],
+    "details": [
+      "prompts/a-workflow-for-smooth-transitions.md"
+    ]
+  },
+  {
+    "tweet_id": "2127754064897491448",
+    "url": "https://x.com/trendyvers/status/2127754064897491448",
+    "case_anchors": [
+      "#case-468"
+    ],
+    "details": [
+      "prompts/a-rush-for-the-last-train.md"
+    ]
+  },
+  {
+    "tweet_id": "2127753622272589988",
+    "url": "https://x.com/caravfxaigc/status/2127753622272589988",
+    "case_anchors": [
+      "#case-469"
+    ],
+    "details": [
+      "prompts/a-cat-podcast-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127751006330953917",
+    "url": "https://x.com/TheRogueA1/status/2127751006330953917",
+    "case_anchors": [
+      "#case-470"
+    ],
+    "details": [
+      "prompts/a-lighthearted-december-short.md"
+    ]
+  },
+  {
+    "tweet_id": "2127750955588571286",
+    "url": "https://x.com/0kncn/status/2127750955588571286",
+    "case_anchors": [
+      "#case-471"
+    ],
+    "details": [
+      "prompts/a-creature-in-a-burning-city.md"
+    ]
+  },
+  {
+    "tweet_id": "2127749556465234148",
+    "url": "https://x.com/yourPlugAI/status/2127749556465234148",
+    "case_anchors": [
+      "#case-472"
+    ],
+    "details": [
+      "prompts/a-christmas-reunion-at-heathrow.md"
+    ]
+  },
+  {
+    "tweet_id": "2127745972520255996",
+    "url": "https://x.com/li9292/status/2127745972520255996",
+    "case_anchors": [
+      "#case-473"
+    ],
+    "details": [
+      "prompts/a-twenty-two-second-wuxia-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2127743959808045236",
+    "url": "https://x.com/MusicSatire/status/2127743959808045236",
+    "case_anchors": [
+      "#case-474"
+    ],
+    "details": [
+      "prompts/speed-ramps-on-a-magi-2-render.md"
+    ]
+  },
+  {
+    "tweet_id": "2127737483223826496",
+    "url": "https://x.com/johnAGI168/status/2127737483223826496",
+    "case_anchors": [
+      "#case-475"
+    ],
+    "details": [
+      "prompts/a-romantic-showtime-clip.md"
+    ]
+  },
+  {
+    "tweet_id": "2127736373914608079",
+    "url": "https://x.com/AIWAVE2025/status/2127736373914608079",
+    "case_anchors": [
+      "#case-476"
+    ],
+    "details": [
+      "prompts/the-last-bus-toward-sunset.md"
+    ]
+  },
+  {
+    "tweet_id": "2127734473064075304",
+    "url": "https://x.com/Project_RionaAI/status/2127734473064075304",
+    "case_anchors": [
+      "#case-477"
+    ],
+    "details": [
+      "prompts/a-fantasy-duel-by-the-water.md"
+    ]
+  },
+  {
+    "tweet_id": "2127733958452621697",
+    "url": "https://x.com/Eris_Create_Lab/status/2127733958452621697",
+    "case_anchors": [
+      "#case-478"
+    ],
+    "details": [
+      "prompts/remixing-generated-singing-in-suno.md"
+    ]
+  },
+  {
+    "tweet_id": "2127732737323020412",
+    "url": "https://x.com/CuriousOne_01/status/2127732737323020412",
+    "case_anchors": [
+      "#case-479"
+    ],
+    "details": [
+      "prompts/one-scene-across-three-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127730959785345231",
+    "url": "https://x.com/yibanban7293/status/2127730959785345231",
+    "case_anchors": [
+      "#case-480"
+    ],
+    "details": [
+      "prompts/mannequin-reference-for-a-sword-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2127727532812255350",
+    "url": "https://x.com/rovvmut_/status/2127727532812255350",
+    "case_anchors": [
+      "#case-481"
+    ],
+    "details": [
+      "prompts/matched-text-to-video-model-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127724985242566731",
+    "url": "https://x.com/TanLuAI/status/2127724985242566731",
+    "case_anchors": [
+      "#case-482"
+    ],
+    "details": [
+      "prompts/a-korean-romantic-action-short.md"
+    ]
+  },
+  {
+    "tweet_id": "2127712428217807129",
+    "url": "https://x.com/yutorioyakata/status/2127712428217807129",
+    "case_anchors": [
+      "#case-483"
+    ],
+    "details": [
+      "prompts/grok-previs-moves-the-arena.md"
+    ]
+  },
+  {
+    "tweet_id": "2127711810568761681",
+    "url": "https://x.com/AI_money_club/status/2127711810568761681",
+    "case_anchors": [
+      "#case-484"
+    ],
+    "details": [
+      "prompts/previous-shots-preserve-screen-positions.md"
+    ]
+  },
+  {
+    "tweet_id": "2127704357697368303",
+    "url": "https://x.com/ObsceneSelene/status/2127704357697368303",
+    "case_anchors": [
+      "#case-485"
+    ],
+    "details": [
+      "prompts/a-minute-noodles-video-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127697725542277428",
+    "url": "https://x.com/HERANAM381471/status/2127697725542277428",
+    "case_anchors": [
+      "#case-486"
+    ],
+    "details": [
+      "prompts/korean-prompts-with-lighting-and-lens-cues.md"
+    ]
+  },
+  {
+    "tweet_id": "2127694219922038983",
+    "url": "https://x.com/vidmuse_ai/status/2127694219922038983",
+    "case_anchors": [
+      "#case-487"
+    ],
+    "details": [
+      "prompts/motion-control-from-a-3d-blockout.md"
+    ]
+  },
+  {
+    "tweet_id": "2127684124773077140",
+    "url": "https://x.com/leaf_sanren/status/2127684124773077140",
+    "case_anchors": [
+      "#case-488"
+    ],
+    "details": [
+      "prompts/a-magi-2-video-assistant-workflow.md"
+    ]
+  },
+  {
+    "tweet_id": "2127674061132341631",
+    "url": "https://x.com/AICREATOR_A/status/2127674061132341631",
+    "case_anchors": [
+      "#case-489"
+    ],
+    "details": [
+      "prompts/alice-s-wonderland-milestone-short.md"
+    ]
+  },
+  {
+    "tweet_id": "2127668010382946740",
+    "url": "https://x.com/johnAGI168/status/2127668010382946740",
+    "case_anchors": [
+      "#case-490"
+    ],
+    "details": [
+      "prompts/a-crab-squat-motion-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127667779239325877",
+    "url": "https://x.com/Andrio_Rio/status/2127667779239325877",
+    "case_anchors": [
+      "#case-491"
+    ],
+    "details": [
+      "prompts/a-fan-character-finds-work.md"
+    ]
+  },
+  {
+    "tweet_id": "2127663109573874066",
+    "url": "https://x.com/ane5mama/status/2127663109573874066",
+    "case_anchors": [
+      "#case-492"
+    ],
+    "details": [
+      "prompts/a-simple-prompt-for-face-consistency.md"
+    ]
+  },
+  {
+    "tweet_id": "2127651187940008118",
+    "url": "https://x.com/caravfxaigc/status/2127651187940008118",
+    "case_anchors": [
+      "#case-493"
+    ],
+    "details": [
+      "prompts/a-digital-human-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127643867985899763",
+    "url": "https://x.com/YorollAI/status/2127643867985899763",
+    "case_anchors": [
+      "#case-494"
+    ],
+    "details": [
+      "prompts/a-fifteen-second-yoroll-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2127638868346175626",
+    "url": "https://x.com/yourPlugAI/status/2127638868346175626",
+    "case_anchors": [
+      "#case-495"
+    ],
+    "details": [
+      "prompts/the-last-bus-before-midnight.md"
+    ]
+  },
+  {
+    "tweet_id": "2127630565126140064",
+    "url": "https://x.com/mxvdxn/status/2127630565126140064",
+    "case_anchors": [
+      "#case-496"
+    ],
+    "details": [
+      "prompts/acting-tests-across-five-video-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127627754493579708",
+    "url": "https://x.com/forcemis/status/2127627754493579708",
+    "case_anchors": [
+      "#case-497"
+    ],
+    "details": [
+      "prompts/a-live-action-taijutsu-duel.md"
+    ]
+  },
+  {
+    "tweet_id": "2127619822997664133",
+    "url": "https://x.com/su_nagomi/status/2127619822997664133",
+    "case_anchors": [
+      "#case-498"
+    ],
+    "details": [
+      "prompts/a-game-about-saving-laundry.md"
+    ]
+  },
+  {
+    "tweet_id": "2127615096730042379",
+    "url": "https://x.com/magiai_hq/status/2127615096730042379",
+    "case_anchors": [
+      "#case-499"
+    ],
+    "details": [
+      "prompts/an-official-emotional-performance-demo.md"
+    ]
+  },
+  {
+    "tweet_id": "2127611809943450073",
+    "url": "https://x.com/Iancu_ai/status/2127611809943450073",
+    "case_anchors": [
+      "#case-500"
+    ],
+    "details": [
+      "prompts/twenty-shots-in-an-ova-sequence.md"
+    ]
+  },
+  {
+    "tweet_id": "2127608252020265327",
+    "url": "https://x.com/nanyuan0412/status/2127608252020265327",
+    "case_anchors": [
+      "#case-501"
+    ],
+    "details": [
+      "prompts/a-magi-2-visual-effect-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127602560815280412",
+    "url": "https://x.com/HexxRL/status/2127602560815280412",
+    "case_anchors": [
+      "#case-502"
+    ],
+    "details": [
+      "prompts/a-three-ink-fashion-film.md"
+    ]
+  },
+  {
+    "tweet_id": "2127601997427753451",
+    "url": "https://x.com/nonameoasis/status/2127601997427753451",
+    "case_anchors": [
+      "#case-503"
+    ],
+    "details": [
+      "prompts/a-city-confronts-a-lost-memory.md"
+    ]
+  },
+  {
+    "tweet_id": "2127589292276895886",
+    "url": "https://x.com/Kiber_Alla/status/2127589292276895886",
+    "case_anchors": [
+      "#case-504"
+    ],
+    "details": [
+      "prompts/a-puppy-meets-the-first-snow.md"
+    ]
+  },
+  {
+    "tweet_id": "2127585362449145969",
+    "url": "https://x.com/checheluna3/status/2127585362449145969",
+    "case_anchors": [
+      "#case-505"
+    ],
+    "details": [
+      "prompts/a-snowy-gift-inspires-painting.md"
+    ]
+  },
+  {
+    "tweet_id": "2127575913810321518",
+    "url": "https://x.com/fxmqs/status/2127575913810321518",
+    "case_anchors": [
+      "#case-506"
+    ],
+    "details": [
+      "prompts/three-ways-to-stage-an-impact.md"
+    ]
+  },
+  {
+    "tweet_id": "2127570107899719701",
+    "url": "https://x.com/AwajiAqua/status/2127570107899719701",
+    "case_anchors": [
+      "#case-507"
+    ],
+    "details": [
+      "prompts/fantasy-action-from-midjourney-images.md"
+    ]
+  },
+  {
+    "tweet_id": "2127559539738415615",
+    "url": "https://x.com/Kiber_Alla/status/2127559539738415615",
+    "case_anchors": [
+      "#case-508"
+    ],
+    "details": [
+      "prompts/pink-laundry-and-two-dinners.md"
+    ]
+  },
+  {
+    "tweet_id": "2127546409356312851",
+    "url": "https://x.com/nonameoasis/status/2127546409356312851",
+    "case_anchors": [
+      "#case-509"
+    ],
+    "details": [
+      "prompts/mechanical-transformation-in-anime-style.md"
+    ]
+  },
+  {
+    "tweet_id": "2127538513184706838",
+    "url": "https://x.com/OriginalMarza/status/2127538513184706838",
+    "case_anchors": [
+      "#case-510"
+    ],
+    "details": [
+      "prompts/a-mecha-at-the-test-range.md"
+    ]
+  },
+  {
+    "tweet_id": "2127538171294470282",
+    "url": "https://x.com/EverydayNene/status/2127538171294470282",
+    "case_anchors": [
+      "#case-511"
+    ],
+    "details": [
+      "prompts/a-cold-december-morning-greeting.md"
+    ]
+  },
+  {
+    "tweet_id": "2127523075675537409",
+    "url": "https://x.com/MiraMusic_AI/status/2127523075675537409",
+    "case_anchors": [
+      "#case-512"
+    ],
+    "details": [
+      "prompts/a-pop-anime-music-video-workflow.md"
+    ]
+  },
+  {
+    "tweet_id": "2127522178933694601",
+    "url": "https://x.com/hadairo_202508/status/2127522178933694601",
+    "case_anchors": [
+      "#case-513"
+    ],
+    "details": [
+      "prompts/a-morning-summoning-for-warmth.md"
+    ]
+  },
+  {
+    "tweet_id": "2127515517128786126",
+    "url": "https://x.com/TSuga5795/status/2127515517128786126",
+    "case_anchors": [
+      "#case-514"
+    ],
+    "details": [
+      "prompts/recreating-an-extreme-snowboard-clip.md"
+    ]
+  },
+  {
+    "tweet_id": "2127510923426275451",
+    "url": "https://x.com/birmeya/status/2127510923426275451",
+    "case_anchors": [
+      "#case-515"
+    ],
+    "details": [
+      "prompts/five-looks-from-video-to-video.md"
+    ]
+  },
+  {
+    "tweet_id": "2127508046406627606",
+    "url": "https://x.com/HBCoop_/status/2127508046406627606",
+    "case_anchors": [
+      "#case-516"
+    ],
+    "details": [
+      "prompts/a-rainy-standoff-and-its-audio.md"
+    ]
+  },
+  {
+    "tweet_id": "2127493958016090272",
+    "url": "https://x.com/PrometheanAIX/status/2127493958016090272",
+    "case_anchors": [
+      "#case-517"
+    ],
+    "details": [
+      "prompts/an-advertising-studio-in-fukuoka.md"
+    ]
+  },
+  {
+    "tweet_id": "2127486852718645586",
+    "url": "https://x.com/minuitIA/status/2127486852718645586",
+    "case_anchors": [
+      "#case-518"
+    ],
+    "details": [
+      "prompts/a-squirrel-character-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127475277349421314",
+    "url": "https://x.com/HexxRL/status/2127475277349421314",
+    "case_anchors": [
+      "#case-519"
+    ],
+    "details": [
+      "prompts/limestone-walls-and-a-fixed-sunbeam.md"
+    ]
+  },
+  {
+    "tweet_id": "2127473401560187389",
+    "url": "https://x.com/nicravesh/status/2127473401560187389",
+    "case_anchors": [
+      "#case-520"
+    ],
+    "details": [
+      "prompts/underwater-lighting-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127471681040244954",
+    "url": "https://x.com/PromptSin/status/2127471681040244954",
+    "case_anchors": [
+      "#case-521"
+    ],
+    "details": [
+      "prompts/a-martial-arts-footwork-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2127466440081178946",
+    "url": "https://x.com/MaxfusionAI/status/2127466440081178946",
+    "case_anchors": [
+      "#case-522"
+    ],
+    "details": [
+      "prompts/a-stylized-animated-ad-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2127463914338467932",
+    "url": "https://x.com/forcemis/status/2127463914338467932",
+    "case_anchors": [
+      "#case-523"
+    ],
+    "details": [
+      "prompts/a-character-gives-up-again.md"
+    ]
+  },
+  {
+    "tweet_id": "2127460644475584817",
+    "url": "https://x.com/MISTAR_FIJITA/status/2127460644475584817",
+    "case_anchors": [
+      "#case-524"
+    ],
+    "details": [
+      "prompts/a-rabbit-joins-the-cast.md"
+    ]
+  },
+  {
+    "tweet_id": "2127454332274778273",
+    "url": "https://x.com/VibloAI/status/2127454332274778273",
+    "case_anchors": [
+      "#case-525"
+    ],
+    "details": [
+      "prompts/three-js-previs-to-finished-footage.md"
+    ]
+  },
+  {
+    "tweet_id": "2127435673691099485",
+    "url": "https://x.com/xitang_ai/status/2127435673691099485",
+    "case_anchors": [
+      "#case-526"
+    ],
+    "details": [
+      "prompts/a-film-inspired-by-liaozhai.md"
+    ]
+  },
+  {
+    "tweet_id": "2127434898881527918",
+    "url": "https://x.com/MaxfusionAI/status/2127434898881527918",
+    "case_anchors": [
+      "#case-527"
+    ],
+    "details": [
+      "prompts/a-handheld-ugc-reel-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2127432556488409141",
+    "url": "https://x.com/CharaspowerAI/status/2127432556488409141",
+    "case_anchors": [
+      "#case-528"
+    ],
+    "details": [
+      "prompts/five-matched-omni-reference-images.md"
+    ]
+  },
+  {
+    "tweet_id": "2127428583291306237",
+    "url": "https://x.com/bigZUKO_/status/2127428583291306237",
+    "case_anchors": [
+      "#case-529"
+    ],
+    "details": [
+      "prompts/a-creator-tests-video-quality.md"
+    ]
+  },
+  {
+    "tweet_id": "2127420674713231534",
+    "url": "https://x.com/rovvmut_/status/2127420674713231534",
+    "case_anchors": [
+      "#case-530"
+    ],
+    "details": [
+      "prompts/a-fighter-returns-to-fall.md"
+    ]
+  },
+  {
+    "tweet_id": "2127419431970087337",
+    "url": "https://x.com/iDarktheReaper/status/2127419431970087337",
+    "case_anchors": [
+      "#case-531"
+    ],
+    "details": [
+      "prompts/two-cinematic-combat-generation-tests.md"
+    ]
+  },
+  {
+    "tweet_id": "2127417334671474944",
+    "url": "https://x.com/PurzBeats/status/2127417334671474944",
+    "case_anchors": [
+      "#case-532"
+    ],
+    "details": [
+      "prompts/four-reference-clips-across-three-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127417085525672415",
+    "url": "https://x.com/Vtuber7144/status/2127417085525672415",
+    "case_anchors": [
+      "#case-533"
+    ],
+    "details": [
+      "prompts/rotation-and-japanese-speech-compared.md"
+    ]
+  },
+  {
+    "tweet_id": "2127414328999686256",
+    "url": "https://x.com/ShadeLurk/status/2127414328999686256",
+    "case_anchors": [
+      "#case-534"
+    ],
+    "details": [
+      "prompts/on-the-night-of-the-backup.md"
+    ]
+  },
+  {
+    "tweet_id": "2127406055613505903",
+    "url": "https://x.com/SJinn_Agent/status/2127406055613505903",
+    "case_anchors": [
+      "#case-535"
+    ],
+    "details": [
+      "prompts/a-realistic-style-model-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2127403943911407873",
+    "url": "https://x.com/CruiseAi_/status/2127403943911407873",
+    "case_anchors": [
+      "#case-536"
+    ],
+    "details": [
+      "prompts/seven-techniques-for-magi-2-video.md"
+    ]
+  },
+  {
+    "tweet_id": "2127401992104669186",
+    "url": "https://x.com/MO_IAI/status/2127401992104669186",
+    "case_anchors": [
+      "#case-537"
+    ],
+    "details": [
+      "prompts/hermes-in-the-messenger.md"
+    ]
+  },
+  {
+    "tweet_id": "2127400402740220336",
+    "url": "https://x.com/slater_bee3i/status/2127400402740220336",
+    "case_anchors": [
+      "#case-538"
+    ],
+    "details": [
+      "prompts/a-superpowered-chase-through-an-alley.md"
+    ]
+  },
+  {
+    "tweet_id": "2127398316841247063",
+    "url": "https://x.com/FiniYang/status/2127398316841247063",
+    "case_anchors": [
+      "#case-539"
+    ],
+    "details": [
+      "prompts/a-miniature-scene-becomes-full-scale.md"
+    ]
+  },
+  {
+    "tweet_id": "2127395439020581122",
+    "url": "https://x.com/arcads_ai/status/2127395439020581122",
+    "case_anchors": [
+      "#case-540"
+    ],
+    "details": [
+      "prompts/a-video-test-from-arcads.md"
+    ]
+  },
+  {
+    "tweet_id": "2127391632047984766",
+    "url": "https://x.com/jAlpha_create/status/2127391632047984766",
+    "case_anchors": [
+      "#case-541"
+    ],
+    "details": [
+      "prompts/goodnight-lumi-film-trailer.md"
+    ]
+  },
+  {
+    "tweet_id": "2127389470957904213",
+    "url": "https://x.com/sakura_machine7/status/2127389470957904213",
+    "case_anchors": [
+      "#case-542"
+    ],
+    "details": [
+      "prompts/a-christmas-dance-prompt-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127387416998899941",
+    "url": "https://x.com/rexxarbpk/status/2127387416998899941",
+    "case_anchors": [
+      "#case-543"
+    ],
+    "details": [
+      "prompts/a-first-magi-2-video-trial.md"
+    ]
+  },
+  {
+    "tweet_id": "2127387148152394235",
+    "url": "https://x.com/Iancu_ai/status/2127387148152394235",
+    "case_anchors": [
+      "#case-544"
+    ],
+    "details": [
+      "prompts/ova-worldbuilding-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127384569968296011",
+    "url": "https://x.com/isnail/status/2127384569968296011",
+    "case_anchors": [
+      "#case-545"
+    ],
+    "details": [
+      "prompts/reworking-a-clip-from-references.md"
+    ]
+  },
+  {
+    "tweet_id": "2127383210438918588",
+    "url": "https://x.com/TGBA2023/status/2127383210438918588",
+    "case_anchors": [
+      "#case-546"
+    ],
+    "details": [
+      "prompts/a-smile-away-from-spring.md"
+    ]
+  },
+  {
+    "tweet_id": "2127382047132205075",
+    "url": "https://x.com/hadairo_202508/status/2127382047132205075",
+    "case_anchors": [
+      "#case-547"
+    ],
+    "details": [
+      "prompts/a-raccoon-dog-goodnight.md"
+    ]
+  },
+  {
+    "tweet_id": "2127378538760151530",
+    "url": "https://x.com/johnAGI168/status/2127378538760151530",
+    "case_anchors": [
+      "#case-548"
+    ],
+    "details": [
+      "prompts/a-surveillance-look-in-post.md"
+    ]
+  },
+  {
+    "tweet_id": "2127375744871608712",
+    "url": "https://x.com/bbkirstry/status/2127375744871608712",
+    "case_anchors": [
+      "#case-549"
+    ],
+    "details": [
+      "prompts/a-watercolor-christmas-silent-film.md"
+    ]
+  },
+  {
+    "tweet_id": "2127373892918689897",
+    "url": "https://x.com/Andrio_Rio/status/2127373892918689897",
+    "case_anchors": [
+      "#case-550"
+    ],
+    "details": [
+      "prompts/hermione-rests-at-hogwarts.md"
+    ]
+  },
+  {
+    "tweet_id": "2127372072162611706",
+    "url": "https://x.com/Project_RionaAI/status/2127372072162611706",
+    "case_anchors": [
+      "#case-551"
+    ],
+    "details": [
+      "prompts/a-guild-scene-from-3d-previs.md"
+    ]
+  },
+  {
+    "tweet_id": "2127365613681353090",
+    "url": "https://x.com/8co28/status/2127365613681353090",
+    "case_anchors": [
+      "#case-552"
+    ],
+    "details": [
+      "prompts/a-vocaloid-song-with-generated-video.md"
+    ]
+  },
+  {
+    "tweet_id": "2127365479719419993",
+    "url": "https://x.com/TanLuAI/status/2127365479719419993",
+    "case_anchors": [
+      "#case-553"
+    ],
+    "details": [
+      "prompts/thirteen-practical-magi-2-video-tests.md"
+    ]
+  },
+  {
+    "tweet_id": "2127365159157149752",
+    "url": "https://x.com/rovvmut_/status/2127365159157149752",
+    "case_anchors": [
+      "#case-554"
+    ],
+    "details": [
+      "prompts/two-models-for-a-beauty-clip.md"
+    ]
+  },
+  {
+    "tweet_id": "2127364801500471364",
+    "url": "https://x.com/sairin_hamumu/status/2127364801500471364",
+    "case_anchors": [
+      "#case-555"
+    ],
+    "details": [
+      "prompts/one-take-of-a-game-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2127363974182379679",
+    "url": "https://x.com/forcemis/status/2127363974182379679",
+    "case_anchors": [
+      "#case-556"
+    ],
+    "details": [
+      "prompts/matched-street-scene-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127357156852998337",
+    "url": "https://x.com/baskojpeg/status/2127357156852998337",
+    "case_anchors": [
+      "#case-557"
+    ],
+    "details": [
+      "prompts/the-locked-school-gate.md"
+    ]
+  },
+  {
+    "tweet_id": "2127355240471261256",
+    "url": "https://x.com/AaronYiaazw/status/2127355240471261256",
+    "case_anchors": [
+      "#case-558"
+    ],
+    "details": [
+      "prompts/an-fpv-chase-under-a-whale.md"
+    ]
+  },
+  {
+    "tweet_id": "2127347550776893807",
+    "url": "https://x.com/TopviewAIhq/status/2127347550776893807",
+    "case_anchors": [
+      "#case-559"
+    ],
+    "details": [
+      "prompts/karma-on-a-city-street.md"
+    ]
+  },
+  {
+    "tweet_id": "2127341885928726750",
+    "url": "https://x.com/PrometheanAIX/status/2127341885928726750",
+    "case_anchors": [
+      "#case-560"
+    ],
+    "details": [
+      "prompts/a-day-at-mit.md"
+    ]
+  },
+  {
+    "tweet_id": "2127341714377769211",
+    "url": "https://x.com/AstroAatif/status/2127341714377769211",
+    "case_anchors": [
+      "#case-561"
+    ],
+    "details": [
+      "prompts/galactic-brews-on-monday-morning.md"
+    ]
+  },
+  {
+    "tweet_id": "2127341439625650306",
+    "url": "https://x.com/msjiaozhu/status/2127341439625650306",
+    "case_anchors": [
+      "#case-562"
+    ],
+    "details": [
+      "prompts/a-fifteen-second-ai-selfie.md"
+    ]
+  },
+  {
+    "tweet_id": "2127340432548069442",
+    "url": "https://x.com/jackzhang123vip/status/2127340432548069442",
+    "case_anchors": [
+      "#case-563"
+    ],
+    "details": [
+      "prompts/a-matched-prompt-in-renoise.md"
+    ]
+  },
+  {
+    "tweet_id": "2127330179827831096",
+    "url": "https://x.com/z933TfmXkaISSVc/status/2127330179827831096",
+    "case_anchors": [
+      "#case-564"
+    ],
+    "details": [
+      "prompts/scene-cohesion-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127317073311498658",
+    "url": "https://x.com/SHOTDONI/status/2127317073311498658",
+    "case_anchors": [
+      "#case-565"
+    ],
+    "details": [
+      "prompts/meet-up-podcast-trailer.md"
+    ]
+  },
+  {
+    "tweet_id": "2127316134173225274",
+    "url": "https://x.com/YangOnchain/status/2127316134173225274",
+    "case_anchors": [
+      "#case-566"
+    ],
+    "details": [
+      "prompts/a-rooftop-fight-under-rain.md"
+    ]
+  },
+  {
+    "tweet_id": "2127315660619616623",
+    "url": "https://x.com/RoselieProject/status/2127315660619616623",
+    "case_anchors": [
+      "#case-567"
+    ],
+    "details": [
+      "prompts/thirty-second-city-pursuit-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127306735438467197",
+    "url": "https://x.com/pan_dot_hironi3/status/2127306735438467197",
+    "case_anchors": [
+      "#case-568"
+    ],
+    "details": [
+      "prompts/an-angel-pig-crosses-art-styles.md"
+    ]
+  },
+  {
+    "tweet_id": "2127300048367341991",
+    "url": "https://x.com/UtomoMongso/status/2127300048367341991",
+    "case_anchors": [
+      "#case-569"
+    ],
+    "details": [
+      "prompts/hummingbirds-in-a-flower-garden.md"
+    ]
+  },
+  {
+    "tweet_id": "2127296023118950861",
+    "url": "https://x.com/alfariz220/status/2127296023118950861",
+    "case_anchors": [
+      "#case-570"
+    ],
+    "details": [
+      "prompts/a-text-to-video-character-study.md"
+    ]
+  },
+  {
+    "tweet_id": "2127295879485046845",
+    "url": "https://x.com/DeepForest_Inc/status/2127295879485046845",
+    "case_anchors": [
+      "#case-571"
+    ],
+    "details": [
+      "prompts/bullet-time-with-six-references.md"
+    ]
+  },
+  {
+    "tweet_id": "2127295519479472515",
+    "url": "https://x.com/polloai_creator/status/2127295519479472515",
+    "case_anchors": [
+      "#case-572"
+    ],
+    "details": [
+      "prompts/a-visitor-on-christmas-eve.md"
+    ]
+  },
+  {
+    "tweet_id": "2127291728000659486",
+    "url": "https://x.com/ykszs017/status/2127291728000659486",
+    "case_anchors": [
+      "#case-573"
+    ],
+    "details": [
+      "prompts/a-continuous-shot-set-in-shanghai.md"
+    ]
+  },
+  {
+    "tweet_id": "2127279317969482227",
+    "url": "https://x.com/yukisiromeruto/status/2127279317969482227",
+    "case_anchors": [
+      "#case-574"
+    ],
+    "details": [
+      "prompts/a-seven-shot-rain-scene-compared.md"
+    ]
+  },
+  {
+    "tweet_id": "2127273922332918242",
+    "url": "https://x.com/fxmqs/status/2127273922332918242",
+    "case_anchors": [
+      "#case-575"
+    ],
+    "details": [
+      "prompts/a-seoul-bus-stop-in-1998.md"
+    ]
+  },
+  {
+    "tweet_id": "2127268900412756155",
+    "url": "https://x.com/JasonHeatony7/status/2127268900412756155",
+    "case_anchors": [
+      "#case-576"
+    ],
+    "details": [
+      "prompts/a-pilot-in-the-cornfield.md"
+    ]
+  },
+  {
+    "tweet_id": "2127268252346925452",
+    "url": "https://x.com/Eris_Create_Lab/status/2127268252346925452",
+    "case_anchors": [
+      "#case-577"
+    ],
+    "details": [
+      "prompts/high-speed-action-timing-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127259973000540541",
+    "url": "https://x.com/CuriousOne_01/status/2127259973000540541",
+    "case_anchors": [
+      "#case-578"
+    ],
+    "details": [
+      "prompts/the-silent-city-loses-signal.md"
+    ]
+  },
+  {
+    "tweet_id": "2127259555021381707",
+    "url": "https://x.com/dragono64v/status/2127259555021381707",
+    "case_anchors": [
+      "#case-579"
+    ],
+    "details": [
+      "prompts/a-bike-ride-towards-a-castle.md"
+    ]
+  },
+  {
+    "tweet_id": "2127253933651554673",
+    "url": "https://x.com/ponzponz15/status/2127253933651554673",
+    "case_anchors": [
+      "#case-580"
+    ],
+    "details": [
+      "prompts/santa-flight-with-turbulence-previs.md"
+    ]
+  },
+  {
+    "tweet_id": "2127253702566437041",
+    "url": "https://x.com/ShadeLurk/status/2127253702566437041",
+    "case_anchors": [
+      "#case-581"
+    ],
+    "details": [
+      "prompts/animating-different-styles-from-stills.md"
+    ]
+  },
+  {
+    "tweet_id": "2127249348388085806",
+    "url": "https://x.com/XinWEN2001/status/2127249348388085806",
+    "case_anchors": [
+      "#case-582"
+    ],
+    "details": [
+      "prompts/a-cyber-k-pop-group-video.md"
+    ]
+  },
+  {
+    "tweet_id": "2127248667405111411",
+    "url": "https://x.com/ImaStudio_ai/status/2127248667405111411",
+    "case_anchors": [
+      "#case-583"
+    ],
+    "details": [
+      "prompts/a-continuous-shot-through-chaos.md"
+    ]
+  },
+  {
+    "tweet_id": "2127247633974775958",
+    "url": "https://x.com/ai_lifehack55/status/2127247633974775958",
+    "case_anchors": [
+      "#case-584"
+    ],
+    "details": [
+      "prompts/a-repeat-test-for-face-fidelity.md"
+    ]
+  },
+  {
+    "tweet_id": "2127232393757237696",
+    "url": "https://x.com/RoselieProject/status/2127232393757237696",
+    "case_anchors": [
+      "#case-585"
+    ],
+    "details": [
+      "prompts/a-character-tries-a-crane-game.md"
+    ]
+  },
+  {
+    "tweet_id": "2127228314117140942",
+    "url": "https://x.com/Eris_Create_Lab/status/2127228314117140942",
+    "case_anchors": [
+      "#case-586"
+    ],
+    "details": [
+      "prompts/roller-skating-with-four-references.md"
+    ]
+  },
+  {
+    "tweet_id": "2127225997636309486",
+    "url": "https://x.com/HexxRL/status/2127225997636309486",
+    "case_anchors": [
+      "#case-587"
+    ],
+    "details": [
+      "prompts/one-cup-under-hard-light.md"
+    ]
+  },
+  {
+    "tweet_id": "2127212304790085937",
+    "url": "https://x.com/shitunote/status/2127212304790085937",
+    "case_anchors": [
+      "#case-588"
+    ],
+    "details": [
+      "prompts/temporal-continuity-across-video-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127210718684422477",
+    "url": "https://x.com/MusicSatire/status/2127210718684422477",
+    "case_anchors": [
+      "#case-589"
+    ],
+    "details": [
+      "prompts/demonetized-again-action-sequence.md"
+    ]
+  },
+  {
+    "tweet_id": "2127208069637784051",
+    "url": "https://x.com/LiuweijiaVip/status/2127208069637784051",
+    "case_anchors": [
+      "#case-590"
+    ],
+    "details": [
+      "prompts/a-storyboard-for-a-kobe-tribute.md"
+    ]
+  },
+  {
+    "tweet_id": "2127207295914569933",
+    "url": "https://x.com/genel_ai/status/2127207295914569933",
+    "case_anchors": [
+      "#case-591"
+    ],
+    "details": [
+      "prompts/staging-and-continuity-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127205829623664738",
+    "url": "https://x.com/momoka_AIIllust/status/2127205829623664738",
+    "case_anchors": [
+      "#case-592"
+    ],
+    "details": [
+      "prompts/a-single-character-image-reference.md"
+    ]
+  },
+  {
+    "tweet_id": "2127193234132684836",
+    "url": "https://x.com/Israa_Ali2077/status/2127193234132684836",
+    "case_anchors": [
+      "#case-593"
+    ],
+    "details": [
+      "prompts/a-continuous-open-world-pursuit.md"
+    ]
+  },
+  {
+    "tweet_id": "2127190876434890931",
+    "url": "https://x.com/AiVickai/status/2127190876434890931",
+    "case_anchors": [
+      "#case-594"
+    ],
+    "details": [
+      "prompts/a-moonlit-fantasy-village.md"
+    ]
+  },
+  {
+    "tweet_id": "2127183889160614317",
+    "url": "https://x.com/ogabezim/status/2127183889160614317",
+    "case_anchors": [
+      "#case-595"
+    ],
+    "details": [
+      "prompts/comparing-a-zoom-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127169224141582647",
+    "url": "https://x.com/izesaki/status/2127169224141582647",
+    "case_anchors": [
+      "#case-596"
+    ],
+    "details": [
+      "prompts/a-falling-scene-in-short-shots.md"
+    ]
+  },
+  {
+    "tweet_id": "2127145582720602332",
+    "url": "https://x.com/Suzukiphill/status/2127145582720602332",
+    "case_anchors": [
+      "#case-597"
+    ],
+    "details": [
+      "prompts/morning-video-with-background-lessons.md"
+    ]
+  },
+  {
+    "tweet_id": "2127121737569784238",
+    "url": "https://x.com/DavidRunsAds/status/2127121737569784238",
+    "case_anchors": [
+      "#case-598"
+    ],
+    "details": [
+      "prompts/two-models-for-a-talking-head.md"
+    ]
+  },
+  {
+    "tweet_id": "2127120508231823673",
+    "url": "https://x.com/minuitIA/status/2127120508231823673",
+    "case_anchors": [
+      "#case-599"
+    ],
+    "details": [
+      "prompts/winter-art-deco-archway.md"
+    ]
+  },
+  {
+    "tweet_id": "2127117219414921440",
+    "url": "https://x.com/HexxRL/status/2127117219414921440",
+    "case_anchors": [
+      "#case-600"
+    ],
+    "details": [
+      "prompts/recasting-a-fan-performer.md"
+    ]
+  },
+  {
+    "tweet_id": "2127115550522237352",
+    "url": "https://x.com/LudovicCreator/status/2127115550522237352",
+    "case_anchors": [
+      "#case-601"
+    ],
+    "details": [
+      "prompts/two-wizards-and-one-wand.md"
+    ]
+  },
+  {
+    "tweet_id": "2127112099067265170",
+    "url": "https://x.com/nicravesh/status/2127112099067265170",
+    "case_anchors": [
+      "#case-602"
+    ],
+    "details": [
+      "prompts/lava-meets-ice-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2127088052661014865",
+    "url": "https://x.com/bycoinraven/status/2127088052661014865",
+    "case_anchors": [
+      "#case-603"
+    ],
+    "details": [
+      "prompts/a-blender-corridor-goes-cinematic.md"
+    ]
+  },
+  {
+    "tweet_id": "2127085777574130095",
+    "url": "https://x.com/OriginalMarza/status/2127085777574130095",
+    "case_anchors": [
+      "#case-604"
+    ],
+    "details": [
+      "prompts/a-suno-score-for-racing-clips.md"
+    ]
+  },
+  {
+    "tweet_id": "2127085178136727864",
+    "url": "https://x.com/AiVickai/status/2127085178136727864",
+    "case_anchors": [
+      "#case-605"
+    ],
+    "details": [
+      "prompts/a-singer-in-a-chapel-setting.md"
+    ]
+  },
+  {
+    "tweet_id": "2127068542680097178",
+    "url": "https://x.com/apaajadesainin/status/2127068542680097178",
+    "case_anchors": [
+      "#case-606"
+    ],
+    "details": [
+      "prompts/sakura-and-hara-in-shibuya.md"
+    ]
+  },
+  {
+    "tweet_id": "2127061599504773484",
+    "url": "https://x.com/UtomoMongso/status/2127061599504773484",
+    "case_anchors": [
+      "#case-607"
+    ],
+    "details": [
+      "prompts/an-upscaled-night-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2127060982270935517",
+    "url": "https://x.com/stn_aicreator/status/2127060982270935517",
+    "case_anchors": [
+      "#case-608"
+    ],
+    "details": [
+      "prompts/mixing-agent-and-manual-prompt-shots.md"
+    ]
+  },
+  {
+    "tweet_id": "2127043905686262176",
+    "url": "https://x.com/wavespeed_ai/status/2127043905686262176",
+    "case_anchors": [
+      "#case-609"
+    ],
+    "details": [
+      "prompts/two-models-animate-graphic-typography.md"
+    ]
+  },
+  {
+    "tweet_id": "2127041923143930106",
+    "url": "https://x.com/izesaki/status/2127041923143930106",
+    "case_anchors": [
+      "#case-610"
+    ],
+    "details": [
+      "prompts/december-in-an-empty-underpass.md"
+    ]
+  },
+  {
+    "tweet_id": "2127035850689302633",
+    "url": "https://x.com/PpaPpa152417/status/2127035850689302633",
+    "case_anchors": [
+      "#case-611"
+    ],
+    "details": [
+      "prompts/an-autumn-gust-with-native-audio.md"
+    ]
+  },
+  {
+    "tweet_id": "2127034631786807360",
+    "url": "https://x.com/cashinmyhouse/status/2127034631786807360",
+    "case_anchors": [
+      "#case-612"
+    ],
+    "details": [
+      "prompts/a-short-built-in-three-segments.md"
+    ]
+  },
+  {
+    "tweet_id": "2127033502252363985",
+    "url": "https://x.com/Prismxverse/status/2127033502252363985",
+    "case_anchors": [
+      "#case-613"
+    ],
+    "details": [
+      "prompts/a-wolf-girl-in-the-snow.md"
+    ]
+  },
+  {
+    "tweet_id": "2127031847913672917",
+    "url": "https://x.com/abs_crea8or/status/2127031847913672917",
+    "case_anchors": [
+      "#case-614"
+    ],
+    "details": [
+      "prompts/two-models-at-a-checkout.md"
+    ]
+  },
+  {
+    "tweet_id": "2127027799240347873",
+    "url": "https://x.com/EvoLinkAi/status/2127027799240347873",
+    "case_anchors": [
+      "#case-615"
+    ],
+    "details": [
+      "prompts/two-models-film-an-nyc-vlog.md"
+    ]
+  },
+  {
+    "tweet_id": "2127025712871645584",
+    "url": "https://x.com/JSFILMZ0412/status/2127025712871645584",
+    "case_anchors": [
+      "#case-616"
+    ],
+    "details": [
+      "prompts/magi-2-versus-kling-in-action.md"
+    ]
+  },
+  {
+    "tweet_id": "2127024069308494056",
+    "url": "https://x.com/johnAGI168/status/2127024069308494056",
+    "case_anchors": [
+      "#case-617"
+    ],
+    "details": [
+      "prompts/two-reference-images-and-one-try.md"
+    ]
+  },
+  {
+    "tweet_id": "2127022761042444384",
+    "url": "https://x.com/8co28/status/2127022761042444384",
+    "case_anchors": [
+      "#case-618"
+    ],
+    "details": [
+      "prompts/a-zundamon-character-consistency-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2127018965234774062",
+    "url": "https://x.com/ai_lifehack55/status/2127018965234774062",
+    "case_anchors": [
+      "#case-619"
+    ],
+    "details": [
+      "prompts/a-cross-platform-magi-2-retest.md"
+    ]
+  },
+  {
+    "tweet_id": "2127018571586994281",
+    "url": "https://x.com/rovvmut_/status/2127018571586994281",
+    "case_anchors": [
+      "#case-620"
+    ],
+    "details": [
+      "prompts/the-hands-that-raised-you.md"
+    ]
+  },
+  {
+    "tweet_id": "2127005904826413221",
+    "url": "https://x.com/os_orabi/status/2127005904826413221",
+    "case_anchors": [
+      "#case-621"
+    ],
+    "details": [
+      "prompts/raid-on-the-desert-citadel.md"
+    ]
+  },
+  {
+    "tweet_id": "2126995874861719892",
+    "url": "https://x.com/opener_ai/status/2126995874861719892",
+    "case_anchors": [
+      "#case-622"
+    ],
+    "details": [
+      "prompts/a-portrait-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2126991424348717299",
+    "url": "https://x.com/ai_lifehack55/status/2126991424348717299",
+    "case_anchors": [
+      "#case-623"
+    ],
+    "details": [
+      "prompts/reusing-a-wan-prompt-in-magi-2.md"
+    ]
+  },
+  {
+    "tweet_id": "2126983028706783725",
+    "url": "https://x.com/poruru_ai/status/2126983028706783725",
+    "case_anchors": [
+      "#case-624"
+    ],
+    "details": [
+      "prompts/a-transformation-changes-the-character-s-face.md"
+    ]
+  },
+  {
+    "tweet_id": "2126979482510582103",
+    "url": "https://x.com/taa0802/status/2126979482510582103",
+    "case_anchors": [
+      "#case-625"
+    ],
+    "details": [
+      "prompts/foxfire-in-a-thirty-second-take.md"
+    ]
+  },
+  {
+    "tweet_id": "2126975569296499003",
+    "url": "https://x.com/TanLuAI/status/2126975569296499003",
+    "case_anchors": [
+      "#case-626"
+    ],
+    "details": [
+      "prompts/one-orbit-around-eight-characters.md"
+    ]
+  },
+  {
+    "tweet_id": "2126972158983213167",
+    "url": "https://x.com/johnAGI168/status/2126972158983213167",
+    "case_anchors": [
+      "#case-627"
+    ],
+    "details": [
+      "prompts/character-cards-with-a-voice.md"
+    ]
+  },
+  {
+    "tweet_id": "2126964941945233862",
+    "url": "https://x.com/ShadeLurk/status/2126964941945233862",
+    "case_anchors": [
+      "#case-628"
+    ],
+    "details": [
+      "prompts/retaining-style-in-a-video-montage.md"
+    ]
+  },
+  {
+    "tweet_id": "2126962636516384906",
+    "url": "https://x.com/MANISH1027512/status/2126962636516384906",
+    "case_anchors": [
+      "#case-629"
+    ],
+    "details": [
+      "prompts/a-high-speed-science-fiction-fight.md"
+    ]
+  },
+  {
+    "tweet_id": "2126961163946828152",
+    "url": "https://x.com/dwlsdigital/status/2126961163946828152",
+    "case_anchors": [
+      "#case-630"
+    ],
+    "details": [
+      "prompts/a-sunlit-character-short.md"
+    ]
+  },
+  {
+    "tweet_id": "2126949327881035887",
+    "url": "https://x.com/EverydayNene/status/2126949327881035887",
+    "case_anchors": [
+      "#case-631"
+    ],
+    "details": [
+      "prompts/two-labeled-loveplus-takes.md"
+    ]
+  },
+  {
+    "tweet_id": "2126949283593441479",
+    "url": "https://x.com/qtdevlop/status/2126949283593441479",
+    "case_anchors": [
+      "#case-632"
+    ],
+    "details": [
+      "prompts/five-frames-for-an-ink-wash-duel.md"
+    ]
+  },
+  {
+    "tweet_id": "2126945651669782819",
+    "url": "https://x.com/abs_crea8or/status/2126945651669782819",
+    "case_anchors": [
+      "#case-633"
+    ],
+    "details": [
+      "prompts/a-product-unboxing-in-ugc-style.md"
+    ]
+  },
+  {
+    "tweet_id": "2126944935131885928",
+    "url": "https://x.com/AwajiAqua/status/2126944935131885928",
+    "case_anchors": [
+      "#case-634"
+    ],
+    "details": [
+      "prompts/a-crimson-magic-cook-series.md"
+    ]
+  },
+  {
+    "tweet_id": "2126943015864504807",
+    "url": "https://x.com/Sofey_AI/status/2126943015864504807",
+    "case_anchors": [
+      "#case-635"
+    ],
+    "details": [
+      "prompts/an-animated-cub-in-tall-grass.md"
+    ]
+  },
+  {
+    "tweet_id": "2126942306800422974",
+    "url": "https://x.com/genel_ai/status/2126942306800422974",
+    "case_anchors": [
+      "#case-636"
+    ],
+    "details": [
+      "prompts/handheld-motion-and-casual-japanese-dialogue.md"
+    ]
+  },
+  {
+    "tweet_id": "2126941986410381757",
+    "url": "https://x.com/PUNPUNinuhime/status/2126941986410381757",
+    "case_anchors": [
+      "#case-637"
+    ],
+    "details": [
+      "prompts/a-fantasy-garden-from-origami.md"
+    ]
+  },
+  {
+    "tweet_id": "2126938244273279337",
+    "url": "https://x.com/lanshu/status/2126938244273279337",
+    "case_anchors": [
+      "#case-638"
+    ],
+    "details": [
+      "prompts/one-video-and-one-image-reference.md"
+    ]
+  },
+  {
+    "tweet_id": "2126935935355162832",
+    "url": "https://x.com/OxbfnoHome/status/2126935935355162832",
+    "case_anchors": [
+      "#case-639"
+    ],
+    "details": [
+      "prompts/a-timed-neo-noir-action-sequence.md"
+    ]
+  },
+  {
+    "tweet_id": "2126924225026109620",
+    "url": "https://x.com/izesaki/status/2126924225026109620",
+    "case_anchors": [
+      "#case-640"
+    ],
+    "details": [
+      "prompts/a-six-shot-lantern-story.md"
+    ]
+  },
+  {
+    "tweet_id": "2126918554541052192",
+    "url": "https://x.com/antonyaigc/status/2126918554541052192",
+    "case_anchors": [
+      "#case-641"
+    ],
+    "details": [
+      "prompts/a-cat-plays-a-taoist-priest.md"
+    ]
+  },
+  {
+    "tweet_id": "2126916052206473721",
+    "url": "https://x.com/kiAI_stable/status/2126916052206473721",
+    "case_anchors": [
+      "#case-642"
+    ],
+    "details": [
+      "prompts/one-style-reference-for-each-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2126912906738450927",
+    "url": "https://x.com/seisei_ai_1st/status/2126912906738450927",
+    "case_anchors": [
+      "#case-643"
+    ],
+    "details": [
+      "prompts/one-image-across-four-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2126906486962196510",
+    "url": "https://x.com/aijou_net/status/2126906486962196510",
+    "case_anchors": [
+      "#case-644"
+    ],
+    "details": [
+      "prompts/a-workplace-dance-vignette.md"
+    ]
+  },
+  {
+    "tweet_id": "2126903470230012239",
+    "url": "https://x.com/akiyoshisan/status/2126903470230012239",
+    "case_anchors": [
+      "#case-645"
+    ],
+    "details": [
+      "prompts/a-five-string-bass-becomes-platforms.md"
+    ]
+  },
+  {
+    "tweet_id": "2126899215678988530",
+    "url": "https://x.com/manibuildsAI/status/2126899215678988530",
+    "case_anchors": [
+      "#case-646"
+    ],
+    "details": [
+      "prompts/an-auntie-at-a-mumbai-station.md"
+    ]
+  },
+  {
+    "tweet_id": "2126896435413037539",
+    "url": "https://x.com/PpaPpa152417/status/2126896435413037539",
+    "case_anchors": [
+      "#case-647"
+    ],
+    "details": [
+      "prompts/a-night-flight-over-the-city.md"
+    ]
+  },
+  {
+    "tweet_id": "2126888917622571205",
+    "url": "https://x.com/LeowenAI/status/2126888917622571205",
+    "case_anchors": [
+      "#case-648"
+    ],
+    "details": [
+      "prompts/two-models-animate-a-creature.md"
+    ]
+  },
+  {
+    "tweet_id": "2126888884030361651",
+    "url": "https://x.com/luche_whitewing/status/2126888884030361651",
+    "case_anchors": [
+      "#case-649"
+    ],
+    "details": [
+      "prompts/winged-dance-from-one-character-sheet.md"
+    ]
+  },
+  {
+    "tweet_id": "2126886188158271932",
+    "url": "https://x.com/zhouluobo/status/2126886188158271932",
+    "case_anchors": [
+      "#case-650"
+    ],
+    "details": [
+      "prompts/a-prompt-adherence-video-example.md"
+    ]
+  },
+  {
+    "tweet_id": "2126885131109695667",
+    "url": "https://x.com/ponzponz15/status/2126885131109695667",
+    "case_anchors": [
+      "#case-651"
+    ],
+    "details": [
+      "prompts/one-previs-for-different-scenes.md"
+    ]
+  },
+  {
+    "tweet_id": "2126872376306737525",
+    "url": "https://x.com/Ruke_08/status/2126872376306737525",
+    "case_anchors": [
+      "#case-652"
+    ],
+    "details": [
+      "prompts/fast-battle-motion-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2126858686102745305",
+    "url": "https://x.com/ToshiArte/status/2126858686102745305",
+    "case_anchors": [
+      "#case-653"
+    ],
+    "details": [
+      "prompts/two-monsters-at-the-seaside.md"
+    ]
+  },
+  {
+    "tweet_id": "2126855334262186031",
+    "url": "https://x.com/joshesye/status/2126855334262186031",
+    "case_anchors": [
+      "#case-654"
+    ],
+    "details": [
+      "prompts/multiple-magi-2-creator-tests.md"
+    ]
+  },
+  {
+    "tweet_id": "2126848416353513709",
+    "url": "https://x.com/poruru_ai/status/2126848416353513709",
+    "case_anchors": [
+      "#case-655"
+    ],
+    "details": [
+      "prompts/a-short-maid-character-sheet-swap.md"
+    ]
+  },
+  {
+    "tweet_id": "2126845343140847774",
+    "url": "https://x.com/otosa_vt/status/2126845343140847774",
+    "case_anchors": [
+      "#case-656"
+    ],
+    "details": [
+      "prompts/frame-connected-action-across-three-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2126831255190897124",
+    "url": "https://x.com/NOTorJB/status/2126831255190897124",
+    "case_anchors": [
+      "#case-657"
+    ],
+    "details": [
+      "prompts/a-magi-2-test-on-dgx-spark.md"
+    ]
+  },
+  {
+    "tweet_id": "2126823970876100841",
+    "url": "https://x.com/yaya90n5/status/2126823970876100841",
+    "case_anchors": [
+      "#case-658"
+    ],
+    "details": [
+      "prompts/editing-a-classroom-conversation-with-claude.md"
+    ]
+  },
+  {
+    "tweet_id": "2126821789032419464",
+    "url": "https://x.com/OriginalMarza/status/2126821789032419464",
+    "case_anchors": [
+      "#case-659"
+    ],
+    "details": [
+      "prompts/a-sports-car-with-model-audio.md"
+    ]
+  },
+  {
+    "tweet_id": "2126804829821640714",
+    "url": "https://x.com/sunra_ai/status/2126804829821640714",
+    "case_anchors": [
+      "#case-660"
+    ],
+    "details": [
+      "prompts/eight-shots-from-timed-storyboards.md"
+    ]
+  },
+  {
+    "tweet_id": "2126798300959354913",
+    "url": "https://x.com/AI_GIRL_DESIGN/status/2126798300959354913",
+    "case_anchors": [
+      "#case-661"
+    ],
+    "details": [
+      "prompts/ramen-skydiving-across-two-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2126783190161629472",
+    "url": "https://x.com/ToshiArte/status/2126783190161629472",
+    "case_anchors": [
+      "#case-662"
+    ],
+    "details": [
+      "prompts/soft-paws-at-the-seaside.md"
+    ]
+  },
+  {
+    "tweet_id": "2126782168190095550",
+    "url": "https://x.com/knightama/status/2126782168190095550",
+    "case_anchors": [
+      "#case-663"
+    ],
+    "details": [
+      "prompts/a-raincloud-over-an-office-worker.md"
+    ]
+  },
+  {
+    "tweet_id": "2126777796081098942",
+    "url": "https://x.com/jambenok/status/2126777796081098942",
+    "case_anchors": [
+      "#case-664"
+    ],
+    "details": [
+      "prompts/one-blender-scene-across-models-jambenok.md"
+    ]
+  },
+  {
+    "tweet_id": "2126774338800201783",
+    "url": "https://x.com/sunra_ai/status/2126774338800201783",
+    "case_anchors": [
+      "#case-665"
+    ],
+    "details": [
+      "prompts/pencil-test-to-final-shot.md"
+    ]
+  },
+  {
+    "tweet_id": "2126751901966307616",
+    "url": "https://x.com/simonecanciello/status/2126751901966307616",
+    "case_anchors": [
+      "#case-666"
+    ],
+    "details": [
+      "prompts/a-winter-talking-head-demo.md"
+    ]
+  },
+  {
+    "tweet_id": "2126751519718731791",
+    "url": "https://x.com/nicravesh/status/2126751519718731791",
+    "case_anchors": [
+      "#case-667"
+    ],
+    "details": [
+      "prompts/a-glass-bird-across-models.md"
+    ]
+  },
+  {
+    "tweet_id": "2126748539481116691",
+    "url": "https://x.com/JADM823/status/2126748539481116691",
+    "case_anchors": [
+      "#case-668"
+    ],
+    "details": [
+      "prompts/from-one-illustration-to-downhill.md"
+    ]
+  },
+  {
+    "tweet_id": "2126741880209653895",
+    "url": "https://x.com/HexxRL/status/2126741880209653895",
+    "case_anchors": [
+      "#case-669"
+    ],
+    "details": [
+      "prompts/recoloring-a-fan-in-motion.md"
+    ]
+  },
+  {
+    "tweet_id": "2126737940848193809",
+    "url": "https://x.com/freeeebird2300/status/2126737940848193809",
+    "case_anchors": [
+      "#case-670"
+    ],
+    "details": [
+      "prompts/a-sponsored-character-sheet-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2126734557273522535",
+    "url": "https://x.com/minuitIA/status/2126734557273522535",
+    "case_anchors": [
+      "#case-671"
+    ],
+    "details": [
+      "prompts/a-thief-finds-a-treasure-chest.md"
+    ]
+  },
+  {
+    "tweet_id": "2126730241985188065",
+    "url": "https://x.com/kursatyoutube/status/2126730241985188065",
+    "case_anchors": [
+      "#case-672"
+    ],
+    "details": [
+      "prompts/a-fictional-honey-brand-commercial.md"
+    ]
+  },
+  {
+    "tweet_id": "2126727124916584781",
+    "url": "https://x.com/shikoba_86/status/2126727124916584781",
+    "case_anchors": [
+      "#case-673"
+    ],
+    "details": [
+      "prompts/a-pickup-crosses-desert-dunes.md"
+    ]
+  },
+  {
+    "tweet_id": "2126723718915510369",
+    "url": "https://x.com/amclockk/status/2126723718915510369",
+    "case_anchors": [
+      "#case-674"
+    ],
+    "details": [
+      "prompts/a-sunset-character-close-up-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2126720834903715884",
+    "url": "https://x.com/DDDeepjapan/status/2126720834903715884",
+    "case_anchors": [
+      "#case-675"
+    ],
+    "details": [
+      "prompts/a-jujutsu-kaisen-style-scene.md"
+    ]
+  },
+  {
+    "tweet_id": "2126720636060119524",
+    "url": "https://x.com/poruru_ai/status/2126720636060119524",
+    "case_anchors": [
+      "#case-676"
+    ],
+    "details": [
+      "prompts/a-video-character-sheet-swap.md"
+    ]
+  },
+  {
+    "tweet_id": "2126715145611276739",
+    "url": "https://x.com/mirali6is/status/2126715145611276739",
+    "case_anchors": [
+      "#case-677"
+    ],
+    "details": [
+      "prompts/a-cat-in-steam-goggles.md"
+    ]
+  },
+  {
+    "tweet_id": "2126710444727619710",
+    "url": "https://x.com/challenger_ND/status/2126710444727619710",
+    "case_anchors": [
+      "#case-678"
+    ],
+    "details": [
+      "prompts/three-manga-pages-become-animation.md"
     ]
   }
 ]

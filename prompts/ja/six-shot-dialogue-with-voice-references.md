@@ -1,8 +1,8 @@
-<a id="case-90"></a>
+<a id="case-88"></a>
 
 # 2人の声を参照した6カットの会話シーン
 
-[動画をすべて見る](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [元の出典](https://x.com/HBCoop_/status/2126722578249347073) · [ギャラリーに戻る](../../README_ja.md#case-90)
+[動画をすべて見る](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [元の出典](https://x.com/HBCoop_/status/2126722578249347073) · [ギャラリーに戻る](../../README_ja.md#case-88)
 
 - **カテゴリ:** スタイル・物理・音声
 - **投稿者:** [@HBCoop_](https://x.com/HBCoop_)

@@ -1,8 +1,8 @@
-<a id="case-102"></a>
+<a id="case-99"></a>
 
 # Aynı istemle kumdan sıvı altına geçiş
 
-[Videonun tamamını izle](https://x.com/nicravesh/status/2127038018364018763/video/1) · [Özgün kaynak](https://x.com/nicravesh/status/2127038018364018763) · [Galeriye dön](../../README_tr.md#case-102)
+[Videonun tamamını izle](https://x.com/nicravesh/status/2127038018364018763/video/1) · [Özgün kaynak](https://x.com/nicravesh/status/2127038018364018763) · [Galeriye dön](../../README_tr.md#case-99)
 
 - **Kategori:** Model karşılaştırmaları
 - **Paylaşan hesap:** [@nicravesh](https://x.com/nicravesh)

@@ -1,8 +1,8 @@
-<a id="case-70"></a>
+<a id="case-69"></a>
 
 # Mouvement d’une moto à partir d’une référence 3D
 
-[Voir la vidéo complète](https://x.com/ZaraIrahh/status/2125831199247741365/video/1) · [Source originale](https://x.com/ZaraIrahh/status/2125831199247741365) · [Revenir à la galerie](../../README_fr.md#case-70)
+[Voir la vidéo complète](https://x.com/ZaraIrahh/status/2125831199247741365/video/1) · [Source originale](https://x.com/ZaraIrahh/status/2125831199247741365) · [Revenir à la galerie](../../README_fr.md#case-69)
 
 - **Catégorie:** Contrôle par références
 - **Compte de publication:** [@ZaraIrahh](https://x.com/ZaraIrahh)

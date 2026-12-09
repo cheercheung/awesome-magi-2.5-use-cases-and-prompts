@@ -1,8 +1,8 @@
-<a id="case-96"></a>
+<a id="case-94"></a>
 
 # Comédie pince-sans-rire autour d’un parapluie à Londres
 
-[Voir la vidéo complète](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [Source originale](https://x.com/meng_dagg695/status/2126931669081112858) · [Revenir à la galerie](../../README_fr.md#case-96)
+[Voir la vidéo complète](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [Source originale](https://x.com/meng_dagg695/status/2126931669081112858) · [Revenir à la galerie](../../README_fr.md#case-94)
 
 - **Catégorie:** Caméra et montage
 - **Compte de publication:** [@meng_dagg695](https://x.com/meng_dagg695)

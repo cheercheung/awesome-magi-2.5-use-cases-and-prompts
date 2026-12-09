@@ -1,8 +1,8 @@
-<a id="case-91"></a>
+<a id="case-89"></a>
 
 # A figure-skating test of expression and motion
 
-[Watch full video](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [Original source](https://x.com/02Mituki12/status/2126512152412668197) · [Back to gallery](../README.md#case-91)
+[Watch full video](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [Original source](https://x.com/02Mituki12/status/2126512152412668197) · [Back to gallery](../README.md#case-89)
 
 - **Category:** Style, Physics and Audio
 - **Posting account:** [@02Mituki12](https://x.com/02Mituki12)

@@ -1,8 +1,8 @@
-<a id="case-97"></a>
+<a id="case-95"></a>
 
 # Abertura de anime com pré-visualização no Three.js e no Blender
 
-[Assistir ao vídeo completo](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [Fonte original](https://x.com/MiraMusic_AI/status/2126907369246642185) · [Voltar à galeria](../../README_pt.md#case-97)
+[Assistir ao vídeo completo](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [Fonte original](https://x.com/MiraMusic_AI/status/2126907369246642185) · [Voltar à galeria](../../README_pt.md#case-95)
 
 - **Categoria:** Pré-visualização no Blender
 - **Conta que publicou:** [@MiraMusic_AI](https://x.com/MiraMusic_AI)

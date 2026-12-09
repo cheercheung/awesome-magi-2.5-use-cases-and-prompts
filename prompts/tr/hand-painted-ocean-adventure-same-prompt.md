@@ -1,8 +1,8 @@
-<a id="case-93"></a>
+<a id="case-91"></a>
 
 # Aynı istemle elle boyanmış bir deniz macerası
 
-[Videonun tamamını izle](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [Özgün kaynak](https://x.com/saniaspeaks_/status/2126543884130148365) · [Galeriye dön](../../README_tr.md#case-93)
+[Videonun tamamını izle](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [Özgün kaynak](https://x.com/saniaspeaks_/status/2126543884130148365) · [Galeriye dön](../../README_tr.md#case-91)
 
 - **Kategori:** Model karşılaştırmaları
 - **Paylaşan hesap:** [@saniaspeaks_](https://x.com/saniaspeaks_)

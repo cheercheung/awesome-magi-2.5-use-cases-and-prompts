@@ -1,8 +1,8 @@
-<a id="case-85"></a>
+<a id="case-83"></a>
 
 # 0.1초 단위 프롬프트 타이밍 테스트
 
-[전체 영상 보기](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [원문 보기](https://x.com/AwajiAqua/status/2126626289339773333) · [갤러리로 돌아가기](../../README_ko.md#case-85)
+[전체 영상 보기](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [원문 보기](https://x.com/AwajiAqua/status/2126626289339773333) · [갤러리로 돌아가기](../../README_ko.md#case-83)
 
 - **분류:** 카메라와 편집
 - **게시 계정:** [@AwajiAqua](https://x.com/AwajiAqua)

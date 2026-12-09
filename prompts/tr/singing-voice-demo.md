@@ -1,8 +1,8 @@
-<a id="case-79"></a>
+<a id="case-77"></a>
 
 # Kısa şarkı söyleme denemesi
 
-[Videonun tamamını izle](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [Özgün kaynak](https://x.com/k_kaori_dododo/status/2126237887540982018) · [Galeriye dön](../../README_tr.md#case-79)
+[Videonun tamamını izle](https://x.com/k_kaori_dododo/status/2126237887540982018/video/1) · [Özgün kaynak](https://x.com/k_kaori_dododo/status/2126237887540982018) · [Galeriye dön](../../README_tr.md#case-77)
 
 - **Kategori:** Stil, fizik ve ses
 - **Paylaşan hesap:** [@k_kaori_dododo](https://x.com/k_kaori_dododo)

@@ -1,8 +1,8 @@
-<a id="case-89"></a>
+<a id="case-87"></a>
 
 # 5초짜리 캐릭터 레퍼런스 사례와 오디오 테스트
 
-[전체 영상 보기](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [원문 보기](https://x.com/poruru_ai/status/2126705422396768331) · [갤러리로 돌아가기](../../README_ko.md#case-89)
+[전체 영상 보기](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [원문 보기](https://x.com/poruru_ai/status/2126705422396768331) · [갤러리로 돌아가기](../../README_ko.md#case-87)
 
 - **분류:** 참조 제어
 - **게시 계정:** [@poruru_ai](https://x.com/poruru_ai)

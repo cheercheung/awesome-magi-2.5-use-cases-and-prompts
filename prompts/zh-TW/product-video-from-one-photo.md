@@ -1,8 +1,8 @@
-<a id="case-84"></a>
+<a id="case-82"></a>
 
 # 用一張產品照片製作影片
 
-[觀看完整影片](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [查看原始來源](https://x.com/anjmaxx/status/2126586143588466746) · [返回案例庫](../../README_zh-TW.md#case-84)
+[觀看完整影片](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [查看原始來源](https://x.com/anjmaxx/status/2126586143588466746) · [返回案例庫](../../README_zh-TW.md#case-82)
 
 - **分類:** 廣告與電商
 - **發布帳號:** [@anjmaxx](https://x.com/anjmaxx)

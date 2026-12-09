@@ -1,8 +1,8 @@
-<a id="case-69"></a>
+<a id="case-68"></a>
 
 # Animar el cierre de una cremallera entre dos fotogramas
 
-[Ver el vídeo completo](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Fuente original](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Volver a la galería](../../README_es.md#case-69)
+[Ver el vídeo completo](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Fuente original](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Volver a la galería](../../README_es.md#case-68)
 
 - **Categoría:** Control con referencias
 - **Cuenta que publicó:** [@CHAO2U_AI](https://x.com/CHAO2U_AI)

@@ -1,8 +1,8 @@
-<a id="case-61"></a>
+<a id="case-60"></a>
 
 # Baumhaus- und Kamerawerbung mit zwei Modellen
 
-[Vollständiges Video ansehen](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [Originalquelle](https://x.com/maxxmalist/status/2125342186514301268) · [Zurück zur Galerie](../../README_de.md#case-61)
+[Vollständiges Video ansehen](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [Originalquelle](https://x.com/maxxmalist/status/2125342186514301268) · [Zurück zur Galerie](../../README_de.md#case-60)
 
 - **Kategorie:** Modellvergleiche
 - **Veröffentlichendes Konto:** [@maxxmalist](https://x.com/maxxmalist)

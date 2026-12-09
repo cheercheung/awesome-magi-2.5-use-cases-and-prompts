@@ -1,8 +1,8 @@
-<a id="case-73"></a>
+<a id="case-72"></a>
 
 # 10초 영상 두 편으로 비교한 캐릭터 일관성
 
-[전체 영상 보기](https://x.com/mirali6is/status/2125866071609795068/video/1) · [원문 보기](https://x.com/mirali6is/status/2125866071609795068) · [갤러리로 돌아가기](../../README_ko.md#case-73)
+[전체 영상 보기](https://x.com/mirali6is/status/2125866071609795068/video/1) · [원문 보기](https://x.com/mirali6is/status/2125866071609795068) · [갤러리로 돌아가기](../../README_ko.md#case-72)
 
 - **분류:** 모델 비교
 - **게시 계정:** [@mirali6is](https://x.com/mirali6is)

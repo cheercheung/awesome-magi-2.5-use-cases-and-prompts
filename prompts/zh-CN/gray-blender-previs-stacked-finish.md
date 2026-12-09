@@ -1,8 +1,8 @@
-<a id="case-86"></a>
+<a id="case-84"></a>
 
 # Blender 灰模预演与成片上下对照
 
-[观看完整视频](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [查看原始来源](https://x.com/TopviewAIhq/status/2126506725595582677) · [返回案例库](../../README_zh-CN.md#case-86)
+[观看完整视频](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [查看原始来源](https://x.com/TopviewAIhq/status/2126506725595582677) · [返回案例库](../../README_zh-CN.md#case-84)
 
 - **分类:** Blender 预演
 - **发布账号:** [@TopviewAIhq](https://x.com/TopviewAIhq)

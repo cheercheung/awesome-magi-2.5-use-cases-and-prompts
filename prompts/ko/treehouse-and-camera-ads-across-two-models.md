@@ -1,8 +1,8 @@
-<a id="case-61"></a>
+<a id="case-60"></a>
 
 # 나무집과 카메라 광고를 두 모델로 비교
 
-[전체 영상 보기](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [원문 보기](https://x.com/maxxmalist/status/2125342186514301268) · [갤러리로 돌아가기](../../README_ko.md#case-61)
+[전체 영상 보기](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [원문 보기](https://x.com/maxxmalist/status/2125342186514301268) · [갤러리로 돌아가기](../../README_ko.md#case-60)
 
 - **분류:** 모델 비교
 - **게시 계정:** [@maxxmalist](https://x.com/maxxmalist)

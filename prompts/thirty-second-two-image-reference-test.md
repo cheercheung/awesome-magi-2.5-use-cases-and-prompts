@@ -1,8 +1,8 @@
-<a id="case-99"></a>
+<a id="case-96"></a>
 
 # A 30-second test with character and background references
 
-[Watch full video](https://x.com/8co28/status/2126996337157919064/video/2) · [Original source](https://x.com/8co28/status/2126996337157919064) · [Back to gallery](../README.md#case-99)
+[Watch full video](https://x.com/8co28/status/2126996337157919064/video/2) · [Original source](https://x.com/8co28/status/2126996337157919064) · [Back to gallery](../README.md#case-96)
 
 - **Category:** Reference Control
 - **Posting account:** [@8co28](https://x.com/8co28)

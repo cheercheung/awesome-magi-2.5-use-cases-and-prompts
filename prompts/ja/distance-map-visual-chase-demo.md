@@ -1,8 +1,8 @@
-<a id="case-92"></a>
+<a id="case-90"></a>
 
 # 距離表示を重ねた追跡シーン
 
-[動画をすべて見る](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [元の出典](https://x.com/TopviewAIhq/status/2126525740816765041) · [ギャラリーに戻る](../../README_ja.md#case-92)
+[動画をすべて見る](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [元の出典](https://x.com/TopviewAIhq/status/2126525740816765041) · [ギャラリーに戻る](../../README_ja.md#case-90)
 
 - **カテゴリ:** スタイル・物理・音声
 - **投稿者:** [@TopviewAIhq](https://x.com/TopviewAIhq)

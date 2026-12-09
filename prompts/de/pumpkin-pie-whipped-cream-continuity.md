@@ -1,8 +1,8 @@
-<a id="case-82"></a>
+<a id="case-80"></a>
 
 # Kürbiskuchen: Bleibt die Schlagsahne über Schnitte hinweg gleich?
 
-[Vollständiges Video ansehen](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Originalquelle](https://x.com/omidaziz/status/2126360402309328977) · [Zurück zur Galerie](../../README_de.md#case-82)
+[Vollständiges Video ansehen](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Originalquelle](https://x.com/omidaziz/status/2126360402309328977) · [Zurück zur Galerie](../../README_de.md#case-80)
 
 - **Kategorie:** Modellvergleiche
 - **Veröffentlichendes Konto:** [@omidaziz](https://x.com/omidaziz)

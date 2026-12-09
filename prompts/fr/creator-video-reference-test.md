@@ -1,8 +1,8 @@
-<a id="case-88"></a>
+<a id="case-86"></a>
 
 # Un essai avec une vidéo de référence
 
-[Voir la vidéo complète](https://x.com/ozansihay/status/2126622704081977836/video/1) · [Source originale](https://x.com/ozansihay/status/2126622704081977836) · [Revenir à la galerie](../../README_fr.md#case-88)
+[Voir la vidéo complète](https://x.com/ozansihay/status/2126622704081977836/video/1) · [Source originale](https://x.com/ozansihay/status/2126622704081977836) · [Revenir à la galerie](../../README_fr.md#case-86)
 
 - **Catégorie:** Contrôle par références
 - **Compte de publication:** [@ozansihay](https://x.com/ozansihay)

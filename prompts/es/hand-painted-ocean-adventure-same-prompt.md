@@ -1,8 +1,8 @@
-<a id="case-93"></a>
+<a id="case-91"></a>
 
 # Una aventura marina pintada a mano con el mismo prompt
 
-[Ver el vídeo completo](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [Fuente original](https://x.com/saniaspeaks_/status/2126543884130148365) · [Volver a la galería](../../README_es.md#case-93)
+[Ver el vídeo completo](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [Fuente original](https://x.com/saniaspeaks_/status/2126543884130148365) · [Volver a la galería](../../README_es.md#case-91)
 
 - **Categoría:** Comparaciones de modelos
 - **Cuenta que publicó:** [@saniaspeaks_](https://x.com/saniaspeaks_)

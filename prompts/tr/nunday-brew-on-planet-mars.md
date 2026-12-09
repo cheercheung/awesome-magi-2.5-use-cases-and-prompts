@@ -1,8 +1,8 @@
-<a id="case-94"></a>
+<a id="case-92"></a>
 
 # Mars’ta Nunday Brew
 
-[Videonun tamamını izle](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [Özgün kaynak](https://x.com/AstroAatif/status/2127037132233441345) · [Galeriye dön](../../README_tr.md#case-94)
+[Videonun tamamını izle](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [Özgün kaynak](https://x.com/AstroAatif/status/2127037132233441345) · [Galeriye dön](../../README_tr.md#case-92)
 
 - **Kategori:** Hikâyeler ve karakterler
 - **Paylaşan hesap:** [@AstroAatif](https://x.com/AstroAatif)

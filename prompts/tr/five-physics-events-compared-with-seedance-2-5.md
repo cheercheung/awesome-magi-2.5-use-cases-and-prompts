@@ -1,8 +1,8 @@
-<a id="case-63"></a>
+<a id="case-62"></a>
 
 # Seedance 2.5 ile karşılaştırılan beş fizik olayı
 
-[Videonun tamamını izle](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E4%B8%BA%E4%BA%86%E6%9B%B4%E5%8A%A0%E7%9B%B4%E8%A7%82%EF%BC%8C%E6%88%91%E8%B7%9FSeedance%202.5%E6%94%BE%E5%9C%A8%E4%B8%80%E8%B5%B7%E7%BB%99%E5%A4%A7%E5%AE%B6%E5%81%9A%E4%BA%86%E4%B8%80%E4%B8%AA%E5%AF%B9%E6%AF%94) · [Özgün kaynak](https://x.com/Khazix0918/status/2125443929093075394#:~:text=iPhone%E6%89%8B%E6%8C%81%E7%9B%B4%E5%87%BA%E5%AE%9E%E6%8B%8D%E8%B4%A8%E6%84%9F) · [Galeriye dön](../../README_tr.md#case-63)
+[Videonun tamamını izle](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E4%B8%BA%E4%BA%86%E6%9B%B4%E5%8A%A0%E7%9B%B4%E8%A7%82%EF%BC%8C%E6%88%91%E8%B7%9FSeedance%202.5%E6%94%BE%E5%9C%A8%E4%B8%80%E8%B5%B7%E7%BB%99%E5%A4%A7%E5%AE%B6%E5%81%9A%E4%BA%86%E4%B8%80%E4%B8%AA%E5%AF%B9%E6%AF%94) · [Özgün kaynak](https://x.com/Khazix0918/status/2125443929093075394#:~:text=iPhone%E6%89%8B%E6%8C%81%E7%9B%B4%E5%87%BA%E5%AE%9E%E6%8B%8D%E8%B4%A8%E6%84%9F) · [Galeriye dön](../../README_tr.md#case-62)
 
 - **Kategori:** Model karşılaştırmaları
 - **Paylaşan hesap:** [@Khazix0918](https://x.com/Khazix0918)

@@ -1,8 +1,8 @@
-<a id="case-92"></a>
+<a id="case-90"></a>
 
 # Uma perseguição com marcações de distância
 
-[Assistir ao vídeo completo](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [Fonte original](https://x.com/TopviewAIhq/status/2126525740816765041) · [Voltar à galeria](../../README_pt.md#case-92)
+[Assistir ao vídeo completo](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [Fonte original](https://x.com/TopviewAIhq/status/2126525740816765041) · [Voltar à galeria](../../README_pt.md#case-90)
 
 - **Categoria:** Estilo, física e áudio
 - **Conta que publicou:** [@TopviewAIhq](https://x.com/TopviewAIhq)

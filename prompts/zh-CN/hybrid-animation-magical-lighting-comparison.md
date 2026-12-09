@@ -1,8 +1,8 @@
-<a id="case-103"></a>
+<a id="case-100"></a>
 
 # 对比融合 2D 和 3D 的动画中的魔法光效
 
-[观看完整视频](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [查看原始来源](https://x.com/AIllusionC/status/2127156479337869616) · [返回案例库](../../README_zh-CN.md#case-103)
+[观看完整视频](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [查看原始来源](https://x.com/AIllusionC/status/2127156479337869616) · [返回案例库](../../README_zh-CN.md#case-100)
 
 - **分类:** 模型对比
 - **发布账号:** [@AIllusionC](https://x.com/AIllusionC)

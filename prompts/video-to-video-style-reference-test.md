@@ -1,8 +1,8 @@
-<a id="case-71"></a>
+<a id="case-70"></a>
 
 # Video-to-video style reference tests
 
-[Watch full video](https://x.com/craftcapitallab/status/2125960322506973414/video/1) · [Original source](https://x.com/craftcapitallab/status/2125960322506973414) · [Back to gallery](../README.md#case-71)
+[Watch full video](https://x.com/craftcapitallab/status/2125960322506973414/video/1) · [Original source](https://x.com/craftcapitallab/status/2125960322506973414) · [Back to gallery](../README.md#case-70)
 
 - **Category:** Reference Control
 - **Posting account:** [@craftcapitallab](https://x.com/craftcapitallab)

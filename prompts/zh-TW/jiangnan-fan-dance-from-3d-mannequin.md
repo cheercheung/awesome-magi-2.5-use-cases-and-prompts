@@ -1,8 +1,8 @@
-<a id="case-87"></a>
+<a id="case-85"></a>
 
 # 從 3D 白模到江南橋上的扇舞
 
-[觀看完整影片](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [查看原始來源](https://x.com/sexinfochina/status/2126530927916720365) · [返回案例庫](../../README_zh-TW.md#case-87)
+[觀看完整影片](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [查看原始來源](https://x.com/sexinfochina/status/2126530927916720365) · [返回案例庫](../../README_zh-TW.md#case-85)
 
 - **分類:** 參考素材控制
 - **發布帳號:** [@sexinfochina](https://x.com/sexinfochina)

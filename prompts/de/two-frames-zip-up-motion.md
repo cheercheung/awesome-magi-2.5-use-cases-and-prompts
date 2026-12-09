@@ -1,8 +1,8 @@
-<a id="case-69"></a>
+<a id="case-68"></a>
 
 # Reißverschlussanimation aus zwei Einzelbildern
 
-[Vollständiges Video ansehen](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Originalquelle](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Zurück zur Galerie](../../README_de.md#case-69)
+[Vollständiges Video ansehen](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Originalquelle](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Zurück zur Galerie](../../README_de.md#case-68)
 
 - **Kategorie:** Steuerung mit Referenzen
 - **Veröffentlichendes Konto:** [@CHAO2U_AI](https://x.com/CHAO2U_AI)

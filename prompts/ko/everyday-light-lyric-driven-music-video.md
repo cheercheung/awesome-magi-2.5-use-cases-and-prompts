@@ -1,8 +1,8 @@
-<a id="case-76"></a>
+<a id="case-74"></a>
 
 # EVERYDAY LIGHT: 가사에 맞춰 편집한 뮤직비디오
 
-[전체 영상 보기](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [원문 보기](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [갤러리로 돌아가기](../../README_ko.md#case-76)
+[전체 영상 보기](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [원문 보기](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [갤러리로 돌아가기](../../README_ko.md#case-74)
 
 - **분류:** 스타일·물리·오디오
 - **게시 계정:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

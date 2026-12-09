@@ -1,8 +1,8 @@
-<a id="case-91"></a>
+<a id="case-89"></a>
 
 # フィギュアスケートの表情と動きのテスト
 
-[動画をすべて見る](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [元の出典](https://x.com/02Mituki12/status/2126512152412668197) · [ギャラリーに戻る](../../README_ja.md#case-91)
+[動画をすべて見る](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [元の出典](https://x.com/02Mituki12/status/2126512152412668197) · [ギャラリーに戻る](../../README_ja.md#case-89)
 
 - **カテゴリ:** スタイル・物理・音声
 - **投稿者:** [@02Mituki12](https://x.com/02Mituki12)

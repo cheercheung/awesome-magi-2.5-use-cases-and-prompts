@@ -1,8 +1,8 @@
-<a id="case-84"></a>
+<a id="case-82"></a>
 
 # 商品写真1枚から作る紹介動画
 
-[動画をすべて見る](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [元の出典](https://x.com/anjmaxx/status/2126586143588466746) · [ギャラリーに戻る](../../README_ja.md#case-84)
+[動画をすべて見る](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [元の出典](https://x.com/anjmaxx/status/2126586143588466746) · [ギャラリーに戻る](../../README_ja.md#case-82)
 
 - **カテゴリ:** 広告・コマース
 - **投稿者:** [@anjmaxx](https://x.com/anjmaxx)

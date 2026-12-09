@@ -1,8 +1,8 @@
-<a id="case-66"></a>
+<a id="case-65"></a>
 
 # Une petite histoire sur le partage
 
-[Voir la vidéo complète](https://x.com/Sheldon056/status/2125795794926317701/video/1) · [Source originale](https://x.com/Sheldon056/status/2125795794926317701) · [Revenir à la galerie](../../README_fr.md#case-66)
+[Voir la vidéo complète](https://x.com/Sheldon056/status/2125795794926317701/video/1) · [Source originale](https://x.com/Sheldon056/status/2125795794926317701) · [Revenir à la galerie](../../README_fr.md#case-65)
 
 - **Catégorie:** Récits et personnages
 - **Compte de publication:** [@Sheldon056](https://x.com/Sheldon056)

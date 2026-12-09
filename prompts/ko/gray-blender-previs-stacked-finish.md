@@ -1,8 +1,8 @@
-<a id="case-86"></a>
+<a id="case-84"></a>
 
 # 위쪽에 Blender 회색 프리비즈, 아래쪽에 완성 장면
 
-[전체 영상 보기](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [원문 보기](https://x.com/TopviewAIhq/status/2126506725595582677) · [갤러리로 돌아가기](../../README_ko.md#case-86)
+[전체 영상 보기](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [원문 보기](https://x.com/TopviewAIhq/status/2126506725595582677) · [갤러리로 돌아가기](../../README_ko.md#case-84)
 
 - **분류:** Blender 프리비즈
 - **게시 계정:** [@TopviewAIhq](https://x.com/TopviewAIhq)

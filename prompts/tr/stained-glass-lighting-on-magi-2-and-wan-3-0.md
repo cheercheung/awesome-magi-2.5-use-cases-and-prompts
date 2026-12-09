@@ -1,8 +1,8 @@
-<a id="case-62"></a>
+<a id="case-61"></a>
 
 # MAGI-2 ve Wan 3.0 ile vitray ışığı
 
-[Videonun tamamını izle](https://x.com/nicravesh/status/2125299456316715315/video/1) · [Özgün kaynak](https://x.com/nicravesh/status/2125299456316715315) · [Galeriye dön](../../README_tr.md#case-62)
+[Videonun tamamını izle](https://x.com/nicravesh/status/2125299456316715315/video/1) · [Özgün kaynak](https://x.com/nicravesh/status/2125299456316715315) · [Galeriye dön](../../README_tr.md#case-61)
 
 - **Kategori:** Model karşılaştırmaları
 - **Paylaşan hesap:** [@nicravesh](https://x.com/nicravesh)

@@ -1,8 +1,8 @@
-<a id="case-89"></a>
+<a id="case-87"></a>
 
 # Références de personnage de cinq secondes et essai audio
 
-[Voir la vidéo complète](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [Source originale](https://x.com/poruru_ai/status/2126705422396768331) · [Revenir à la galerie](../../README_fr.md#case-89)
+[Voir la vidéo complète](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [Source originale](https://x.com/poruru_ai/status/2126705422396768331) · [Revenir à la galerie](../../README_fr.md#case-87)
 
 - **Catégorie:** Contrôle par références
 - **Compte de publication:** [@poruru_ai](https://x.com/poruru_ai)

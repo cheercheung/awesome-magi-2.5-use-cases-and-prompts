@@ -1,8 +1,8 @@
-<a id="case-88"></a>
+<a id="case-86"></a>
 
 # クリエイターによる動画参照テスト
 
-[動画をすべて見る](https://x.com/ozansihay/status/2126622704081977836/video/1) · [元の出典](https://x.com/ozansihay/status/2126622704081977836) · [ギャラリーに戻る](../../README_ja.md#case-88)
+[動画をすべて見る](https://x.com/ozansihay/status/2126622704081977836/video/1) · [元の出典](https://x.com/ozansihay/status/2126622704081977836) · [ギャラリーに戻る](../../README_ja.md#case-86)
 
 - **カテゴリ:** 参照素材による制御
 - **投稿者:** [@ozansihay](https://x.com/ozansihay)

@@ -1,8 +1,8 @@
-<a id="case-95"></a>
+<a id="case-93"></a>
 
 # Cinco mundos en un montaje fantástico
 
-[Ver el vídeo completo](https://x.com/xIrissy/status/2127157222350479774/video/1) · [Fuente original](https://x.com/xIrissy/status/2127157222350479774) · [Volver a la galería](../../README_es.md#case-95)
+[Ver el vídeo completo](https://x.com/xIrissy/status/2127157222350479774/video/1) · [Fuente original](https://x.com/xIrissy/status/2127157222350479774) · [Volver a la galería](../../README_es.md#case-93)
 
 - **Categoría:** Historias y personajes
 - **Cuenta que publicó:** [@xIrissy](https://x.com/xIrissy)

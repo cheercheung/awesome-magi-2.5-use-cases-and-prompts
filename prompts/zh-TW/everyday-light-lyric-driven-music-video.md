@@ -1,8 +1,8 @@
-<a id="case-76"></a>
+<a id="case-74"></a>
 
 # EVERYDAY LIGHT：依歌詞設計鏡頭的音樂短片
 
-[觀看完整影片](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [查看原始來源](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [返回案例庫](../../README_zh-TW.md#case-76)
+[觀看完整影片](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [查看原始來源](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [返回案例庫](../../README_zh-TW.md#case-74)
 
 - **分類:** 風格、物理與聲音
 - **發布帳號:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

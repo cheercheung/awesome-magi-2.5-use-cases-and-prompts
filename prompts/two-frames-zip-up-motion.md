@@ -1,8 +1,8 @@
-<a id="case-69"></a>
+<a id="case-68"></a>
 
 # Animating a zip-up between two frames
 
-[Watch full video](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Original source](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Back to gallery](../README.md#case-69)
+[Watch full video](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Original source](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Back to gallery](../README.md#case-68)
 
 - **Category:** Reference Control
 - **Posting account:** [@CHAO2U_AI](https://x.com/CHAO2U_AI)

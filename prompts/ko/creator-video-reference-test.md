@@ -1,8 +1,8 @@
-<a id="case-88"></a>
+<a id="case-86"></a>
 
 # 크리에이터의 영상 레퍼런스 테스트
 
-[전체 영상 보기](https://x.com/ozansihay/status/2126622704081977836/video/1) · [원문 보기](https://x.com/ozansihay/status/2126622704081977836) · [갤러리로 돌아가기](../../README_ko.md#case-88)
+[전체 영상 보기](https://x.com/ozansihay/status/2126622704081977836/video/1) · [원문 보기](https://x.com/ozansihay/status/2126622704081977836) · [갤러리로 돌아가기](../../README_ko.md#case-86)
 
 - **분류:** 참조 제어
 - **게시 계정:** [@ozansihay](https://x.com/ozansihay)

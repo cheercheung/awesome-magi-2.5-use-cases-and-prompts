@@ -1,8 +1,8 @@
-<a id="case-88"></a>
+<a id="case-86"></a>
 
 # Ein Versuch mit einer Videoreferenz
 
-[Vollständiges Video ansehen](https://x.com/ozansihay/status/2126622704081977836/video/1) · [Originalquelle](https://x.com/ozansihay/status/2126622704081977836) · [Zurück zur Galerie](../../README_de.md#case-88)
+[Vollständiges Video ansehen](https://x.com/ozansihay/status/2126622704081977836/video/1) · [Originalquelle](https://x.com/ozansihay/status/2126622704081977836) · [Zurück zur Galerie](../../README_de.md#case-86)
 
 - **Kategorie:** Steuerung mit Referenzen
 - **Veröffentlichendes Konto:** [@ozansihay](https://x.com/ozansihay)

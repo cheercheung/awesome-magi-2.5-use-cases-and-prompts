@@ -1,8 +1,8 @@
-<a id="case-82"></a>
+<a id="case-80"></a>
 
 # Torta de abóbora: continuidade do chantilly entre cortes
 
-[Assistir ao vídeo completo](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Fonte original](https://x.com/omidaziz/status/2126360402309328977) · [Voltar à galeria](../../README_pt.md#case-82)
+[Assistir ao vídeo completo](https://x.com/omidaziz/status/2126360402309328977/video/1) · [Fonte original](https://x.com/omidaziz/status/2126360402309328977) · [Voltar à galeria](../../README_pt.md#case-80)
 
 - **Categoria:** Comparações de modelos
 - **Conta que publicou:** [@omidaziz](https://x.com/omidaziz)

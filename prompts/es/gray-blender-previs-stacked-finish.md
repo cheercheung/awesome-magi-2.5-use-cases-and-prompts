@@ -1,8 +1,8 @@
-<a id="case-86"></a>
+<a id="case-84"></a>
 
 # Previsualización gris de Blender encima del render final
 
-[Ver el vídeo completo](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [Fuente original](https://x.com/TopviewAIhq/status/2126506725595582677) · [Volver a la galería](../../README_es.md#case-86)
+[Ver el vídeo completo](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [Fuente original](https://x.com/TopviewAIhq/status/2126506725595582677) · [Volver a la galería](../../README_es.md#case-84)
 
 - **Categoría:** Previsualización en Blender
 - **Cuenta que publicó:** [@TopviewAIhq](https://x.com/TopviewAIhq)

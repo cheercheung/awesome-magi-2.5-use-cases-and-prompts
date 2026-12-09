@@ -1,8 +1,8 @@
-<a id="case-102"></a>
+<a id="case-99"></a>
 
 # Du sable à l’or liquide avec le même prompt
 
-[Voir la vidéo complète](https://x.com/nicravesh/status/2127038018364018763/video/1) · [Source originale](https://x.com/nicravesh/status/2127038018364018763) · [Revenir à la galerie](../../README_fr.md#case-102)
+[Voir la vidéo complète](https://x.com/nicravesh/status/2127038018364018763/video/1) · [Source originale](https://x.com/nicravesh/status/2127038018364018763) · [Revenir à la galerie](../../README_fr.md#case-99)
 
 - **Catégorie:** Comparaisons de modèles
 - **Compte de publication:** [@nicravesh](https://x.com/nicravesh)

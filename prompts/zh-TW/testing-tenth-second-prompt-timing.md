@@ -1,8 +1,8 @@
-<a id="case-85"></a>
+<a id="case-83"></a>
 
 # 測試以 0.1 秒為單位的提示詞時間標註
 
-[觀看完整影片](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [查看原始來源](https://x.com/AwajiAqua/status/2126626289339773333) · [返回案例庫](../../README_zh-TW.md#case-85)
+[觀看完整影片](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [查看原始來源](https://x.com/AwajiAqua/status/2126626289339773333) · [返回案例庫](../../README_zh-TW.md#case-83)
 
 - **分類:** 運鏡與剪輯
 - **發布帳號:** [@AwajiAqua](https://x.com/AwajiAqua)

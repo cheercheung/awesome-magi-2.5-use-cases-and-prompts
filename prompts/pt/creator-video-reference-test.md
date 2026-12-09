@@ -1,8 +1,8 @@
-<a id="case-88"></a>
+<a id="case-86"></a>
 
 # Teste de um criador com vídeo de referência
 
-[Assistir ao vídeo completo](https://x.com/ozansihay/status/2126622704081977836/video/1) · [Fonte original](https://x.com/ozansihay/status/2126622704081977836) · [Voltar à galeria](../../README_pt.md#case-88)
+[Assistir ao vídeo completo](https://x.com/ozansihay/status/2126622704081977836/video/1) · [Fonte original](https://x.com/ozansihay/status/2126622704081977836) · [Voltar à galeria](../../README_pt.md#case-86)
 
 - **Categoria:** Controle com referências
 - **Conta que publicou:** [@ozansihay](https://x.com/ozansihay)

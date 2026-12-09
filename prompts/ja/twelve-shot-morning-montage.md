@@ -1,8 +1,8 @@
-<a id="case-67"></a>
+<a id="case-66"></a>
 
 # 手持ち撮影風の12カットで描く朝のひとこま
 
-[動画をすべて見る](https://x.com/john_my07/status/2125869111775461507/video/1) · [元の出典](https://x.com/john_my07/status/2125869111775461507) · [ギャラリーに戻る](../../README_ja.md#case-67)
+[動画をすべて見る](https://x.com/john_my07/status/2125869111775461507/video/1) · [元の出典](https://x.com/john_my07/status/2125869111775461507) · [ギャラリーに戻る](../../README_ja.md#case-66)
 
 - **カテゴリ:** カメラと編集
 - **投稿者:** [@john_my07](https://x.com/john_my07)

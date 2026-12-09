@@ -1,8 +1,8 @@
-<a id="case-92"></a>
+<a id="case-90"></a>
 
 # Mesafe etiketleriyle bir kovalamaca sahnesi
 
-[Videonun tamamını izle](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [Özgün kaynak](https://x.com/TopviewAIhq/status/2126525740816765041) · [Galeriye dön](../../README_tr.md#case-92)
+[Videonun tamamını izle](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [Özgün kaynak](https://x.com/TopviewAIhq/status/2126525740816765041) · [Galeriye dön](../../README_tr.md#case-90)
 
 - **Kategori:** Stil, fizik ve ses
 - **Paylaşan hesap:** [@TopviewAIhq](https://x.com/TopviewAIhq)

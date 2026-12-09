@@ -1,8 +1,8 @@
-<a id="case-68"></a>
+<a id="case-67"></a>
 
 # Blenderプリビズからフォトリアルな映像へ
 
-[動画をすべて見る](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [元の出典](https://x.com/ChillaiKalan__/status/2125966161892479140) · [ギャラリーに戻る](../../README_ja.md#case-68)
+[動画をすべて見る](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [元の出典](https://x.com/ChillaiKalan__/status/2125966161892479140) · [ギャラリーに戻る](../../README_ja.md#case-67)
 
 - **カテゴリ:** Blenderプリビズ
 - **投稿者:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

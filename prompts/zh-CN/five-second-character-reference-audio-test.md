@@ -1,8 +1,8 @@
-<a id="case-89"></a>
+<a id="case-87"></a>
 
 # 5 秒角色参考示例与声音测试
 
-[观看完整视频](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [查看原始来源](https://x.com/poruru_ai/status/2126705422396768331) · [返回案例库](../../README_zh-CN.md#case-89)
+[观看完整视频](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [查看原始来源](https://x.com/poruru_ai/status/2126705422396768331) · [返回案例库](../../README_zh-CN.md#case-87)
 
 - **分类:** 参考控制
 - **发布账号:** [@poruru_ai](https://x.com/poruru_ai)

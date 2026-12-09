@@ -1,8 +1,8 @@
-<a id="case-75"></a>
+<a id="case-73"></a>
 
 # Vlog con cámara fija: un gato en un tranvía de Lisboa
 
-[Ver el vídeo completo](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Fuente original](https://x.com/doctorwasif/status/2126304231179309362) · [Volver a la galería](../../README_es.md#case-75)
+[Ver el vídeo completo](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [Fuente original](https://x.com/doctorwasif/status/2126304231179309362) · [Volver a la galería](../../README_es.md#case-73)
 
 - **Categoría:** Cámara y edición
 - **Cuenta que publicó:** [@doctorwasif](https://x.com/doctorwasif)

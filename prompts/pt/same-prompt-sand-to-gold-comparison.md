@@ -1,8 +1,8 @@
-<a id="case-102"></a>
+<a id="case-99"></a>
 
 # De areia a ouro líquido com o mesmo prompt
 
-[Assistir ao vídeo completo](https://x.com/nicravesh/status/2127038018364018763/video/1) · [Fonte original](https://x.com/nicravesh/status/2127038018364018763) · [Voltar à galeria](../../README_pt.md#case-102)
+[Assistir ao vídeo completo](https://x.com/nicravesh/status/2127038018364018763/video/1) · [Fonte original](https://x.com/nicravesh/status/2127038018364018763) · [Voltar à galeria](../../README_pt.md#case-99)
 
 - **Categoria:** Comparações de modelos
 - **Conta que publicou:** [@nicravesh](https://x.com/nicravesh)

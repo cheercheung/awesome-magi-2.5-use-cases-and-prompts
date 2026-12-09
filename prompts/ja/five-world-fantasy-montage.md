@@ -1,8 +1,8 @@
-<a id="case-95"></a>
+<a id="case-93"></a>
 
 # 5つの世界をつなぐファンタジー映像
 
-[動画をすべて見る](https://x.com/xIrissy/status/2127157222350479774/video/1) · [元の出典](https://x.com/xIrissy/status/2127157222350479774) · [ギャラリーに戻る](../../README_ja.md#case-95)
+[動画をすべて見る](https://x.com/xIrissy/status/2127157222350479774/video/1) · [元の出典](https://x.com/xIrissy/status/2127157222350479774) · [ギャラリーに戻る](../../README_ja.md#case-93)
 
 - **カテゴリ:** 物語とキャラクター
 - **投稿者:** [@xIrissy](https://x.com/xIrissy)

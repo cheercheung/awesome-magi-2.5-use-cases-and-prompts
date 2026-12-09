@@ -1,8 +1,8 @@
-<a id="case-77"></a>
+<a id="case-75"></a>
 
 # Demo zu Wetter, Beleuchtung und Austausch von Objekten und Figuren
 
-[Vollständiges Video ansehen](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [Originalquelle](https://x.com/YouArtStudio/status/2126333267938799904) · [Zurück zur Galerie](../../README_de.md#case-77)
+[Vollständiges Video ansehen](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [Originalquelle](https://x.com/YouArtStudio/status/2126333267938799904) · [Zurück zur Galerie](../../README_de.md#case-75)
 
 - **Kategorie:** Stil, Physik und Ton
 - **Veröffentlichendes Konto:** [@YouArtStudio](https://x.com/YouArtStudio)

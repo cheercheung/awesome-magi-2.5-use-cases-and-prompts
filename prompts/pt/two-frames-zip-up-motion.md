@@ -1,8 +1,8 @@
-<a id="case-69"></a>
+<a id="case-68"></a>
 
 # Animação de um zíper entre dois quadros
 
-[Assistir ao vídeo completo](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Fonte original](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Voltar à galeria](../../README_pt.md#case-69)
+[Assistir ao vídeo completo](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Fonte original](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Voltar à galeria](../../README_pt.md#case-68)
 
 - **Categoria:** Controle com referências
 - **Conta que publicou:** [@CHAO2U_AI](https://x.com/CHAO2U_AI)

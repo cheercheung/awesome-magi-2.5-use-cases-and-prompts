@@ -1,8 +1,8 @@
-<a id="case-80"></a>
+<a id="case-78"></a>
 
 # 같은 프롬프트와 레퍼런스로 비교한 세 장면
 
-[전체 영상 보기](https://x.com/SOUTSULab/status/2126226524164575694/video/1) · [원문 보기](https://x.com/SOUTSULab/status/2126226524164575694) · [갤러리로 돌아가기](../../README_ko.md#case-80)
+[전체 영상 보기](https://x.com/SOUTSULab/status/2126226524164575694/video/1) · [원문 보기](https://x.com/SOUTSULab/status/2126226524164575694) · [갤러리로 돌아가기](../../README_ko.md#case-78)
 
 - **분류:** 모델 비교
 - **게시 계정:** [@SOUTSULab](https://x.com/SOUTSULab)

@@ -1,8 +1,8 @@
-<a id="case-77"></a>
+<a id="case-75"></a>
 
 # Weather, lighting and subject replacement showcase
 
-[Watch full video](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [Original source](https://x.com/YouArtStudio/status/2126333267938799904) · [Back to gallery](../README.md#case-77)
+[Watch full video](https://x.com/YouArtStudio/status/2126333267938799904/video/1) · [Original source](https://x.com/YouArtStudio/status/2126333267938799904) · [Back to gallery](../README.md#case-75)
 
 - **Category:** Style, Physics and Audio
 - **Posting account:** [@YouArtStudio](https://x.com/YouArtStudio)

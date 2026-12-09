@@ -1,8 +1,8 @@
-<a id="case-83"></a>
+<a id="case-81"></a>
 
 # Bowlingkugel im Weltraum: Vergleich mit demselben Prompt
 
-[Vollständiges Video ansehen](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Originalquelle](https://x.com/YouArtStudio/status/2126362797646757983) · [Zurück zur Galerie](../../README_de.md#case-83)
+[Vollständiges Video ansehen](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Originalquelle](https://x.com/YouArtStudio/status/2126362797646757983) · [Zurück zur Galerie](../../README_de.md#case-81)
 
 - **Kategorie:** Modellvergleiche
 - **Veröffentlichendes Konto:** [@YouArtStudio](https://x.com/YouArtStudio)

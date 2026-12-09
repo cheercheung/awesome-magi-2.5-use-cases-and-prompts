@@ -1,8 +1,8 @@
-<a id="case-86"></a>
+<a id="case-84"></a>
 
 # Üstte gri Blender ön görselleştirmesi, altta bitmiş sahne
 
-[Videonun tamamını izle](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [Özgün kaynak](https://x.com/TopviewAIhq/status/2126506725595582677) · [Galeriye dön](../../README_tr.md#case-86)
+[Videonun tamamını izle](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [Özgün kaynak](https://x.com/TopviewAIhq/status/2126506725595582677) · [Galeriye dön](../../README_tr.md#case-84)
 
 - **Kategori:** Blender ön görselleştirmesi
 - **Paylaşan hesap:** [@TopviewAIhq](https://x.com/TopviewAIhq)

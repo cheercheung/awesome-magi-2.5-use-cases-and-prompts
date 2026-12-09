@@ -1,8 +1,8 @@
-<a id="case-64"></a>
+<a id="case-63"></a>
 
 # 15-second fine-dining commercial
 
-[Watch full video](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Original source](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Back to gallery](../README.md#case-64)
+[Watch full video](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Original source](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Back to gallery](../README.md#case-63)
 
 - **Category:** Ads and Commerce
 - **Posting account:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

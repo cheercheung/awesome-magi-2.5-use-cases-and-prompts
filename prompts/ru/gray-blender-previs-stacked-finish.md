@@ -1,8 +1,8 @@
-<a id="case-86"></a>
+<a id="case-84"></a>
 
 # Серый превиз Blender над готовой сценой
 
-[Смотреть полное видео](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [Оригинальный источник](https://x.com/TopviewAIhq/status/2126506725595582677) · [Вернуться в галерею](../../README_ru.md#case-86)
+[Смотреть полное видео](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [Оригинальный источник](https://x.com/TopviewAIhq/status/2126506725595582677) · [Вернуться в галерею](../../README_ru.md#case-84)
 
 - **Категория:** Превиз в Blender
 - **Аккаунт публикации:** [@TopviewAIhq](https://x.com/TopviewAIhq)

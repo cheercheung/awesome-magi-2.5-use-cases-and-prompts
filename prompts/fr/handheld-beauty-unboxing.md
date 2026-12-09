@@ -1,8 +1,8 @@
-<a id="case-65"></a>
+<a id="case-64"></a>
 
 # Déballage de cosmétiques, caméra à la main
 
-[Voir la vidéo complète](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [Source originale](https://x.com/doctorwasif/status/2125939559322247263) · [Revenir à la galerie](../../README_fr.md#case-65)
+[Voir la vidéo complète](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [Source originale](https://x.com/doctorwasif/status/2125939559322247263) · [Revenir à la galerie](../../README_fr.md#case-64)
 
 - **Catégorie:** Publicité et commerce
 - **Compte de publication:** [@doctorwasif](https://x.com/doctorwasif)

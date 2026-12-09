@@ -1,8 +1,8 @@
-<a id="case-68"></a>
+<a id="case-67"></a>
 
 # От превиза в Blender к фотореалистичному видео
 
-[Смотреть полное видео](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [Оригинальный источник](https://x.com/ChillaiKalan__/status/2125966161892479140) · [Вернуться в галерею](../../README_ru.md#case-68)
+[Смотреть полное видео](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [Оригинальный источник](https://x.com/ChillaiKalan__/status/2125966161892479140) · [Вернуться в галерею](../../README_ru.md#case-67)
 
 - **Категория:** Превиз в Blender
 - **Аккаунт публикации:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

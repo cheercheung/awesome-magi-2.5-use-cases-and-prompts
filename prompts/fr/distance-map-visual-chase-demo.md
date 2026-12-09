@@ -1,8 +1,8 @@
-<a id="case-92"></a>
+<a id="case-90"></a>
 
 # Une poursuite avec des repères de distance
 
-[Voir la vidéo complète](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [Source originale](https://x.com/TopviewAIhq/status/2126525740816765041) · [Revenir à la galerie](../../README_fr.md#case-92)
+[Voir la vidéo complète](https://x.com/TopviewAIhq/status/2126525740816765041/video/1) · [Source originale](https://x.com/TopviewAIhq/status/2126525740816765041) · [Revenir à la galerie](../../README_fr.md#case-90)
 
 - **Catégorie:** Style, physique et audio
 - **Compte de publication:** [@TopviewAIhq](https://x.com/TopviewAIhq)

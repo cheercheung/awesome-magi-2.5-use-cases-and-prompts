@@ -1,8 +1,8 @@
-<a id="case-102"></a>
+<a id="case-99"></a>
 
 # 砂が溶けた金に変わる表現を同じプロンプトで比較
 
-[動画をすべて見る](https://x.com/nicravesh/status/2127038018364018763/video/1) · [元の出典](https://x.com/nicravesh/status/2127038018364018763) · [ギャラリーに戻る](../../README_ja.md#case-102)
+[動画をすべて見る](https://x.com/nicravesh/status/2127038018364018763/video/1) · [元の出典](https://x.com/nicravesh/status/2127038018364018763) · [ギャラリーに戻る](../../README_ja.md#case-99)
 
 - **カテゴリ:** モデル比較
 - **投稿者:** [@nicravesh](https://x.com/nicravesh)

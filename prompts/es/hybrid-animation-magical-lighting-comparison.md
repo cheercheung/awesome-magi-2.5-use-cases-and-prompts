@@ -1,8 +1,8 @@
-<a id="case-103"></a>
+<a id="case-100"></a>
 
 # Comparación de iluminación mágica en una animación que combina 2D y 3D
 
-[Ver el vídeo completo](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [Fuente original](https://x.com/AIllusionC/status/2127156479337869616) · [Volver a la galería](../../README_es.md#case-103)
+[Ver el vídeo completo](https://x.com/AIllusionC/status/2127156479337869616/video/1) · [Fuente original](https://x.com/AIllusionC/status/2127156479337869616) · [Volver a la galería](../../README_es.md#case-100)
 
 - **Categoría:** Comparaciones de modelos
 - **Cuenta que publicó:** [@AIllusionC](https://x.com/AIllusionC)

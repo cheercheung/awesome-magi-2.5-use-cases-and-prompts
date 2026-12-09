@@ -1,8 +1,8 @@
-<a id="case-100"></a>
+<a id="case-97"></a>
 
 # 同じ顔で表現する2つの感情
 
-[動画をすべて見る](https://x.com/Miatech0/status/2126993752158081154/video/1) · [元の出典](https://x.com/Miatech0/status/2126993752158081154) · [ギャラリーに戻る](../../README_ja.md#case-100)
+[動画をすべて見る](https://x.com/Miatech0/status/2126993752158081154/video/1) · [元の出典](https://x.com/Miatech0/status/2126993752158081154) · [ギャラリーに戻る](../../README_ja.md#case-97)
 
 - **カテゴリ:** スタイル・物理・音声
 - **投稿者:** [@Miatech0](https://x.com/Miatech0)

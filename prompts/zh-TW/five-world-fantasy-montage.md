@@ -1,8 +1,8 @@
-<a id="case-95"></a>
+<a id="case-93"></a>
 
 # 串起五個世界的奇幻蒙太奇
 
-[觀看完整影片](https://x.com/xIrissy/status/2127157222350479774/video/1) · [查看原始來源](https://x.com/xIrissy/status/2127157222350479774) · [返回案例庫](../../README_zh-TW.md#case-95)
+[觀看完整影片](https://x.com/xIrissy/status/2127157222350479774/video/1) · [查看原始來源](https://x.com/xIrissy/status/2127157222350479774) · [返回案例庫](../../README_zh-TW.md#case-93)
 
 - **分類:** 敘事與人物
 - **發布帳號:** [@xIrissy](https://x.com/xIrissy)

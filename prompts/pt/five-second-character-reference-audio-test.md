@@ -1,8 +1,8 @@
-<a id="case-89"></a>
+<a id="case-87"></a>
 
 # Referências de personagem de cinco segundos e um teste de áudio
 
-[Assistir ao vídeo completo](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [Fonte original](https://x.com/poruru_ai/status/2126705422396768331) · [Voltar à galeria](../../README_pt.md#case-89)
+[Assistir ao vídeo completo](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [Fonte original](https://x.com/poruru_ai/status/2126705422396768331) · [Voltar à galeria](../../README_pt.md#case-87)
 
 - **Categoria:** Controle com referências
 - **Conta que publicou:** [@poruru_ai](https://x.com/poruru_ai)

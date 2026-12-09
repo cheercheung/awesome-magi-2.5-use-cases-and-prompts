@@ -1,8 +1,8 @@
-<a id="case-100"></a>
+<a id="case-97"></a>
 
 # Um rosto com duas emoções
 
-[Assistir ao vídeo completo](https://x.com/Miatech0/status/2126993752158081154/video/1) · [Fonte original](https://x.com/Miatech0/status/2126993752158081154) · [Voltar à galeria](../../README_pt.md#case-100)
+[Assistir ao vídeo completo](https://x.com/Miatech0/status/2126993752158081154/video/1) · [Fonte original](https://x.com/Miatech0/status/2126993752158081154) · [Voltar à galeria](../../README_pt.md#case-97)
 
 - **Categoria:** Estilo, física e áudio
 - **Conta que publicou:** [@Miatech0](https://x.com/Miatech0)

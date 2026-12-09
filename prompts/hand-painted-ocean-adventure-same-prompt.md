@@ -1,8 +1,8 @@
-<a id="case-93"></a>
+<a id="case-91"></a>
 
 # A hand-painted ocean adventure with the same prompt
 
-[Watch full video](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [Original source](https://x.com/saniaspeaks_/status/2126543884130148365) · [Back to gallery](../README.md#case-93)
+[Watch full video](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [Original source](https://x.com/saniaspeaks_/status/2126543884130148365) · [Back to gallery](../README.md#case-91)
 
 - **Category:** Model Comparisons
 - **Posting account:** [@saniaspeaks_](https://x.com/saniaspeaks_)

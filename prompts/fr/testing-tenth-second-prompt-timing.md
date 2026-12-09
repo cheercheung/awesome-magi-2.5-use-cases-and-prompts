@@ -1,8 +1,8 @@
-<a id="case-85"></a>
+<a id="case-83"></a>
 
 # Essai de minutage du prompt au dixième de seconde
 
-[Voir la vidéo complète](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Source originale](https://x.com/AwajiAqua/status/2126626289339773333) · [Revenir à la galerie](../../README_fr.md#case-85)
+[Voir la vidéo complète](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Source originale](https://x.com/AwajiAqua/status/2126626289339773333) · [Revenir à la galerie](../../README_fr.md#case-83)
 
 - **Catégorie:** Caméra et montage
 - **Compte de publication:** [@AwajiAqua](https://x.com/AwajiAqua)

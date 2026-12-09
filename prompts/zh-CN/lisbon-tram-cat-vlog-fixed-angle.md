@@ -1,8 +1,8 @@
-<a id="case-75"></a>
+<a id="case-73"></a>
 
 # 固定机位下的里斯本电车 Vlog：猫咪出游
 
-[观看完整视频](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [查看原始来源](https://x.com/doctorwasif/status/2126304231179309362) · [返回案例库](../../README_zh-CN.md#case-75)
+[观看完整视频](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [查看原始来源](https://x.com/doctorwasif/status/2126304231179309362) · [返回案例库](../../README_zh-CN.md#case-73)
 
 - **分类:** 运镜与编辑
 - **发布账号:** [@doctorwasif](https://x.com/doctorwasif)

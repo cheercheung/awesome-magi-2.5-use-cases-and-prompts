@@ -1,8 +1,8 @@
-<a id="case-61"></a>
+<a id="case-60"></a>
 
 # Ağaç ev ve kamera reklamlarında iki model
 
-[Videonun tamamını izle](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [Özgün kaynak](https://x.com/maxxmalist/status/2125342186514301268) · [Galeriye dön](../../README_tr.md#case-61)
+[Videonun tamamını izle](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [Özgün kaynak](https://x.com/maxxmalist/status/2125342186514301268) · [Galeriye dön](../../README_tr.md#case-60)
 
 - **Kategori:** Model karşılaştırmaları
 - **Paylaşan hesap:** [@maxxmalist](https://x.com/maxxmalist)

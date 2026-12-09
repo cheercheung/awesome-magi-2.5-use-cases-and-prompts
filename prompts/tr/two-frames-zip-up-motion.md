@@ -1,8 +1,8 @@
-<a id="case-69"></a>
+<a id="case-68"></a>
 
 # İki kare arasında fermuar çekme animasyonu
 
-[Videonun tamamını izle](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Özgün kaynak](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Galeriye dön](../../README_tr.md#case-69)
+[Videonun tamamını izle](https://x.com/CHAO2U_AI/status/2125807969493479562/video/1) · [Özgün kaynak](https://x.com/CHAO2U_AI/status/2125807969493479562) · [Galeriye dön](../../README_tr.md#case-68)
 
 - **Kategori:** Referansla kontrol
 - **Paylaşan hesap:** [@CHAO2U_AI](https://x.com/CHAO2U_AI)

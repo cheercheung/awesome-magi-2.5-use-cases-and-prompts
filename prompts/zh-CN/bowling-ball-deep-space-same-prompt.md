@@ -1,8 +1,8 @@
-<a id="case-83"></a>
+<a id="case-81"></a>
 
 # 保龄球滚入深空：用相同提示词对比
 
-[观看完整视频](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [查看原始来源](https://x.com/YouArtStudio/status/2126362797646757983) · [返回案例库](../../README_zh-CN.md#case-83)
+[观看完整视频](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [查看原始来源](https://x.com/YouArtStudio/status/2126362797646757983) · [返回案例库](../../README_zh-CN.md#case-81)
 
 - **分类:** 模型对比
 - **发布账号:** [@YouArtStudio](https://x.com/YouArtStudio)

@@ -1,8 +1,8 @@
-<a id="case-76"></a>
+<a id="case-74"></a>
 
 # EVERYDAY LIGHT: a music video cut to the lyrics
 
-[Watch full video](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Original source](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Back to gallery](../README.md#case-76)
+[Watch full video](https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1) · [Original source](https://x.com/PUNPUNinuhime/status/2126282406110056837) · [Back to gallery](../README.md#case-74)
 
 - **Category:** Style, Physics and Audio
 - **Posting account:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

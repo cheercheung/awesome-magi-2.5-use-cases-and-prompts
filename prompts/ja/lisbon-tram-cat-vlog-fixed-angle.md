@@ -1,8 +1,8 @@
-<a id="case-75"></a>
+<a id="case-73"></a>
 
 # 固定カメラで描く猫とリスボンの路面電車Vlog
 
-[動画をすべて見る](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [元の出典](https://x.com/doctorwasif/status/2126304231179309362) · [ギャラリーに戻る](../../README_ja.md#case-75)
+[動画をすべて見る](https://x.com/doctorwasif/status/2126304231179309362/video/1) · [元の出典](https://x.com/doctorwasif/status/2126304231179309362) · [ギャラリーに戻る](../../README_ja.md#case-73)
 
 - **カテゴリ:** カメラと編集
 - **投稿者:** [@doctorwasif](https://x.com/doctorwasif)

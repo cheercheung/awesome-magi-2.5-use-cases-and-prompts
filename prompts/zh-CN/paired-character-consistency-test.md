@@ -1,8 +1,8 @@
-<a id="case-73"></a>
+<a id="case-72"></a>
 
 # 两段 10 秒视频对比角色一致性
 
-[观看完整视频](https://x.com/mirali6is/status/2125866071609795068/video/1) · [查看原始来源](https://x.com/mirali6is/status/2125866071609795068) · [返回案例库](../../README_zh-CN.md#case-73)
+[观看完整视频](https://x.com/mirali6is/status/2125866071609795068/video/1) · [查看原始来源](https://x.com/mirali6is/status/2125866071609795068) · [返回案例库](../../README_zh-CN.md#case-72)
 
 - **分类:** 模型对比
 - **发布账号:** [@mirali6is](https://x.com/mirali6is)

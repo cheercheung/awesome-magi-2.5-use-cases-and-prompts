@@ -1,8 +1,8 @@
-<a id="case-65"></a>
+<a id="case-64"></a>
 
 # 手持拍摄风格的美妆开箱
 
-[观看完整视频](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [查看原始来源](https://x.com/doctorwasif/status/2125939559322247263) · [返回案例库](../../README_zh-CN.md#case-65)
+[观看完整视频](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [查看原始来源](https://x.com/doctorwasif/status/2125939559322247263) · [返回案例库](../../README_zh-CN.md#case-64)
 
 - **分类:** 广告与电商
 - **发布账号:** [@doctorwasif](https://x.com/doctorwasif)

@@ -1,8 +1,8 @@
-<a id="case-94"></a>
+<a id="case-92"></a>
 
 # Nunday Brew sur la planète Mars
 
-[Voir la vidéo complète](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [Source originale](https://x.com/AstroAatif/status/2127037132233441345) · [Revenir à la galerie](../../README_fr.md#case-94)
+[Voir la vidéo complète](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [Source originale](https://x.com/AstroAatif/status/2127037132233441345) · [Revenir à la galerie](../../README_fr.md#case-92)
 
 - **Catégorie:** Récits et personnages
 - **Compte de publication:** [@AstroAatif](https://x.com/AstroAatif)

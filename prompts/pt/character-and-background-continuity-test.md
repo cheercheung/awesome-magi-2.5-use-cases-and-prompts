@@ -1,8 +1,8 @@
-<a id="case-78"></a>
+<a id="case-76"></a>
 
 # Teste de continuidade de personagem e cenário
 
-[Assistir ao vídeo completo](https://x.com/CuiMao/status/2126240580846109138/video/1) · [Fonte original](https://x.com/CuiMao/status/2126240580846109138) · [Voltar à galeria](../../README_pt.md#case-78)
+[Assistir ao vídeo completo](https://x.com/CuiMao/status/2126240580846109138/video/1) · [Fonte original](https://x.com/CuiMao/status/2126240580846109138) · [Voltar à galeria](../../README_pt.md#case-76)
 
 - **Categoria:** Controle com referências
 - **Conta que publicou:** [@CuiMao](https://x.com/CuiMao)

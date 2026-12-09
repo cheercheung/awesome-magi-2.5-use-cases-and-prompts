@@ -1,8 +1,8 @@
-<a id="case-64"></a>
+<a id="case-63"></a>
 
 # 高級料理の15秒広告
 
-[動画をすべて見る](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [元の出典](https://x.com/ChillaiKalan__/status/2125853960187888050) · [ギャラリーに戻る](../../README_ja.md#case-64)
+[動画をすべて見る](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [元の出典](https://x.com/ChillaiKalan__/status/2125853960187888050) · [ギャラリーに戻る](../../README_ja.md#case-63)
 
 - **カテゴリ:** 広告・コマース
 - **投稿者:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

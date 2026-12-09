@@ -1,8 +1,8 @@
-<a id="case-89"></a>
+<a id="case-87"></a>
 
 # 5 秒角色參考範例與音訊測試
 
-[觀看完整影片](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [查看原始來源](https://x.com/poruru_ai/status/2126705422396768331) · [返回案例庫](../../README_zh-TW.md#case-89)
+[觀看完整影片](https://x.com/poruru_ai/status/2126705422396768331/video/1) · [查看原始來源](https://x.com/poruru_ai/status/2126705422396768331) · [返回案例庫](../../README_zh-TW.md#case-87)
 
 - **分類:** 參考素材控制
 - **發布帳號:** [@poruru_ai](https://x.com/poruru_ai)

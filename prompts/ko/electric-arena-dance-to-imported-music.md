@@ -1,8 +1,8 @@
-<a id="case-101"></a>
+<a id="case-98"></a>
 
 # 가져온 음원에 맞춰 춤추는 The Electric Arena
 
-[전체 영상 보기](https://x.com/Vanina____/status/2126983653582320111/video/1) · [원문 보기](https://x.com/Vanina____/status/2126983653582320111) · [갤러리로 돌아가기](../../README_ko.md#case-101)
+[전체 영상 보기](https://x.com/Vanina____/status/2126983653582320111/video/1) · [원문 보기](https://x.com/Vanina____/status/2126983653582320111) · [갤러리로 돌아가기](../../README_ko.md#case-98)
 
 - **분류:** 스타일·물리·오디오
 - **게시 계정:** [@Vanina____](https://x.com/Vanina____)

@@ -1,8 +1,8 @@
-<a id="case-78"></a>
+<a id="case-76"></a>
 
 # Prueba de continuidad de personaje y fondo
 
-[Ver el vídeo completo](https://x.com/CuiMao/status/2126240580846109138/video/1) · [Fuente original](https://x.com/CuiMao/status/2126240580846109138) · [Volver a la galería](../../README_es.md#case-78)
+[Ver el vídeo completo](https://x.com/CuiMao/status/2126240580846109138/video/1) · [Fuente original](https://x.com/CuiMao/status/2126240580846109138) · [Volver a la galería](../../README_es.md#case-76)
 
 - **Categoría:** Control con referencias
 - **Cuenta que publicó:** [@CuiMao](https://x.com/CuiMao)

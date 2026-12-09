@@ -1,8 +1,8 @@
-<a id="case-82"></a>
+<a id="case-80"></a>
 
 # 南瓜派測試：切換鏡頭後打發鮮奶油是否一致
 
-[觀看完整影片](https://x.com/omidaziz/status/2126360402309328977/video/1) · [查看原始來源](https://x.com/omidaziz/status/2126360402309328977) · [返回案例庫](../../README_zh-TW.md#case-82)
+[觀看完整影片](https://x.com/omidaziz/status/2126360402309328977/video/1) · [查看原始來源](https://x.com/omidaziz/status/2126360402309328977) · [返回案例庫](../../README_zh-TW.md#case-80)
 
 - **分類:** 模型比較
 - **發布帳號:** [@omidaziz](https://x.com/omidaziz)

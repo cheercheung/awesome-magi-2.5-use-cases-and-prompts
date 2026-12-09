@@ -1,8 +1,8 @@
-<a id="case-86"></a>
+<a id="case-84"></a>
 
 # Blenderのグレーのプリビズと完成映像を上下で比較
 
-[動画をすべて見る](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [元の出典](https://x.com/TopviewAIhq/status/2126506725595582677) · [ギャラリーに戻る](../../README_ja.md#case-86)
+[動画をすべて見る](https://x.com/TopviewAIhq/status/2126506725595582677/video/1) · [元の出典](https://x.com/TopviewAIhq/status/2126506725595582677) · [ギャラリーに戻る](../../README_ja.md#case-84)
 
 - **カテゴリ:** Blenderプリビズ
 - **投稿者:** [@TopviewAIhq](https://x.com/TopviewAIhq)

@@ -1,8 +1,8 @@
-<a id="case-64"></a>
+<a id="case-63"></a>
 
 # Comercial de alta gastronomia em 15 segundos
 
-[Assistir ao vídeo completo](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Fonte original](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Voltar à galeria](../../README_pt.md#case-64)
+[Assistir ao vídeo completo](https://x.com/ChillaiKalan__/status/2125853960187888050/video/1) · [Fonte original](https://x.com/ChillaiKalan__/status/2125853960187888050) · [Voltar à galeria](../../README_pt.md#case-63)
 
 - **Categoria:** Publicidade e comércio
 - **Conta que publicou:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

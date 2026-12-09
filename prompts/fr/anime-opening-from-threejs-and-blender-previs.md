@@ -1,8 +1,8 @@
-<a id="case-97"></a>
+<a id="case-95"></a>
 
 # Générique d’anime prévisualisé avec Three.js et Blender
 
-[Voir la vidéo complète](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [Source originale](https://x.com/MiraMusic_AI/status/2126907369246642185) · [Revenir à la galerie](../../README_fr.md#case-97)
+[Voir la vidéo complète](https://x.com/MiraMusic_AI/status/2126907369246642185/video/1) · [Source originale](https://x.com/MiraMusic_AI/status/2126907369246642185) · [Revenir à la galerie](../../README_fr.md#case-95)
 
 - **Catégorie:** Prévisualisation Blender
 - **Compte de publication:** [@MiraMusic_AI](https://x.com/MiraMusic_AI)

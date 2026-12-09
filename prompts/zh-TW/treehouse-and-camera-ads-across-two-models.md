@@ -1,8 +1,8 @@
-<a id="case-61"></a>
+<a id="case-60"></a>
 
 # 樹屋、蹦床與相機的雙模型廣告對照
 
-[觀看完整影片](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [查看原始來源](https://x.com/maxxmalist/status/2125342186514301268) · [返回案例庫](../../README_zh-TW.md#case-61)
+[觀看完整影片](https://x.com/maxxmalist/status/2125342186514301268/video/1) · [查看原始來源](https://x.com/maxxmalist/status/2125342186514301268) · [返回案例庫](../../README_zh-TW.md#case-60)
 
 - **分類:** 模型比較
 - **發布帳號:** [@maxxmalist](https://x.com/maxxmalist)

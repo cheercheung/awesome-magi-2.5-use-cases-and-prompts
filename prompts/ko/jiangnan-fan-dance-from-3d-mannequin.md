@@ -1,8 +1,8 @@
-<a id="case-87"></a>
+<a id="case-85"></a>
 
 # 3D 마네킹에서 중국 장난의 부채춤 장면으로
 
-[전체 영상 보기](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [원문 보기](https://x.com/sexinfochina/status/2126530927916720365) · [갤러리로 돌아가기](../../README_ko.md#case-87)
+[전체 영상 보기](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [원문 보기](https://x.com/sexinfochina/status/2126530927916720365) · [갤러리로 돌아가기](../../README_ko.md#case-85)
 
 - **분류:** 참조 제어
 - **게시 계정:** [@sexinfochina](https://x.com/sexinfochina)

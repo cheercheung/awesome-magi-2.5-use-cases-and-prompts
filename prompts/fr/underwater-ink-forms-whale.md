@@ -1,8 +1,8 @@
-<a id="case-72"></a>
+<a id="case-71"></a>
 
 # Sous l’eau, l’encre prend la forme d’une baleine
 
-[Voir la vidéo complète](https://x.com/PUNPUNinuhime/status/2125911190325064002/video/1) · [Source originale](https://x.com/PUNPUNinuhime/status/2125911190325064002) · [Revenir à la galerie](../../README_fr.md#case-72)
+[Voir la vidéo complète](https://x.com/PUNPUNinuhime/status/2125911190325064002/video/1) · [Source originale](https://x.com/PUNPUNinuhime/status/2125911190325064002) · [Revenir à la galerie](../../README_fr.md#case-71)
 
 - **Catégorie:** Style, physique et audio
 - **Compte de publication:** [@PUNPUNinuhime](https://x.com/PUNPUNinuhime)

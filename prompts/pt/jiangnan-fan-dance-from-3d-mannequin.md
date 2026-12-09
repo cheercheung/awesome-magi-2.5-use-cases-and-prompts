@@ -1,8 +1,8 @@
-<a id="case-87"></a>
+<a id="case-85"></a>
 
 # De um manequim 3D a uma dança com leque em Jiangnan
 
-[Assistir ao vídeo completo](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [Fonte original](https://x.com/sexinfochina/status/2126530927916720365) · [Voltar à galeria](../../README_pt.md#case-87)
+[Assistir ao vídeo completo](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [Fonte original](https://x.com/sexinfochina/status/2126530927916720365) · [Voltar à galeria](../../README_pt.md#case-85)
 
 - **Categoria:** Controle com referências
 - **Conta que publicou:** [@sexinfochina](https://x.com/sexinfochina)

@@ -1,8 +1,8 @@
-<a id="case-91"></a>
+<a id="case-89"></a>
 
 # 花式滑冰影片的表情與動作測試
 
-[觀看完整影片](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [查看原始來源](https://x.com/02Mituki12/status/2126512152412668197) · [返回案例庫](../../README_zh-TW.md#case-91)
+[觀看完整影片](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [查看原始來源](https://x.com/02Mituki12/status/2126512152412668197) · [返回案例庫](../../README_zh-TW.md#case-89)
 
 - **分類:** 風格、物理與聲音
 - **發布帳號:** [@02Mituki12](https://x.com/02Mituki12)

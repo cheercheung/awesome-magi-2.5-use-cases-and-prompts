@@ -1,8 +1,8 @@
-<a id="case-85"></a>
+<a id="case-83"></a>
 
 # Prueba de tiempos en décimas de segundo en el prompt
 
-[Ver el vídeo completo](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Fuente original](https://x.com/AwajiAqua/status/2126626289339773333) · [Volver a la galería](../../README_es.md#case-85)
+[Ver el vídeo completo](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Fuente original](https://x.com/AwajiAqua/status/2126626289339773333) · [Volver a la galería](../../README_es.md#case-83)
 
 - **Categoría:** Cámara y edición
 - **Cuenta que publicó:** [@AwajiAqua](https://x.com/AwajiAqua)

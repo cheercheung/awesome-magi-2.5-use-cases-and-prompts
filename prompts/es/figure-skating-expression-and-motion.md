@@ -1,8 +1,8 @@
-<a id="case-91"></a>
+<a id="case-89"></a>
 
 # Prueba de expresión y movimiento con patinaje artístico
 
-[Ver el vídeo completo](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [Fuente original](https://x.com/02Mituki12/status/2126512152412668197) · [Volver a la galería](../../README_es.md#case-91)
+[Ver el vídeo completo](https://x.com/02Mituki12/status/2126512152412668197/video/1) · [Fuente original](https://x.com/02Mituki12/status/2126512152412668197) · [Volver a la galería](../../README_es.md#case-89)
 
 - **Categoría:** Estilo, física y audio
 - **Cuenta que publicó:** [@02Mituki12](https://x.com/02Mituki12)

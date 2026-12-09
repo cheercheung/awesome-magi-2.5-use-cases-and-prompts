@@ -1,8 +1,8 @@
-<a id="case-93"></a>
+<a id="case-91"></a>
 
 # 동일 프롬프트로 만든 손그림풍 바다 모험
 
-[전체 영상 보기](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [원문 보기](https://x.com/saniaspeaks_/status/2126543884130148365) · [갤러리로 돌아가기](../../README_ko.md#case-93)
+[전체 영상 보기](https://x.com/saniaspeaks_/status/2126543884130148365/video/1) · [원문 보기](https://x.com/saniaspeaks_/status/2126543884130148365) · [갤러리로 돌아가기](../../README_ko.md#case-91)
 
 - **분류:** 모델 비교
 - **게시 계정:** [@saniaspeaks_](https://x.com/saniaspeaks_)

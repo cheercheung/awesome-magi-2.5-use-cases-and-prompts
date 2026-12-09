@@ -1,8 +1,8 @@
-<a id="case-71"></a>
+<a id="case-70"></a>
 
 # Тесты стилевых референсов при преобразовании видео
 
-[Смотреть полное видео](https://x.com/craftcapitallab/status/2125960322506973414/video/1) · [Оригинальный источник](https://x.com/craftcapitallab/status/2125960322506973414) · [Вернуться в галерею](../../README_ru.md#case-71)
+[Смотреть полное видео](https://x.com/craftcapitallab/status/2125960322506973414/video/1) · [Оригинальный источник](https://x.com/craftcapitallab/status/2125960322506973414) · [Вернуться в галерею](../../README_ru.md#case-70)
 
 - **Категория:** Управление с референсами
 - **Аккаунт публикации:** [@craftcapitallab](https://x.com/craftcapitallab)

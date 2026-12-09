@@ -1,8 +1,8 @@
-<a id="case-96"></a>
+<a id="case-94"></a>
 
 # Humor seco con un paraguas en Londres
 
-[Ver el vídeo completo](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [Fuente original](https://x.com/meng_dagg695/status/2126931669081112858) · [Volver a la galería](../../README_es.md#case-96)
+[Ver el vídeo completo](https://x.com/meng_dagg695/status/2126931669081112858/video/1) · [Fuente original](https://x.com/meng_dagg695/status/2126931669081112858) · [Volver a la galería](../../README_es.md#case-94)
 
 - **Categoría:** Cámara y edición
 - **Cuenta que publicó:** [@meng_dagg695](https://x.com/meng_dagg695)

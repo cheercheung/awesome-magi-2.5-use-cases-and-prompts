@@ -1,8 +1,8 @@
-<a id="case-87"></a>
+<a id="case-85"></a>
 
 # From a 3D mannequin to a fan dance in Jiangnan
 
-[Watch full video](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [Original source](https://x.com/sexinfochina/status/2126530927916720365) · [Back to gallery](../README.md#case-87)
+[Watch full video](https://x.com/sexinfochina/status/2126530927916720365/video/1) · [Original source](https://x.com/sexinfochina/status/2126530927916720365) · [Back to gallery](../README.md#case-85)
 
 - **Category:** Reference Control
 - **Posting account:** [@sexinfochina](https://x.com/sexinfochina)

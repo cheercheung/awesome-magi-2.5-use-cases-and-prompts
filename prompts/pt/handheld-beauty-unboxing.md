@@ -1,8 +1,8 @@
-<a id="case-65"></a>
+<a id="case-64"></a>
 
 # Unboxing de cosméticos com câmera na mão
 
-[Assistir ao vídeo completo](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [Fonte original](https://x.com/doctorwasif/status/2125939559322247263) · [Voltar à galeria](../../README_pt.md#case-65)
+[Assistir ao vídeo completo](https://x.com/doctorwasif/status/2125939559322247263/video/1) · [Fonte original](https://x.com/doctorwasif/status/2125939559322247263) · [Voltar à galeria](../../README_pt.md#case-64)
 
 - **Categoria:** Publicidade e comércio
 - **Conta que publicou:** [@doctorwasif](https://x.com/doctorwasif)

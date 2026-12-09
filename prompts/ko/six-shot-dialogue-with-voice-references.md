@@ -1,8 +1,8 @@
-<a id="case-90"></a>
+<a id="case-88"></a>
 
 # 음성 레퍼런스 두 개를 쓴 6컷 대화 장면
 
-[전체 영상 보기](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [원문 보기](https://x.com/HBCoop_/status/2126722578249347073) · [갤러리로 돌아가기](../../README_ko.md#case-90)
+[전체 영상 보기](https://x.com/HBCoop_/status/2126722578249347073/video/1) · [원문 보기](https://x.com/HBCoop_/status/2126722578249347073) · [갤러리로 돌아가기](../../README_ko.md#case-88)
 
 - **분류:** 스타일·물리·오디오
 - **게시 계정:** [@HBCoop_](https://x.com/HBCoop_)

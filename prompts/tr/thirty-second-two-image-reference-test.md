@@ -1,8 +1,8 @@
-<a id="case-99"></a>
+<a id="case-96"></a>
 
 # Karakter ve arka plan referanslarıyla 30 saniyelik deneme
 
-[Videonun tamamını izle](https://x.com/8co28/status/2126996337157919064/video/2) · [Özgün kaynak](https://x.com/8co28/status/2126996337157919064) · [Galeriye dön](../../README_tr.md#case-99)
+[Videonun tamamını izle](https://x.com/8co28/status/2126996337157919064/video/2) · [Özgün kaynak](https://x.com/8co28/status/2126996337157919064) · [Galeriye dön](../../README_tr.md#case-96)
 
 - **Kategori:** Referansla kontrol
 - **Paylaşan hesap:** [@8co28](https://x.com/8co28)

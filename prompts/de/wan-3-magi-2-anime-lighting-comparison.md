@@ -1,8 +1,8 @@
-<a id="case-81"></a>
+<a id="case-79"></a>
 
 # Anime-Beleuchtung: Wan 3 und MAGI-2
 
-[Vollständiges Video ansehen](https://x.com/Project_RionaAI/status/2126275182235169259/video/1) · [Originalquelle](https://x.com/Project_RionaAI/status/2126275182235169259) · [Zurück zur Galerie](../../README_de.md#case-81)
+[Vollständiges Video ansehen](https://x.com/Project_RionaAI/status/2126275182235169259/video/1) · [Originalquelle](https://x.com/Project_RionaAI/status/2126275182235169259) · [Zurück zur Galerie](../../README_de.md#case-79)
 
 - **Kategorie:** Modellvergleiche
 - **Veröffentlichendes Konto:** [@Project_RionaAI](https://x.com/Project_RionaAI)

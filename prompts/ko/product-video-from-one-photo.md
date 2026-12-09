@@ -1,8 +1,8 @@
-<a id="case-84"></a>
+<a id="case-82"></a>
 
 # 제품 사진 한 장으로 만든 영상
 
-[전체 영상 보기](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [원문 보기](https://x.com/anjmaxx/status/2126586143588466746) · [갤러리로 돌아가기](../../README_ko.md#case-84)
+[전체 영상 보기](https://x.com/anjmaxx/status/2126586143588466746/video/1) · [원문 보기](https://x.com/anjmaxx/status/2126586143588466746) · [갤러리로 돌아가기](../../README_ko.md#case-82)
 
 - **분류:** 광고와 커머스
 - **게시 계정:** [@anjmaxx](https://x.com/anjmaxx)

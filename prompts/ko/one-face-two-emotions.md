@@ -1,8 +1,8 @@
-<a id="case-100"></a>
+<a id="case-97"></a>
 
 # 한 얼굴로 표현한 두 가지 감정
 
-[전체 영상 보기](https://x.com/Miatech0/status/2126993752158081154/video/1) · [원문 보기](https://x.com/Miatech0/status/2126993752158081154) · [갤러리로 돌아가기](../../README_ko.md#case-100)
+[전체 영상 보기](https://x.com/Miatech0/status/2126993752158081154/video/1) · [원문 보기](https://x.com/Miatech0/status/2126993752158081154) · [갤러리로 돌아가기](../../README_ko.md#case-97)
 
 - **분류:** 스타일·물리·오디오
 - **게시 계정:** [@Miatech0](https://x.com/Miatech0)

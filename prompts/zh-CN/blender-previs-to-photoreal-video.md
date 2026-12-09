@@ -1,8 +1,8 @@
-<a id="case-68"></a>
+<a id="case-67"></a>
 
 # 从 Blender 预演到写实视频
 
-[观看完整视频](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [查看原始来源](https://x.com/ChillaiKalan__/status/2125966161892479140) · [返回案例库](../../README_zh-CN.md#case-68)
+[观看完整视频](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [查看原始来源](https://x.com/ChillaiKalan__/status/2125966161892479140) · [返回案例库](../../README_zh-CN.md#case-67)
 
 - **分类:** Blender 预演
 - **发布账号:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

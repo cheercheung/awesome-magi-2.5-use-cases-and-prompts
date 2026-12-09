@@ -1,8 +1,8 @@
-<a id="case-99"></a>
+<a id="case-96"></a>
 
 # 用角色與背景參考圖測試 30 秒影片
 
-[觀看完整影片](https://x.com/8co28/status/2126996337157919064/video/2) · [查看原始來源](https://x.com/8co28/status/2126996337157919064) · [返回案例庫](../../README_zh-TW.md#case-99)
+[觀看完整影片](https://x.com/8co28/status/2126996337157919064/video/2) · [查看原始來源](https://x.com/8co28/status/2126996337157919064) · [返回案例庫](../../README_zh-TW.md#case-96)
 
 - **分類:** 參考素材控制
 - **發布帳號:** [@8co28](https://x.com/8co28)

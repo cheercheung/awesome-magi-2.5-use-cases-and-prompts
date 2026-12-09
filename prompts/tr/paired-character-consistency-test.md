@@ -1,8 +1,8 @@
-<a id="case-73"></a>
+<a id="case-72"></a>
 
 # 10 saniyelik iki çekimde karakter tutarlılığı
 
-[Videonun tamamını izle](https://x.com/mirali6is/status/2125866071609795068/video/1) · [Özgün kaynak](https://x.com/mirali6is/status/2125866071609795068) · [Galeriye dön](../../README_tr.md#case-73)
+[Videonun tamamını izle](https://x.com/mirali6is/status/2125866071609795068/video/1) · [Özgün kaynak](https://x.com/mirali6is/status/2125866071609795068) · [Galeriye dön](../../README_tr.md#case-72)
 
 - **Kategori:** Model karşılaştırmaları
 - **Paylaşan hesap:** [@mirali6is](https://x.com/mirali6is)

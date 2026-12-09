@@ -1,8 +1,8 @@
-<a id="case-85"></a>
+<a id="case-83"></a>
 
 # Prompts mit Zeitangaben in Zehntelsekunden testen
 
-[Vollständiges Video ansehen](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Originalquelle](https://x.com/AwajiAqua/status/2126626289339773333) · [Zurück zur Galerie](../../README_de.md#case-85)
+[Vollständiges Video ansehen](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Originalquelle](https://x.com/AwajiAqua/status/2126626289339773333) · [Zurück zur Galerie](../../README_de.md#case-83)
 
 - **Kategorie:** Kamera und Schnitt
 - **Veröffentlichendes Konto:** [@AwajiAqua](https://x.com/AwajiAqua)

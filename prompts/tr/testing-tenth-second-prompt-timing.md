@@ -1,8 +1,8 @@
-<a id="case-85"></a>
+<a id="case-83"></a>
 
 # İstemde 0,1 saniyelik adımlarla zamanlama testi
 
-[Videonun tamamını izle](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Özgün kaynak](https://x.com/AwajiAqua/status/2126626289339773333) · [Galeriye dön](../../README_tr.md#case-85)
+[Videonun tamamını izle](https://x.com/AwajiAqua/status/2126626289339773333/video/1) · [Özgün kaynak](https://x.com/AwajiAqua/status/2126626289339773333) · [Galeriye dön](../../README_tr.md#case-83)
 
 - **Kategori:** Kamera ve kurgu
 - **Paylaşan hesap:** [@AwajiAqua](https://x.com/AwajiAqua)

@@ -1,8 +1,8 @@
-<a id="case-66"></a>
+<a id="case-65"></a>
 
 # Paylaşmak üzerine kısa bir hikâye
 
-[Videonun tamamını izle](https://x.com/Sheldon056/status/2125795794926317701/video/1) · [Özgün kaynak](https://x.com/Sheldon056/status/2125795794926317701) · [Galeriye dön](../../README_tr.md#case-66)
+[Videonun tamamını izle](https://x.com/Sheldon056/status/2125795794926317701/video/1) · [Özgün kaynak](https://x.com/Sheldon056/status/2125795794926317701) · [Galeriye dön](../../README_tr.md#case-65)
 
 - **Kategori:** Hikâyeler ve karakterler
 - **Paylaşan hesap:** [@Sheldon056](https://x.com/Sheldon056)

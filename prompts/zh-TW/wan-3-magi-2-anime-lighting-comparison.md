@@ -1,8 +1,8 @@
-<a id="case-81"></a>
+<a id="case-79"></a>
 
 # 動畫打光比較：Wan 3 與 MAGI-2
 
-[觀看完整影片](https://x.com/Project_RionaAI/status/2126275182235169259/video/1) · [查看原始來源](https://x.com/Project_RionaAI/status/2126275182235169259) · [返回案例庫](../../README_zh-TW.md#case-81)
+[觀看完整影片](https://x.com/Project_RionaAI/status/2126275182235169259/video/1) · [查看原始來源](https://x.com/Project_RionaAI/status/2126275182235169259) · [返回案例庫](../../README_zh-TW.md#case-79)
 
 - **分類:** 模型比較
 - **發布帳號:** [@Project_RionaAI](https://x.com/Project_RionaAI)

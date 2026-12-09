@@ -1,8 +1,8 @@
-<a id="case-68"></a>
+<a id="case-67"></a>
 
 # Vom Blender-Previs zum fotorealistischen Video
 
-[Vollständiges Video ansehen](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [Originalquelle](https://x.com/ChillaiKalan__/status/2125966161892479140) · [Zurück zur Galerie](../../README_de.md#case-68)
+[Vollständiges Video ansehen](https://x.com/ChillaiKalan__/status/2125966161892479140/video/1) · [Originalquelle](https://x.com/ChillaiKalan__/status/2125966161892479140) · [Zurück zur Galerie](../../README_de.md#case-67)
 
 - **Kategorie:** Blender-Previs
 - **Veröffentlichendes Konto:** [@ChillaiKalan__](https://x.com/ChillaiKalan__)

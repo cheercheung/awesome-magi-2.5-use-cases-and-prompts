@@ -1,8 +1,8 @@
-<a id="case-67"></a>
+<a id="case-66"></a>
 
 # El kamerasıyla 12 planda sabah rutini
 
-[Videonun tamamını izle](https://x.com/john_my07/status/2125869111775461507/video/1) · [Özgün kaynak](https://x.com/john_my07/status/2125869111775461507) · [Galeriye dön](../../README_tr.md#case-67)
+[Videonun tamamını izle](https://x.com/john_my07/status/2125869111775461507/video/1) · [Özgün kaynak](https://x.com/john_my07/status/2125869111775461507) · [Galeriye dön](../../README_tr.md#case-66)
 
 - **Kategori:** Kamera ve kurgu
 - **Paylaşan hesap:** [@john_my07](https://x.com/john_my07)

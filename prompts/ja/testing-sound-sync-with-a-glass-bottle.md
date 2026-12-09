@@ -1,8 +1,8 @@
-<a id="case-60"></a>
+<a id="case-59"></a>
 
 # ガラス瓶を使った音と映像の同期テスト
 
-[動画をすべて見る](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E6%9C%80%E5%90%8E%E8%B7%91%E5%87%BA%E6%9D%A5%E6%98%AF%E8%BF%99%E6%A0%B7%E7%9A%84) · [元の出典](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E7%A7%91%E5%AD%A6%E8%80%81%E5%B8%88%E7%9A%84%E6%A1%8C%E8%BE%B9%E5%B0%8F%E5%AE%9E%E9%AA%8C) · [ギャラリーに戻る](../../README_ja.md#case-60)
+[動画をすべて見る](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E6%9C%80%E5%90%8E%E8%B7%91%E5%87%BA%E6%9D%A5%E6%98%AF%E8%BF%99%E6%A0%B7%E7%9A%84) · [元の出典](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E7%A7%91%E5%AD%A6%E8%80%81%E5%B8%88%E7%9A%84%E6%A1%8C%E8%BE%B9%E5%B0%8F%E5%AE%9E%E9%AA%8C) · [ギャラリーに戻る](../../README_ja.md#case-59)
 
 - **カテゴリ:** スタイル・物理・音声
 - **投稿者:** [@Khazix0918](https://x.com/Khazix0918)

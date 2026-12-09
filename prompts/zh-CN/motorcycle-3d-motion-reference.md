@@ -1,8 +1,8 @@
-<a id="case-70"></a>
+<a id="case-69"></a>
 
 # 以 3D 动画为参考生成摩托车行驶镜头
 
-[观看完整视频](https://x.com/ZaraIrahh/status/2125831199247741365/video/1) · [查看原始来源](https://x.com/ZaraIrahh/status/2125831199247741365) · [返回案例库](../../README_zh-CN.md#case-70)
+[观看完整视频](https://x.com/ZaraIrahh/status/2125831199247741365/video/1) · [查看原始来源](https://x.com/ZaraIrahh/status/2125831199247741365) · [返回案例库](../../README_zh-CN.md#case-69)
 
 - **分类:** 参考控制
 - **发布账号:** [@ZaraIrahh](https://x.com/ZaraIrahh)

@@ -1,8 +1,8 @@
-<a id="case-71"></a>
+<a id="case-70"></a>
 
 # Stilreferenzen bei der Video-zu-Video-Generierung im Test
 
-[Vollständiges Video ansehen](https://x.com/craftcapitallab/status/2125960322506973414/video/1) · [Originalquelle](https://x.com/craftcapitallab/status/2125960322506973414) · [Zurück zur Galerie](../../README_de.md#case-71)
+[Vollständiges Video ansehen](https://x.com/craftcapitallab/status/2125960322506973414/video/1) · [Originalquelle](https://x.com/craftcapitallab/status/2125960322506973414) · [Zurück zur Galerie](../../README_de.md#case-70)
 
 - **Kategorie:** Steuerung mit Referenzen
 - **Veröffentlichendes Konto:** [@craftcapitallab](https://x.com/craftcapitallab)

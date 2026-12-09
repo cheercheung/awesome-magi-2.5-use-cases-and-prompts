@@ -1,8 +1,8 @@
-<a id="case-83"></a>
+<a id="case-81"></a>
 
 # A bowling ball in deep space: same-prompt comparison
 
-[Watch full video](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Original source](https://x.com/YouArtStudio/status/2126362797646757983) · [Back to gallery](../README.md#case-83)
+[Watch full video](https://x.com/YouArtStudio/status/2126362797646757983/video/1) · [Original source](https://x.com/YouArtStudio/status/2126362797646757983) · [Back to gallery](../README.md#case-81)
 
 - **Category:** Model Comparisons
 - **Posting account:** [@YouArtStudio](https://x.com/YouArtStudio)

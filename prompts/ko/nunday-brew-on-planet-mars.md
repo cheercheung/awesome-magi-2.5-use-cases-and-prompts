@@ -1,8 +1,8 @@
-<a id="case-94"></a>
+<a id="case-92"></a>
 
 # 화성을 배경으로 한 단편 Nunday Brew
 
-[전체 영상 보기](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [원문 보기](https://x.com/AstroAatif/status/2127037132233441345) · [갤러리로 돌아가기](../../README_ko.md#case-94)
+[전체 영상 보기](https://x.com/AstroAatif/status/2127037132233441345/video/1) · [원문 보기](https://x.com/AstroAatif/status/2127037132233441345) · [갤러리로 돌아가기](../../README_ko.md#case-92)
 
 - **분류:** 이야기와 캐릭터
 - **게시 계정:** [@AstroAatif](https://x.com/AstroAatif)
