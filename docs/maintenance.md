@@ -7,3 +7,7 @@ Start with the source video, original post and posting account. Check model attr
 Add or update English first. Then update the 10 translations with the same case order, preview, original source, video and return paths. Check three-column rows and category counts. Verify that the video plays, GitHub displays each image, and the menu and detail links resolve.
 
 The automated check is `verify_localized_readmes.py --repo <checkout> --shape prompt --inventory <reviewed-inventory>` from the model repository pipeline. Run it with the reviewed source inventory, then inspect the GitHub rendering on desktop and at a narrow width.
+
+## Video card previews
+
+Each video card uses a short, looping animated GIF from the original video. Verify the frame count and motion before publishing. Store the GIF in `assets/gifs/` and use the rendered GitHub image URL for the full-gallery check. Case details retain a separate poster and the original playback link.
