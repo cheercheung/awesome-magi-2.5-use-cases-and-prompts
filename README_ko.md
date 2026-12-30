@@ -2,6 +2,10 @@
 
 <a href="https://evolink.ai/magi-2-5?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-magi-2-5-usecases&amp;utm_content=readme_banner"><img src="images/magi-2-5.png" alt="Awesome MAGI-2.5 use cases" width="760" title="EvoLink에서 MAGI-2.5 사용해 보기"></a>
 
+[![갤러리 소개 영상 보기 (60초)](assets/promo/magi-gallery.gif)](https://cdn.jsdelivr.net/gh/cheercheung/awesome-magi-2.5-use-cases-and-prompts@b58b4a0fd44a50ed74bd079f71f24eabf4725306/assets/promo/magi-gallery.mp4)
+
+[▶ **갤러리 소개 영상 보기 (60초)**](https://cdn.jsdelivr.net/gh/cheercheung/awesome-magi-2.5-use-cases-and-prompts@b58b4a0fd44a50ed74bd079f71f24eabf4725306/assets/promo/magi-gallery.mp4) · [제작진 및 출처](assets/promo/credits.md)
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![EvoLink에서 MAGI-2.5 사용해 보기](https://img.shields.io/badge/Try_MAGI--2.5_on_EvoLink-111111)](https://evolink.ai/magi-2-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-magi-2-5-usecases&utm_content=model_try#playground)
 

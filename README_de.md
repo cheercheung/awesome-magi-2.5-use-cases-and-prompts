@@ -2,6 +2,10 @@
 
 <a href="https://evolink.ai/magi-2-5?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-magi-2-5-usecases&amp;utm_content=readme_banner"><img src="images/magi-2-5.png" alt="Awesome MAGI-2.5 use cases" width="760" title="MAGI-2.5 auf EvoLink ausprobieren"></a>
 
+[![Galerie-Trailer ansehen (60 Sek.)](assets/promo/magi-gallery.gif)](https://cdn.jsdelivr.net/gh/cheercheung/awesome-magi-2.5-use-cases-and-prompts@b58b4a0fd44a50ed74bd079f71f24eabf4725306/assets/promo/magi-gallery.mp4)
+
+[▶ **Galerie-Trailer ansehen (60 Sek.)**](https://cdn.jsdelivr.net/gh/cheercheung/awesome-magi-2.5-use-cases-and-prompts@b58b4a0fd44a50ed74bd079f71f24eabf4725306/assets/promo/magi-gallery.mp4) · [Mitwirkende und Quellen](assets/promo/credits.md)
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![MAGI-2.5 auf EvoLink ausprobieren](https://img.shields.io/badge/Try_MAGI--2.5_on_EvoLink-111111)](https://evolink.ai/magi-2-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-magi-2-5-usecases&utm_content=model_try#playground)
 
